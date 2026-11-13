@@ -26,6 +26,7 @@
   --purple: #c297ff;
   --red: #ff8b7a;
   --supported: #4fd1b5;
+  --model-supported: #c297ff;
   --tile-zero: #3b4250;
   --tile-edge: #6c7686;
   --tile-mark: #eef1f6;
@@ -87,6 +88,7 @@
   --purple: #6d3bd1;
   --red: #c23f2c;
   --supported: #0b7a63;
+  --model-supported: #6d3bd1;
   --tile-zero: #e7eaef;
   --tile-edge: #8b94a3;
   --tile-mark: #12161c;
@@ -319,6 +321,8 @@ body[data-mode="work"] #neighborhood-graph, body[data-mode="work"] .zoom-control
 .graph-edge .edge-arrow { fill: var(--hypothesis); stroke: none; pointer-events: none; transition: fill .12s ease; }
 .graph-edge[data-status="supported"] .edge-line { stroke: var(--supported); }
 .graph-edge[data-status="supported"] .edge-arrow { fill: var(--supported); }
+.graph-edge[data-status="model-supported"] .edge-line { stroke: var(--model-supported); }
+.graph-edge[data-status="model-supported"] .edge-arrow { fill: var(--model-supported); }
 .graph-edge[data-role="maintenance"] .edge-line { stroke-dasharray: 8 5; }
 .graph-edge[data-role="modulation"] .edge-line { stroke-dasharray: 1.5 5; }
 .graph-edge[data-necessity="necessary"] .edge-line { stroke-width: 2.4; }
@@ -407,6 +411,7 @@ body[data-mode="table"] .graph-minimap { display: none; }
 }
 .legend-line { display: inline-block; border-top-color: var(--muted); }
 .legend-line[data-status="supported"] { border-top-color: var(--supported); }
+.legend-line[data-status="model-supported"] { border-top-color: var(--model-supported); }
 .legend-evidence { color: var(--evidence-some); font-weight: 600; }
 .legend-swatch { width: 10px; height: 10px; border-radius: 3px; background: var(--legend-color, var(--muted)); }
 .legend-card { width: 16px; height: 11px; border: 1.5px solid var(--muted); border-radius: 3px; }
@@ -490,10 +495,12 @@ body[data-mode="table"] .graph-minimap { display: none; }
 .arising-links { position: absolute; left: 0; top: 0; z-index: 0; overflow: visible; pointer-events: none; }
 .arising-links path { fill: none; stroke: var(--hypothesis); stroke-width: 1.6; opacity: .85; }
 .arising-links path[data-status="supported"] { stroke: var(--supported); }
+.arising-links path[data-status="model-supported"] { stroke: var(--model-supported); }
 .arising-links path[data-role="maintenance"] { stroke-dasharray: 7 5; }
 .arising-links path[data-role="modulation"] { stroke-dasharray: 1.5 5; stroke-linecap: round; }
 .arising-links .arrow-hypothesis path { fill: var(--hypothesis); }
 .arising-links .arrow-supported path { fill: var(--supported); }
+.arising-links .arrow-model path { fill: var(--model-supported); }
 .arising-links .arrow-highlight path { fill: var(--highlight); }
 
 /* The legend row, the readout and the intro: one instrument above the table. */
@@ -604,7 +611,7 @@ body[data-mode="table"] .graph-minimap { display: none; }
 .arising-table[data-density="map"] .arising-grid { gap: 4px; }
 .arising-table[data-density="map"] .arising-links { z-index: 3; }
 .arising-table[data-density="map"] .arising-link-paths { filter: drop-shadow(0 0 1px rgb(0 0 0 / 90%)); }
-.arising-table[data-density="map"] .arising-links path:not([data-status="supported"]):not([data-lineage="true"]) { stroke: #b4bcc9; }
+.arising-table[data-density="map"] .arising-links path:not([data-status="supported"]):not([data-status="model-supported"]):not([data-lineage="true"]) { stroke: #b4bcc9; }
 .arising-table[data-density="map"] .arising-table-head span { top: -8px; z-index: 4; height: 22px; padding: 2px 4px; border-bottom: 0; color: var(--muted); letter-spacing: 0; line-height: 18px; text-transform: none; white-space: nowrap; }
 .arising-table[data-density="map"] .arising-table-level { position: static; min-height: 0; grid-template-columns: auto minmax(0, 1fr); gap: 0 5px; padding: 1px 4px 0; border-left: 0; border-radius: 0; background: transparent; }
 .arising-table[data-density="map"] .arising-table-level strong { font-size: 13px; line-height: 16px; }
@@ -682,6 +689,7 @@ body[data-mode="table"] .graph-minimap { display: none; }
 .node-tag[data-tone="role"] { border-color: #2e5f57; color: var(--green); }
 .node-tag[data-tone="status"] { color: var(--text); }
 .node-tag[data-tone="good"] { border-color: #2e5f57; color: var(--green); }
+.node-tag[data-tone="model"] { border-color: #5a4a80; color: var(--model-supported); }
 .node-tag[data-tone="warn"] { border-color: #5f5130; color: var(--yellow); }
 .node-tag[data-tone="muted"] { color: var(--faint); }
 .node-tag[data-tone="domain"] { border-color: var(--domain-color, var(--border)); color: var(--text); }
@@ -739,9 +747,11 @@ body[data-mode="table"] .graph-minimap { display: none; }
 .cause-badge:hover { border-color: var(--highlight); color: var(--text-bright); }
 .cause-badge i { width: 16px; height: 0; border-top: 2px solid var(--hypothesis); }
 .cause-badge[data-status="supported"] i { border-top-color: var(--supported); }
+.cause-badge[data-status="model-supported"] i { border-top-color: var(--model-supported); }
 .cause-badge[data-role="maintenance"] i { border-top-style: dashed; }
 .cause-badge[data-role="modulation"] i { border-top-style: dotted; border-top-width: 3px; }
 .cause-badge[data-status="supported"] { color: var(--green); border-color: #2e5f57; }
+.cause-badge[data-status="model-supported"] { color: var(--model-supported); border-color: #5a4a80; }
 .relation-empty { margin: 0; padding: 7px 8px; color: var(--muted); font-size: 12px; line-height: 1.5; }
 .arising-cases-note { margin: 0 0 6px; padding: 0 8px; color: var(--muted); font-size: 12px; line-height: 1.45; }
 .relation-note { margin: 6px 0 2px; padding: 9px 11px; border-left: 2px solid var(--purple); border-radius: 0 7px 7px 0; background: rgb(194 151 255 / 7%); color: var(--text); font-size: 12px; line-height: 1.55; }
@@ -770,6 +780,7 @@ body[data-mode="table"] .graph-minimap { display: none; }
 .lineage-step:not(:last-child)::after { content: ""; position: absolute; left: 9.5px; top: 18px; bottom: -9px; width: 1px; background: var(--border-strong); pointer-events: none; }
 .lineage-step span { min-width: 0; }
 .lineage-step small { color: var(--green); font-size: 12px; }
+.lineage-step small[data-status="model-supported"] { color: var(--model-supported); }
 .lineage-step[data-current="true"] { background: var(--selection); color: var(--text-bright); font-weight: 600; }
 .arising-lineage-toggle { padding: 3px 10px; border: 1px solid #5f5130; border-radius: 999px; background: transparent; color: var(--yellow); font-size: 12px; }
 .arising-lineage-toggle:hover { background: rgb(255 216 102 / 8%); }

@@ -3,7 +3,7 @@
   "model": {
     "id": "causal-emergence",
     "name": "Causal Emergence — Canonical Reconstruction",
-    "version": "2026.11.08.0",
+    "version": "2026.12.04.0",
     "status": "research-reconstruction-partial"
   },
   "scope": {
@@ -96,12 +96,15 @@
       "doi": null,
       "url": null,
       "path": "models/causal-emergence/reconstruction/README.md",
-      "sha256": "f822d1c36f1119df320082db9519c58f59a50a6fd7500bafd95a15d01e22428b",
+      "sha256": "5e3be3f307e2b40a2e1c8f0d7899edfd9396263e50c8c15b8b8ea75979f2789f",
       "review": {
         "extent": "internal-analysis",
         "locators": [
           "F01–F12; What the sources contribute",
-          "What the sources contribute"
+          "What the sources contribute",
+          "F13–F16",
+          "F17–F18",
+          "F19–F21"
         ],
         "limit": "An internal review with selected finite counterexamples, not independent scientific review."
       }
@@ -779,7 +782,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/source-readiness.json",
-      "sha256": "e33925cca34ae4e5707fc7808fde4a1e2c7dd82595b74013c731e31782596436",
+      "sha256": "4f997d6525ba55f5bd0d8bd719f1fa0360527152d5824393fd4d444f8cfe17d2",
       "review": {
         "extent": "complete-internal-record",
         "locators": [
@@ -17132,7 +17135,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/arising-catalogue.json",
-      "sha256": "01fc74c382e151f29d21013e0232228ecfe01efa6896e007f0ea933c8f2f9bbd",
+      "sha256": "8c76ae16522f5901e25d4b70712f5584b7812727ad7c5ce6c98ea8887f7db0c3",
       "review": {
         "extent": "complete-author-catalogue",
         "locators": [
@@ -17151,7 +17154,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/cause-evidence-review.json",
-      "sha256": "5cc659cdcf3a80adeef37f433f15a749b8e9068c827bf754f20fbcb3626a1e5c",
+      "sha256": "f5f272de9d05f8e2f8bc8da6105a7e7c2798319de07754b2d0ddddefc2d2baf8",
       "review": {
         "extent": "internal-source-review",
         "locators": [
@@ -23785,6 +23788,469 @@
         ],
         "limit": "Read the abstract and significance statement, the Results sections on the impairment strategies, ankle-flexor timing, foot placement, coordinated muscle activation and the degraded locomotor pattern, and the method sentences on the genetic models and electromyography, in the PMC copy. Figures were not inspected and the Discussion and the full methods were not read."
       }
+    },
+    {
+      "id": "tegmark1997-dimensionality",
+      "kind": "research-publication",
+      "title": "On the dimensionality of spacetime",
+      "authors": [
+        "Max Tegmark"
+      ],
+      "year": 1997,
+      "doi": "10.1088/0264-9381/14/4/002",
+      "url": "https://arxiv.org/abs/gr-qc/9702052",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-full-text",
+        "locators": [
+          "Section III, PDF pages 3-4: classification of second-order field equations by metric signature and well-posed problems for the elliptic, hyperbolic and ultrahyperbolic cases"
+        ],
+        "limit": "Read arXiv version 2 (5 pages) in full; the journal version (Class. Quantum Grav. 14, L69-L75) was not read and page numbers are those of the arXiv PDF. The argument concerns predictability for an observer under linear field equations, with the mathematics cited to Courant and Hilbert; the paper states that it does not rigorously exclude other dimensionalities and gives no dedicated argument for one space dimension."
+      }
+    },
+    {
+      "id": "battye2000-qball-dynamics",
+      "kind": "research-publication",
+      "title": "Q-ball dynamics",
+      "authors": [
+        "Richard A. Battye",
+        "Paul M. Sutcliffe"
+      ],
+      "year": 2000,
+      "doi": "10.1016/S0550-3213(00)00506-X",
+      "url": "https://arxiv.org/abs/hep-th/0003252",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-text-and-captions",
+        "locators": [
+          "Section 2, pages 3-6, Equations 2.1-2.12: complex scalar model, Noether charge, stationary ansatz, frequency range and stability against decay",
+          "Section 3, pages 7-16, Figures 3-12: two Q-balls on the line, phase-dependent interaction, coalescence, charge transfer and fission",
+          "Section 7, pages 33-34: summary of two-Q-ball interactions in one, two and three space dimensions"
+        ],
+        "limit": "Read arXiv version 1 (40 pages), body text and captions; the figure images and the journal version (Nucl. Phys. B 590, 329-363) were not read. One potential type and a few frequencies are simulated for finite times, always from two Q-balls; the explanations of attraction and charge transfer are qualitative."
+      }
+    },
+    {
+      "id": "tsumagari2008-qball-stationary",
+      "kind": "research-publication",
+      "title": "Some stationary properties of a Q-ball in arbitrary space dimensions",
+      "authors": [
+        "Mitsuo I. Tsumagari",
+        "Edmund J. Copeland",
+        "Paul M. Saffin"
+      ],
+      "year": 2008,
+      "doi": "10.1103/PhysRevD.78.065021",
+      "url": "https://arxiv.org/abs/0805.3233",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-full-text",
+        "locators": [
+          "Section 2.1, pages 3-5, Equations 5-15: conserved charge, energy at fixed charge and stationary ansatz",
+          "Section 2.3, pages 5-7, Equations 19-23: Q-ball equation and existence condition on the frequency",
+          "Section 2.4, pages 7-8, Equations 25-29: absolute stability, classical stability and stability against fission",
+          "Section 2.5, pages 8-10, Equations 30-34: virial relation and Derrick's theorem at zero charge"
+        ],
+        "limit": "Read arXiv version 2 (35 pages), Sections 1-5; the journal version (Phys. Rev. D 78, 065021) was not read. A single complex field with a nonnegative potential, a positive mass term and no symmetry breaking; the stability criteria of Equations 27 and 29 are quoted from earlier work, not derived. The left member of Equation 22 has a sign slip as printed; Equation 23 is the condition used."
+      }
+    },
+    {
+      "id": "debievre2015-orbital-stability",
+      "kind": "research-publication",
+      "title": "Orbital stability: analysis meets geometry",
+      "authors": [
+        "Stephan De Bièvre",
+        "François Genoud",
+        "Simona Rota Nodari"
+      ],
+      "year": 2015,
+      "doi": "10.1007/978-3-319-19015-0_3",
+      "url": "https://arxiv.org/abs/1407.5951",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-selected-sections",
+        "locators": [
+          "Sections 7-8, pages 43-58, Theorem 7.1, Equation 7.5, Proposition 8.8 and Theorems 8.5-8.11: relative equilibria as constrained critical points and coercivity of the Lyapunov function on the constraint surface",
+          "Section 10.3, pages 70-72, Equations 10.14-10.19 and Proposition 10.8: slope condition with one negative direction"
+        ],
+        "limit": "Retrieved arXiv version 2 (98 pages) in full and read the passages on the definitions (Sections 1, 2 and 4), the energy-momentum method (Sections 7-8) and the slope condition (Section 10), with Sections 5, 9 and 11 consulted; the published chapter (Lecture Notes in Mathematics, Springer 2015, pages 147-273) was not read. An introductory text giving sufficient conditions for stability under globally defined flows; the count of Grillakis, Shatah and Strauss for several charges is cited there, not reproduced, and the slope condition is worked only for standing waves of an inhomogeneous nonlinear Schrödinger equation in one dimension."
+      }
+    },
+    {
+      "id": "herdeiro2021-virial-identities",
+      "kind": "research-publication",
+      "title": "Virial identities in relativistic gravity: 1D effective actions and the role of boundary terms",
+      "authors": [
+        "Carlos A. R. Herdeiro",
+        "João M. S. Oliveira",
+        "Alexandre M. Pombo",
+        "Eugen Radu"
+      ],
+      "year": 2021,
+      "doi": "10.1103/PhysRevD.104.104051",
+      "url": "https://arxiv.org/abs/2109.05027",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-selected-sections",
+        "locators": [
+          "Section 3.1, pages 7-8, Equations 26-33: Derrick's scaling argument in three space dimensions",
+          "Section 3.2, pages 8-9, Equations 34-41: Q-balls and the virial identity with harmonic time dependence"
+        ],
+        "limit": "Read arXiv version 1 (27 pages), Sections 1 and 3 and Appendix A; the journal version (Phys. Rev. D 104, 104051) was not read. The scaling argument is derived for three space dimensions; the general-dimension appendix is inconsistent as printed and is not used, and one space dimension is not treated."
+      }
+    },
+    {
+      "id": "endlich2011-derrick-beyond-potential",
+      "kind": "research-publication",
+      "title": "Derrick's theorem beyond a potential",
+      "authors": [
+        "Solomon Endlich",
+        "Kurt Hinterbichler",
+        "Lam Hui",
+        "Alberto Nicolis",
+        "Junpu Wang"
+      ],
+      "year": 2011,
+      "doi": "10.1007/JHEP05(2011)073",
+      "url": "https://arxiv.org/abs/1002.4873",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-full-text",
+        "locators": [
+          "Opening paragraph, PDF page 1: Derrick's theorem for scalar fields with potential interactions in more than one space dimension",
+          "Concluding paragraph, PDF page 3: scalar theory with a potential in 1+1 dimensions"
+        ],
+        "limit": "Read arXiv version 1 (4 pages, no numbered sections); the journal version (JHEP 05 (2011) 73) was not read. The theorem is stated and its scaling argument sketched in words; the paper's own derivations concern galileon terms."
+      }
+    },
+    {
+      "id": "ce-torruellas1995-quadratic-solitary-waves",
+      "kind": "research-publication",
+      "title": "Observation of two-dimensional spatial solitary waves in a quadratic medium",
+      "authors": [
+        "William E. Torruellas",
+        "Zuo Wang",
+        "David J. Hagan",
+        "Eric W. VanStryland",
+        "George I. Stegeman",
+        "Lluís Torner",
+        "Curtis R. Menyuk"
+      ],
+      "year": 1995,
+      "doi": "10.1103/PhysRevLett.74.5036",
+      "url": "https://api.creol.ucf.edu/Publications/1326.pdf",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "full-letter-text-from-scanned-copy",
+        "locators": [
+          "Pages 5036-5037: KTP crystal cut for type II phase matching, 20 µm input waist, 15 ps pulses, three-wave model and five diffraction lengths",
+          "Pages 5038-5039, Figures 1-3: output waist locked at 12.5 µm above threshold, thresholds against phase mismatch, polarization and second-harmonic controls and seeding phase"
+        ],
+        "limit": "Read the full letter (journal pages 5036-5039) from a scanned copy with an OCR text layer hosted by the authors' institute; data points were not read off the figures. One crystal, wavelength and input waist over five diffraction lengths with pulsed excitation; the confinement is spatial and imaged at the exit face only."
+      }
+    },
+    {
+      "id": "harper2013-quadratic-invariants",
+      "kind": "research-publication",
+      "title": "Quadratic invariants for discrete clusters of weakly interacting waves",
+      "authors": [
+        "Katie L. Harper",
+        "Miguel D. Bustamante",
+        "Sergey V. Nazarenko"
+      ],
+      "year": 2013,
+      "doi": "10.1088/1751-8113/46/24/245501",
+      "url": "https://arxiv.org/abs/1212.3156",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-selected-sections",
+        "locators": [
+          "Section 1, pages 1-3, Equations 1.1-1.10: three-wave resonance conditions and triad equations from the cubic Hamiltonian",
+          "Section 2, pages 4-5, Theorem 1 and Equations 2.4-2.7: quadratic invariants of a triad"
+        ],
+        "limit": "Read arXiv version 2 (28 pages), Sections 1, 2 and 8; the journal version (J. Phys. A 46, 245501) was not read. Weakly nonlinear dispersive waves with a quadratic leading nonlinearity and discrete wave vectors; that only resonant waves keep interacting at small amplitude is asserted there, not derived."
+      }
+    },
+    {
+      "id": "gallet2015-klein-gordon-wave-turbulence",
+      "kind": "research-publication",
+      "title": "Wave turbulence description of interacting particles: Klein-Gordon model with a Mexican-hat potential",
+      "authors": [
+        "Basile Gallet",
+        "Sergey Nazarenko",
+        "Bérengère Dubrulle"
+      ],
+      "year": 2015,
+      "doi": "10.1103/PhysRevE.92.012909",
+      "url": "https://arxiv.org/abs/1504.05394",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-selected-sections",
+        "locators": [
+          "Appendix A, pages 27-29: three-wave resonances of the massive and massless Klein-Gordon branches"
+        ],
+        "limit": "Read arXiv version 1 (34 pages), Sections III-V and Appendix A; the journal version (Phys. Rev. E 92, 012909) was not read. One massive and one massless branch of a Klein-Gordon field with a Mexican-hat potential; the general mass condition for a resonant triad is not stated."
+      }
+    },
+    {
+      "id": "charged-collective",
+      "kind": "numerical-artifact",
+      "title": "Charged nodes and two-node states of the declared 1+1 model",
+      "authors": [],
+      "year": 2026,
+      "doi": null,
+      "url": null,
+      "path": "cases/level-0-oscillator/artifacts/charged-collective.json",
+      "sha256": "f4efd114f00aa9caedd1894c07d5fe766052ec2e61f26c0d22a06843789243ca",
+      "review": {
+        "extent": "replayed-declared-case",
+        "locators": [
+          "/summary",
+          "/nodes",
+          "/pairs",
+          "/fusion",
+          "/ladder",
+          "/ownField"
+        ],
+        "limit": "Evidence table of the declared three-field model in one space dimension, reproduced by the case runner within a tolerance and by independent Python references. Model solutions only: no physical instance, no result for two or three space dimensions and no empirical test."
+      }
+    },
+    {
+      "id": "finite-range",
+      "kind": "numerical-artifact",
+      "title": "Nodes of the declared 1+1 model under a repulsion of finite range",
+      "authors": [],
+      "year": 2026,
+      "doi": null,
+      "url": null,
+      "path": "cases/level-0-oscillator/artifacts/finite-range.json",
+      "sha256": "dc4e0e0614c585877d02bc908e75aab4fd8b4f05663cc85907f3b9a1f56b76c2",
+      "review": {
+        "extent": "replayed-declared-case",
+        "locators": [
+          "/summary",
+          "/branches",
+          "/nodeProbes",
+          "/overlap",
+          "/pairs",
+          "/fission",
+          "/boxed"
+        ],
+        "limit": "Evidence table of the declared three-field model in one space dimension with an added static repulsion between densities of three ranges, reproduced by the case runner within a tolerance. Model solutions only: the repulsion is an added assumption, no second implementation reproduces the table, and there is no physical instance or empirical test."
+      }
+    },
+    {
+      "id": "three-dimensions",
+      "kind": "numerical-artifact",
+      "title": "Nodes of the declared model in three space dimensions, without and with a repulsion between densities",
+      "authors": [],
+      "year": 2026,
+      "doi": null,
+      "url": null,
+      "path": "cases/level-0-oscillator/artifacts/three-dimensions.json",
+      "sha256": "2f31e3f67f3f2e88c007aa2b383162eac7afaaeda30dcc79ec3ebba2bab8fa75",
+      "review": {
+        "extent": "replayed-declared-case",
+        "locators": [
+          "/summary",
+          "/declaredNodes",
+          "/branches",
+          "/nodeProbes",
+          "/overlap",
+          "/pairs",
+          "/fission"
+        ],
+        "limit": "Evidence table of the declared three-field model in three space dimensions: spherically symmetric stationary states, their second variation in the angular sectors l = 0 to 4 and axisymmetric evolution in time, without and with an added static repulsion between densities. Reproduced by the case runner within a tolerance. Model solutions only: the repulsion is an added assumption, states and motions without axial symmetry are not computed, no second implementation reproduces the table, and there is no physical instance or empirical test."
+      }
+    },
+    {
+      "id": "charged-node-verifier",
+      "kind": "executable-check",
+      "title": "Finite checks over the charged-node evidence tables",
+      "authors": [
+        "Onto2D contributors"
+      ],
+      "year": 2026,
+      "doi": null,
+      "url": null,
+      "path": "models/causal-emergence/canonical/verify-charged-node.py",
+      "sha256": "6fd8b3f53de8cdaaba13bbe88f7adfc19e857342ab035999efaedaa7c91ac123",
+      "review": {
+        "extent": "declared-local-calculation",
+        "locators": [
+          "charged_node_checks()"
+        ],
+        "limit": "Recomputes the conclusions of the stored evidence tables and elementary identities of the declared functional and dispersion relation; the solvers are not rerun here. Twelve checks on the declared model in one and in three space dimensions; no physical instance or empirical result."
+      }
+    },
+    {
+      "id": "gulamov2014-gauged-qballs",
+      "kind": "research-publication",
+      "title": "Theory of U(1) gauged Q-balls revisited",
+      "authors": [
+        "I. E. Gulamov",
+        "E. Ya. Nugaev",
+        "M. N. Smolyakov"
+      ],
+      "year": 2014,
+      "doi": "10.1103/PhysRevD.89.085006",
+      "url": "https://arxiv.org/abs/1311.0325",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-full-text",
+        "locators": [
+          "Section 3.1, pages 3-4, Equations 12-15: the relation dE/dQ = ω for gauged Q-balls",
+          "Section 3.2, pages 5-8, Equations 16-29: stability against decay into free particles, the maximal charge and stability against fission"
+        ],
+        "limit": "Read arXiv version 2 (32 pages) in full; the journal version (Phys. Rev. D 89, 085006) was not read. One complex scalar field with a U(1) gauge field in three space dimensions and a spherically symmetric nodeless ansatz. The relation dE/dQ = ω is derived on the stated assumption that the frequency is the only parameter of a solution; the worked examples are linear in the back-reaction of the gauge field and no full nonlinear solution is computed. Stability against fission is recovered only under a further assumption that the paper does not prove in general, and classical stability is not studied."
+      }
+    },
+    {
+      "id": "lee1989-gauged-qballs",
+      "kind": "research-publication",
+      "title": "Gauged Q-Balls",
+      "authors": [
+        "Kimyeong Lee",
+        "Jaime A. Stein-Schabes",
+        "Richard Watkins",
+        "Lawrence M. Widrow"
+      ],
+      "year": 1989,
+      "doi": "10.1103/PhysRevD.39.1665",
+      "url": "https://ntrs.nasa.gov/citations/19890002129",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "scanned-preprint-full-text",
+        "locators": [
+          "Preprint abstract and Section 1, pages 1-2: a maximal charge of gauged Q-balls from the Coulomb repulsion",
+          "Preprint Sections 2-3, pages 6 and 10, Equations 2.19 and 3.13-3.17: the maximal charge defined by dE/dQ = μ and its thin-wall estimate"
+        ],
+        "limit": "Read as the preprint FERMILAB-Pub-88/139-A of 30 September 1988, a scan on the NASA Technical Reports Server whose quoted passages were checked against the page images; the journal version (Phys. Rev. D 39, 1665) was not read and may differ, and the figures were not inspected. The analytic maximal charge is an energy estimate with trial functions in the thin-wall approximation for one sextic potential; the numerical section applies the same condition, and a later paper rejects that condition. Stability against fission is left unchecked."
+      }
+    },
+    {
+      "id": "lieb2004-stability-of-matter",
+      "kind": "research-publication",
+      "title": "Quantum Mechanics, The Stability of Matter and Quantum Electrodynamics",
+      "authors": [
+        "Elliott H. Lieb"
+      ],
+      "year": 2004,
+      "doi": null,
+      "url": "https://arxiv.org/abs/math-ph/0401004",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "selected-author-manuscript-passages",
+        "locators": [
+          "Section 1.2, pages 3-4, Equations 1-2: stability of the first and second kind, extensive energy and the role of the exclusion principle",
+          "Sections 2.1-2.2, pages 8-9, Equation 7: stability of the second kind for fermions and its failure for charged bosons"
+        ],
+        "limit": "Read arXiv version 1, pages 1-14 and the reference list; the sections on relativity, magnetic fields and quantum electrodynamics were not read. A survey by one of the authors of the proofs: it reports the theorems of Dyson and Lenard, of Lieb and Thirring, of Dyson and of Conlon, Lieb and Yau with citations and does not reproduce the proofs, which were not read. Nonrelativistic quantum systems of electrons and nuclei with Coulomb forces in three space dimensions; nothing is stated about solitons of a classical field."
+      }
+    },
+    {
+      "id": "battye2002-skyrmions",
+      "kind": "research-publication",
+      "title": "Skyrmions, Fullerenes and Rational Maps",
+      "authors": [
+        "Richard A. Battye",
+        "Paul M. Sutcliffe"
+      ],
+      "year": 2002,
+      "doi": "10.1142/S0129055X02001065",
+      "url": "https://arxiv.org/abs/hep-th/0103026",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-selected-sections",
+        "locators": [
+          "Section 1.2, pages 3-4, Equations 1.1-1.4: Skyrme model, integer baryon number and the Faddeev-Bogomolny bound",
+          "Section 4, pages 44-45, Table 14: energies, ionization energies and binding energies of Skyrmions with baryon number up to 22",
+          "Section 5.5, page 53: single-shell structure of the minimal-energy Skyrmions and the expected crystal at larger charge"
+        ],
+        "limit": "Read arXiv version 1, pages 1-9, 15-21 and 38-58; the numerical algorithms and the sections on single charges were not read, the figures only through their captions, and the journal version (Rev. Math. Phys. 14, 29) was not read. Classical static energies of the Skyrme model without a pion mass term and without a Coulomb interaction. The integer charge and the energy bound are analytic; every result on charges above one is numerical, and the authors do not prove that the states are global minima."
+      }
+    },
+    {
+      "id": "gidas1979-symmetry-maximum-principle",
+      "kind": "research-publication",
+      "title": "Symmetry and Related Properties via the Maximum Principle",
+      "authors": [
+        "B. Gidas",
+        "Wei-Ming Ni",
+        "L. Nirenberg"
+      ],
+      "year": 1979,
+      "doi": "10.1007/BF01221125",
+      "url": "https://doi.org/10.1007/BF01221125",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "scanned-article-selected-pages",
+        "locators": [
+          "Section 1.1, pages 209-210, Theorem 1 and Equation 1.1: radial symmetry of positive solutions in a ball",
+          "Section 2.5, page 221, Theorem 1': nonlinearities that depend on the radius, and a positive solution without spherical symmetry",
+          "Section 1.2, pages 211-212, Theorem 4, Equations 1.8-1.9 and Proposition 1: rotational symmetry in the whole space under a power-law expansion at infinity"
+        ],
+        "limit": "Read from a scan of the journal article kept by the Internet Archive: pages 209-212, 221, 236 and 243 as page images and pages 213, 215 and 230-231 as text; the other pages were only searched and the proofs were not read. One scalar equation and positive solutions throughout. The whole-space theorem assumes a power-law expansion at infinity and does not cover solutions that decay exponentially."
+      }
+    },
+    {
+      "id": "busca2000-symmetry-elliptic-systems",
+      "kind": "research-publication",
+      "title": "Symmetry results for semilinear elliptic systems in the whole space",
+      "authors": [
+        "Jérôme Busca",
+        "Boyan Sirakov"
+      ],
+      "year": 2000,
+      "doi": "10.1006/jdeq.1999.3701",
+      "url": "https://hal.science/hal-00004758",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "full-author-manuscript",
+        "locators": [
+          "Introduction, manuscript pages 1-3, Equation 1, hypotheses H1-H4 and Theorem 1: radial symmetry about one point for cooperative, fully coupled systems",
+          "Section 3, manuscript pages 14-16: a three-equation system with a component that is not radial, and the open case of non-cooperative systems"
+        ],
+        "limit": "Read in full as the author version deposited on HAL (17 manuscript pages) from an Internet Archive snapshot; the journal version (J. Differential Equations 163, 41-56) was not read, so its page and theorem numbers were not checked, and the proofs were not verified. Classical solutions with every component positive, in two or more space dimensions. Cooperativity is required for all values of the fields, and the paper proves nothing for systems that are not cooperative."
+      }
+    },
+    {
+      "id": "volkov2002-spinning-qballs",
+      "kind": "research-publication",
+      "title": "Spinning Q-Balls",
+      "authors": [
+        "Mikhail S. Volkov",
+        "Erik Wöhnert"
+      ],
+      "year": 2002,
+      "doi": "10.1103/PhysRevD.66.085003",
+      "url": "https://arxiv.org/abs/hep-th/0205157",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "open-access-preprint-full-text",
+        "locators": [
+          "Section II, pages 6-7, Equations 4-10: complex scalar model and the spherically symmetric Q-ball",
+          "Sections IV-V, pages 11-14, Equations 20-31: spinning ansatz with a phase winding, angular momentum J = NQ and the amplitude equation",
+          "Section V, pages 16-18, Tables I-II: numerical method, shape and energies of spinning Q-balls at fixed charge"
+        ],
+        "limit": "Read arXiv version 3 (21 pages) in full from its source; the figures were not viewed and the journal version (Phys. Rev. D 66, 085003) was not read. Numerical evidence for one complex field with a sextic potential in three space dimensions and a reduction to two; the solutions come from a truncated expansion and their stability is not analysed. That the lowest state is spherical is assumed with a citation, not proved."
+      }
     }
   ],
   "claims": [
@@ -23981,7 +24447,7 @@
     {
       "id": "F07",
       "kind": "review-finding",
-      "statement": "The independent-field variation is underspecified in the source; the declared free cubic case is unbounded below, and tested stabilized cases fail full objecthood.",
+      "statement": "The independent-field variation is underspecified in the source; the declared free cubic case is unbounded below, and the tested stabilized static cases fail full objecthood.",
       "scope": "model-specific-negative-result",
       "status": "case-negative",
       "citations": [
@@ -24134,6 +24600,587 @@
       "checkIds": [],
       "limitations": [
         "The scope is the stated equations, representation, reviewed text or declared numerical model; no general empirical conclusion follows."
+      ]
+    },
+    {
+      "id": "F13",
+      "kind": "review-finding",
+      "statement": "In the declared 1+1 model with three complex fields, the cubic closure term, a stabilizing quartic term and rotating phases, five of six declared nodes pass every objecthood gate. Each is a localized stationary state with two conserved charges whose unconstrained second variation has one negative direction matched by one positive eigenvalue of the charge response. Four of the five have less energy than free quanta that carry the same two charges; the fifth lies 0.7 % above that energy, so it is stable only against small perturbations.",
+      "scope": "model-specific-positive-result",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "PDF pages 21, 22, 23, 24, 25, 26",
+          "role": "limits",
+          "note": "Passages under review; the manuscript specifies neither rotating phases nor a conserved charge."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F13",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/nodes",
+          "role": "supports",
+          "note": "Gate outcomes, charges, negative directions and charge responses of the declared nodes."
+        },
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "count_criterion(): recomputes the count criterion from the stored rows, with the inspected unstable branch as negative control."
+        },
+        {
+          "sourceId": "debievre2015-orbital-stability",
+          "locator": "Section 10.3, pages 70-72, Equations 10.14-10.19 and Proposition 10.8: slope condition with one negative direction",
+          "role": "method",
+          "note": "Stability of a standing wave with one negative direction compensated by the slope condition."
+        },
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.1, pages 3-5, Equations 5-15: conserved charge, energy at fixed charge and stationary ansatz",
+          "role": "provenance",
+          "note": "The class of the object: a stationary state with a rotating phase at fixed conserved charge."
+        }
+      ],
+      "checkIds": [
+        "charged-node-count-criterion"
+      ],
+      "limitations": [
+        "A model solution in one space dimension under the declared functional; no physical instance is admitted. Three space dimensions are treated in F19; two are not.",
+        "One declared node satisfies the count criterion and still fails the dynamic probes; the criterion is necessary for the declared gates, not sufficient.",
+        "The table is reproduced by the case runner within a tolerance and by independent Python references; the canonical check replays the stored rows and does not rerun the solver."
+      ]
+    },
+    {
+      "id": "F14",
+      "kind": "review-finding",
+      "statement": "In the same model no two-node state persists in one shared field: all 14 stationary two-node states depart under perturbation, the other searched configurations have no stationary state, and none of 7 evaluated pairs of larger nodes is bound. The node energy is concave in charge at every qualified node, so merging into one node of the total charge releases energy.",
+      "scope": "model-specific-negative-result",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "PDF pages 27, 28, 29, 30, 31, 32",
+          "role": "limits",
+          "note": "Passages under review; the manuscript is not cited as confirmation of this finding."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F14",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/pairs",
+          "role": "supports",
+          "note": "Two-node states of the declared nodes in one shared field."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/ladder",
+          "role": "supports",
+          "note": "Pairs of larger nodes and their binding fractions."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/fusion",
+          "role": "supports",
+          "note": "Energy released when two nodes merge."
+        },
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "no_shared_field_ensemble(): recomputes the absence of persistent states, the concavity and the released energy."
+        },
+        {
+          "sourceId": "battye2000-qball-dynamics",
+          "locator": "Section 3, pages 7-16, Figures 3-12: two Q-balls on the line, phase-dependent interaction, coalescence, charge transfer and fission",
+          "role": "supports",
+          "note": "Published simulations of single-field Q-balls: in-phase pairs attract and coalesce, out-of-phase pairs repel, other phases transfer charge."
+        },
+        {
+          "sourceId": "battye2000-qball-dynamics",
+          "locator": "Section 7, pages 33-34: summary of two-Q-ball interactions in one, two and three space dimensions",
+          "role": "supports",
+          "note": "The same picture in one, two and three space dimensions; no bound state of separate Q-balls is reported."
+        },
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.4, pages 7-8, Equations 25-29: absolute stability, classical stability and stability against fission",
+          "role": "method",
+          "note": "The condition for classical stability is identical to that of stability against fission: a stable node has an energy concave in charge."
+        }
+      ],
+      "checkIds": [
+        "shared-field-no-ensemble"
+      ],
+      "limitations": [
+        "One space dimension, one shared field triplet and the declared functional without a repulsion. A static repulsion between densities and three space dimensions are treated in F19–F21; a mediating field with its own dynamics and internal wave numbers are not tested.",
+        "The evaluated set of two-node states is the finite set found by the declared search.",
+        "The published simulations concern a single complex field with another potential and follow two-soliton initial data for finite times."
+      ]
+    },
+    {
+      "id": "F15",
+      "kind": "review-finding",
+      "statement": "When each node has its own three fields, all five evaluated pairs persist, while the pairs in one shared field in the same box depart. Persistence of a pair therefore requires that the members remain distinct carriers, which the source does not specify.",
+      "scope": "model-specific-positive-result",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "PDF pages 27, 28, 29, 30, 31, 32",
+          "role": "limits",
+          "note": "Passages under review; the manuscript is not cited as confirmation of this finding."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F15",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/ownField",
+          "role": "supports",
+          "note": "Own-field pairs and the shared-field pairs in the same box."
+        },
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "own_field_persistence(): recomputes the outcome of the own-field pairs against the shared-field ones."
+        }
+      ],
+      "checkIds": [
+        "own-field-pair-persistence"
+      ],
+      "limitations": [
+        "A doubled field content is an added model assumption, not a result about one shared field.",
+        "One space dimension and the declared functional; no physical instance."
+      ]
+    },
+    {
+      "id": "F16",
+      "kind": "review-finding",
+      "statement": "Propagating modes with ω = sqrt(m² + k²) close a resonant triad only when the sum mode has m3 ≥ m1 + m2; three modes of one closure parameter cannot be resonant. The declared nodes with equal parameters are bound states below the mass of each field, not triads of propagating modes.",
+      "scope": "conditional-derivation",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "PDF pages 12, 13, 19, 20",
+          "role": "limits",
+          "note": "Passages under review; the manuscript is not cited as confirmation of this finding."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F16",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "triad_resonance_mass_threshold(): the bound on a grid, the equal-mass case, the threshold ray and a resonant pair above the threshold."
+        },
+        {
+          "sourceId": "gallet2015-klein-gordon-wave-turbulence",
+          "locator": "Appendix A, pages 27-29: three-wave resonances of the massive and massless Klein-Gordon branches",
+          "role": "supports",
+          "note": "Three modes of one massive Klein-Gordon branch have no resonant triad; a massive mode resonates with two massless ones."
+        },
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 1, pages 1-3, Equations 1.1-1.10: three-wave resonance conditions and triad equations from the cubic Hamiltonian",
+          "role": "method",
+          "note": "Resonance conditions on the wave vectors and frequencies of a triad."
+        }
+      ],
+      "checkIds": [
+        "triad-resonance-mass-threshold"
+      ],
+      "limitations": [
+        "The inequality is elementary and holds for the declared dispersion relation; other dispersion relations admit other triads.",
+        "The published source works one massive and one massless branch and does not state the general mass condition."
+      ]
+    },
+    {
+      "id": "F17",
+      "kind": "review-finding",
+      "statement": "None of the published mechanisms read for this review yields an ensemble of separate nodes in one classical field. The maximal charge claimed for a soliton with a long-range gauge repulsion was defined by dE/dQ = m, which the relation dE/dQ = ω < m excludes; a maximal charge remains a property of particular potentials. A topological charge fixes the total charge, not the number of objects: Skyrmions of baryon number up to 22 are single shells. A proved case of energy proportional to the number of constituents is quantum Coulomb matter of fermions; for charged bosons the bound fails.",
+      "scope": "open-model-obligation",
+      "status": "unresolved",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "PDF pages 27, 28, 29, 30, 31, 32",
+          "role": "limits",
+          "note": "Passages under review; the manuscript is not cited as confirmation of this finding."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F17",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "lee1989-gauged-qballs",
+          "locator": "Preprint abstract and Section 1, pages 1-2: a maximal charge of gauged Q-balls from the Coulomb repulsion",
+          "role": "provenance",
+          "note": "The claim under dispute: beyond a maximal charge the Coulomb energy of an added charge exceeds the energy gained, so bulk matter of this kind cannot exist."
+        },
+        {
+          "sourceId": "lee1989-gauged-qballs",
+          "locator": "Preprint Sections 2-3, pages 6 and 10, Equations 2.19 and 3.13-3.17: the maximal charge defined by dE/dQ = μ and its thin-wall estimate",
+          "role": "provenance",
+          "note": "The maximal charge is found by setting dE/dQ equal to the mass of a free particle."
+        },
+        {
+          "sourceId": "gulamov2014-gauged-qballs",
+          "locator": "Section 3.1, pages 3-4, Equations 12-15: the relation dE/dQ = ω for gauged Q-balls",
+          "role": "supports",
+          "note": "Equation 15: dE/dQ = ω for any gauged Q-ball of the ansatz."
+        },
+        {
+          "sourceId": "gulamov2014-gauged-qballs",
+          "locator": "Section 3.2, pages 5-8, Equations 16-29: stability against decay into free particles, the maximal charge and stability against fission",
+          "role": "supports",
+          "note": "Since ω is below the mass, the defining condition of the earlier estimate cannot be met; a maximal charge may still follow from the potential, and stability against fission is not settled in general."
+        },
+        {
+          "sourceId": "battye2002-skyrmions",
+          "locator": "Section 1.2, pages 3-4, Equations 1.1-1.4: Skyrme model, integer baryon number and the Faddeev-Bogomolny bound",
+          "role": "supports",
+          "note": "The topological charge is an integer and bounds the energy from below."
+        },
+        {
+          "sourceId": "battye2002-skyrmions",
+          "locator": "Section 4, pages 44-45, Table 14: energies, ionization energies and binding energies of Skyrmions with baryon number up to 22",
+          "role": "supports",
+          "note": "Every state of charge 2 to 22 is bound against removal of one Skyrmion and against splitting into single ones."
+        },
+        {
+          "sourceId": "battye2002-skyrmions",
+          "locator": "Section 5.5, page 53: single-shell structure of the minimal-energy Skyrmions and the expected crystal at larger charge",
+          "role": "supports",
+          "note": "Each minimal-energy state is one shell; no maximal charge is found."
+        },
+        {
+          "sourceId": "lieb2004-stability-of-matter",
+          "locator": "Section 1.2, pages 3-4, Equations 1-2: stability of the first and second kind, extensive energy and the role of the exclusion principle",
+          "role": "supports",
+          "note": "Energy bounded below in proportion to the number of particles, and the statement that with Coulomb forces the exclusion principle is essential."
+        },
+        {
+          "sourceId": "lieb2004-stability-of-matter",
+          "locator": "Sections 2.1-2.2, pages 8-9, Equation 7: stability of the second kind for fermions and its failure for charged bosons",
+          "role": "supports",
+          "note": "The bound holds for fermions and fails for charged bosons, whose energy falls faster than the number of particles."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The two papers on the maximal charge treat one complex field with a gauge field in three space dimensions and one soliton; the criticism is analytic, its examples are linear in the gauge field, and the earlier paper was read as its preprint.",
+        "The Skyrmion states are numerical minima of one model up to baryon number 22; other topological solitons, including ones that repel, were not reviewed.",
+        "The theorems on the stability of matter concern quantum particles with Coulomb forces and were read in a survey by one of their authors, not in the original proofs; they do not address solitons of a classical field.",
+        "The declared three-field model was tested with none of these mechanisms. F20 tests it with a static repulsion between densities, which is not a gauge field with its own dynamics."
+      ]
+    },
+    {
+      "id": "F18",
+      "kind": "review-finding",
+      "statement": "A node has no direction by itself where the functional has none. Positive stationary profiles that decay at infinity are proved to be radially symmetric about one common point and decreasing, for one field and for cooperative, fully coupled systems of fields. Published solitons with a direction leave these hypotheses: spinning Q-balls carry a phase winding around an axis, their amplitude vanishes on it, and at equal charge their energy exceeds that of the spherical state. In the declared functional the quartic term can outweigh the cubic coupling, so the coupling is not cooperative for all field values; the theorem is therefore not applied to its nodes.",
+      "scope": "open-model-obligation",
+      "status": "unresolved",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "Full reviewed text, pages 1–36",
+          "role": "limits",
+          "note": "Passages under review; the manuscript is not cited as confirmation of this finding."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F18",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "gidas1979-symmetry-maximum-principle",
+          "locator": "Section 1.1, pages 209-210, Theorem 1 and Equation 1.1: radial symmetry of positive solutions in a ball",
+          "role": "supports",
+          "note": "Theorem 1: a positive solution that vanishes on the boundary of a ball is radially symmetric and decreasing, whatever the nonlinearity."
+        },
+        {
+          "sourceId": "gidas1979-symmetry-maximum-principle",
+          "locator": "Section 2.5, page 221, Theorem 1': nonlinearities that depend on the radius, and a positive solution without spherical symmetry",
+          "role": "supports",
+          "note": "A nonlinearity that depends on the radius and does not decrease in it admits a positive solution without spherical symmetry."
+        },
+        {
+          "sourceId": "busca2000-symmetry-elliptic-systems",
+          "locator": "Introduction, manuscript pages 1-3, Equation 1, hypotheses H1-H4 and Theorem 1: radial symmetry about one point for cooperative, fully coupled systems",
+          "role": "supports",
+          "note": "Theorem 1: all components are radially symmetric about one point and decreasing; for one equation the hypotheses reduce to a nonlinearity that does not increase near zero."
+        },
+        {
+          "sourceId": "busca2000-symmetry-elliptic-systems",
+          "locator": "Section 3, manuscript pages 14-16: a three-equation system with a component that is not radial, and the open case of non-cooperative systems",
+          "role": "supports",
+          "note": "A cooperative system of three equations that is not fully coupled has a positive component that is not radial; whether symmetry holds without cooperativity is left open."
+        },
+        {
+          "sourceId": "volkov2002-spinning-qballs",
+          "locator": "Sections IV-V, pages 11-14, Equations 20-31: spinning ansatz with a phase winding, angular momentum J = NQ and the amplitude equation",
+          "role": "supports",
+          "note": "The direction is carried by the phase winding: angular momentum J = NQ, an amplitude that vanishes at the origin and a centrifugal term in the amplitude equation."
+        },
+        {
+          "sourceId": "volkov2002-spinning-qballs",
+          "locator": "Section V, pages 16-18, Tables I-II: numerical method, shape and energies of spinning Q-balls at fixed charge",
+          "role": "supports",
+          "note": "Strongly non-spherical energy density; at the same charge every spinning solution found has more energy than the spherical one."
+        },
+        {
+          "sourceId": "volkov2002-spinning-qballs",
+          "locator": "Section II, pages 6-7, Equations 4-10: complex scalar model and the spherically symmetric Q-ball",
+          "role": "provenance",
+          "note": "The reference state: the non-spinning Q-ball of the spherically symmetric ansatz."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The symmetry theorems require positive profiles, no dependence on position that grows outward, a nonlinearity that does not increase near zero and, for several fields, a cooperative and fully coupled system; the whole-space theorem is stated for two or more space dimensions.",
+        "The theorems were read as statements and their proofs were not read; the 1979 paper was read in selected pages of a scan and the paper on systems in its author version.",
+        "The spinning solutions are numerical evidence for one complex field with a sextic potential, without a stability analysis.",
+        "That the coupling of the declared functional is not cooperative for all field values means the theorem is silent there, not that its nodes are asymmetric. The nodes computed in three space dimensions are spherical and stable against deformations up to l = 4 (F19); stationary states without spherical symmetry were not searched for."
+      ]
+    },
+    {
+      "id": "F19",
+      "kind": "review-finding",
+      "statement": "The node of the declared model exists in three space dimensions. All six declared nodes are spherically symmetric stationary states with 0.70 to 0.98 of the energy of free quanta that carry the same two charges. Each has one negative direction of its unconstrained second variation, in the spherical sector, matched by one negative eigenvalue of E''(Q), and no other in the angular sectors l = 0 to 4, so the count criterion holds. Without a repulsion nothing bounds a node: the energy per charge falls along all six branches as far as they were followed, and two nodes released 2 or 2.5 node radii apart merge in 12 of 12 cases.",
+      "scope": "model-specific-positive-result",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "PDF pages 21, 22, 23, 24, 25, 26",
+          "role": "limits",
+          "note": "Passages under review; the manuscript specifies neither rotating phases nor a conserved charge."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F19",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/declaredNodes",
+          "role": "supports",
+          "note": "Energies, charges, negative directions per angular sector and curvature of the energy in charge of the declared nodes."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/branches",
+          "role": "supports",
+          "note": "Branches without a repulsion: no minimum of the energy per charge."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/pairs",
+          "role": "supports",
+          "note": "Pairs released without a repulsion."
+        },
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "node_in_three_dimensions(): recomputes the count per angular sector, the absence of a minimum without a repulsion and the outcome of the pairs."
+        },
+        {
+          "sourceId": "debievre2015-orbital-stability",
+          "locator": "Section 10.3, pages 70-72, Equations 10.14-10.19 and Proposition 10.8: slope condition with one negative direction",
+          "role": "method",
+          "note": "Stability of a standing wave with one negative direction compensated by the slope condition."
+        },
+        {
+          "sourceId": "battye2000-qball-dynamics",
+          "locator": "Section 7, pages 33-34: summary of two-Q-ball interactions in one, two and three space dimensions",
+          "role": "supports",
+          "note": "Published simulations of single-field Q-balls report the same picture in one, two and three space dimensions: in-phase pairs coalesce."
+        }
+      ],
+      "checkIds": [
+        "node-in-three-dimensions"
+      ],
+      "limitations": [
+        "Model solutions of the declared functional; no physical instance is admitted.",
+        "The declared nodes are stable by the count criterion and were not followed in time; the evolution was computed for pairs and for the nodes under a repulsion.",
+        "In three space dimensions the states are spherically symmetric, the second variation is evaluated for l = 0 to 4 and the evolution is axisymmetric; states and motions without axial symmetry are not computed.",
+        "The tables are reproduced by the case runners within a tolerance; no second implementation reproduces them, and the canonical check replays the stored rows without rerunning the solvers."
+      ]
+    },
+    {
+      "id": "F20",
+      "kind": "review-finding",
+      "statement": "An added repulsion between densities gives the node a preferred charge and keeps nodes apart; it binds none. The energy per charge has a minimum at a finite charge on 17 of 18 branches in one space dimension and on 16 of 18 in three. The node at the minimum has no negative direction, is stable by the count criterion, and no probe moves it. Two such nodes released apart move apart, in 17 of 17 cases in one dimension and in 12 of 12 at 2.5 node radii in three, where the same pairs without the repulsion merge. The overlap energy of two nodes is repulsive at every evaluated distance in three dimensions, and its deepest attraction in one dimension is 3.1e-6 of the pair energy, below the 4e-4 required for a bound pair. In one dimension two nodes between walls form a stationary pair in 17 of 17 cases. Released in contact in three dimensions, two nodes fuse in 8 of 12 cases.",
+      "scope": "model-specific-result-under-an-added-assumption",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "PDF pages 27, 28, 29, 30, 31, 32",
+          "role": "limits",
+          "note": "Passages under review; the manuscript is not cited as confirmation of this finding."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F20",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "finite-range",
+          "locator": "/branches",
+          "role": "supports",
+          "note": "One space dimension: minimum of the energy per charge and the count at the minimum."
+        },
+        {
+          "sourceId": "finite-range",
+          "locator": "/nodeProbes",
+          "role": "supports",
+          "note": "One space dimension: probes of the node at the minimum."
+        },
+        {
+          "sourceId": "finite-range",
+          "locator": "/pairs",
+          "role": "supports",
+          "note": "One space dimension: pairs released with and without the repulsion."
+        },
+        {
+          "sourceId": "finite-range",
+          "locator": "/overlap",
+          "role": "supports",
+          "note": "One space dimension: overlap energy of two nodes."
+        },
+        {
+          "sourceId": "finite-range",
+          "locator": "/boxed",
+          "role": "supports",
+          "note": "One space dimension: pairs between walls."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/branches",
+          "role": "supports",
+          "note": "Three space dimensions: minimum of the energy per charge and the count at the minimum."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/nodeProbes",
+          "role": "supports",
+          "note": "Three space dimensions: probes of the node at the minimum."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/pairs",
+          "role": "supports",
+          "note": "Three space dimensions: pairs released in contact, at 2.5 and at 4 node radii."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/overlap",
+          "role": "supports",
+          "note": "Three space dimensions: overlap energy of two nodes."
+        },
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "preferred_charge_under_repulsion(): recomputes the minima, the counts, the outcomes of probes and pairs and the sign of the overlap energy in both tables."
+        },
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.4, pages 7-8, Equations 25-29: absolute stability, classical stability and stability against fission",
+          "role": "method",
+          "note": "A node whose energy is concave in charge is stable against fission and gains energy by merging; a minimum of the energy per charge removes that gain above it."
+        }
+      ],
+      "checkIds": [
+        "repulsion-preferred-charge"
+      ],
+      "limitations": [
+        "The repulsion is an added assumption: a static term between densities, put in by hand, without dynamics of its own. The source does not contain it.",
+        "Three ranges in one space dimension; in three, two strengths of Coulomb type and one range of 10. One branch in one dimension and two in three have no minimum, and in three dimensions the evolution was computed for 12 of the 16 nodes at a minimum.",
+        "Pairs are followed for 400 time units. At 4 node radii in three dimensions 9 of 12 pairs move apart and 3 show neither outcome in that time.",
+        "No bound pair is found in the evaluated states; this does not exclude binding by a mechanism outside the declared functional.",
+        "In three space dimensions the states are spherically symmetric, the second variation is evaluated for l = 0 to 4 and the evolution is axisymmetric; states and motions without axial symmetry are not computed.",
+        "The tables are reproduced by the case runners within a tolerance; no second implementation reproduces them, and the canonical check replays the stored rows without rerunning the solvers."
+      ]
+    },
+    {
+      "id": "F21",
+      "kind": "review-finding",
+      "statement": "A node well above the preferred charge does not persist. In three space dimensions its centre becomes less dense than the shell around it, on 12 of 16 branches from 1.0 to 2.5 preferred charges, and the sphere loses stability in the quadrupole sector l = 2: at 3.6 to 3.9 preferred charges under a repulsion of Coulomb type (4 branches) and at 2.0 to 2.2 under a range of 10 (4 branches). Stretched by 2 %, a node above this onset divides in 6 of 6 cases, into two equal nodes or two equal nodes with a smaller one between them, and below the onset it stays whole in 7 of 7. In one space dimension a lump of three preferred charges breaks into two to five fragments in 12 of 12 cases. The loss of the spherical shape gives the node a direction, but the outcome is division into spherical nodes; no persistent node with a direction was found.",
+      "scope": "model-specific-result-under-an-added-assumption",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "topology",
+          "locator": "PDF pages 27, 28, 29, 30, 31, 32",
+          "role": "limits",
+          "note": "Passages under review; the manuscript is not cited as confirmation of this finding."
+        },
+        {
+          "sourceId": "review",
+          "locator": "F21",
+          "role": "supports",
+          "note": "Internal argument and its stated scope."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/branches",
+          "role": "supports",
+          "note": "Charge from which the centre is less dense than the shell, and charge and sector where the sphere loses stability."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/fission",
+          "role": "supports",
+          "note": "Stretched nodes below and above the onset: fragments, their charges and the elongation."
+        },
+        {
+          "sourceId": "finite-range",
+          "locator": "/fission",
+          "role": "supports",
+          "note": "One space dimension: fragments of a lump of three preferred charges."
+        },
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "large_node_divides(): recomputes the onsets, their sector and the outcomes below and above the onset."
+        }
+      ],
+      "checkIds": [
+        "large-node-division"
+      ],
+      "limitations": [
+        "The repulsion is an added assumption: a static term between densities, put in by hand, without dynamics of its own. The source does not contain it.",
+        "The onset is found on 8 of the 16 branches with a preferred charge; on the others the branch ends before it. Division was followed on 6 of these branches above the onset and on 7 below, for up to 1200 time units and one stretch of 2 % along the axis.",
+        "The evolution is axisymmetric: a division that breaks the axial symmetry, and fragments off the axis, are not computed. Only the sectors l = 0 to 4 of the second variation are evaluated.",
+        "What the fragments do later, and whether a node with a direction exists outside the evaluated branches, was not examined.",
+        "The tables are reproduced by the case runners within a tolerance; no second implementation reproduces them, and the canonical check replays the stored rows without rerunning the solvers."
       ]
     },
     {
@@ -24364,7 +25411,7 @@
     {
       "id": "D-crt-node",
       "kind": "author-definition",
-      "statement": "A proposed localized persistent carrier, admitted only after every declared objecthood gate passes. The existing expanded case admits none.",
+      "statement": "A proposed localized persistent carrier, admitted only after every declared objecthood gate passes. Static candidates of the expanded case pass none. In the declared model with rotating phases five of six declared nodes pass every gate in one space dimension, and all six are stationary and stable by the count criterion in three, as model solutions. No physical instance is admitted.",
       "scope": "Author concept, interpreted with explicit obligations",
       "status": "definition",
       "citations": [
@@ -24414,7 +25461,7 @@
     {
       "id": "D-ensemble",
       "kind": "author-definition",
-      "statement": "A proposed collection of admitted CRT carriers with a specified coupling and demonstrated collective persistence; no such input cohort exists in the current case.",
+      "statement": "A proposed collection of admitted CRT carriers with a specified coupling and demonstrated collective persistence. In the declared model two nodes in one shared field merge, and pairs persist when each node has its own fields. With an added repulsion between densities the nodes of one field keep one preferred charge and stay apart, in one and in three space dimensions, but none are bound. No published mechanism read for the review binds separate nodes of one classical field.",
       "scope": "Author concept, interpreted with explicit obligations",
       "status": "definition",
       "citations": [
@@ -24689,7 +25736,7 @@
     {
       "id": "D-anisotropy",
       "kind": "author-definition",
-      "statement": "A proposed directional criterion whose specific derivation and observables remain unresolved in the reviewed foundation paper.",
+      "statement": "A proposed directional criterion whose specific derivation and observables remain unresolved in the reviewed foundation paper. Where the functional has no preferred direction and the coupling is cooperative, a positive stationary profile is radially symmetric, so a direction needs a stated source. In the declared model a node made too large under an added repulsion loses its spherical shape and divides; it does not keep a direction.",
       "scope": "Author concept, interpreted with explicit obligations",
       "status": "definition",
       "citations": [
@@ -24810,6 +25857,37 @@
       "checkIds": [],
       "limitations": [
         "Using this as a CRT admission obligation is a project proposal, not an application already proven to meet the SEM theorem."
+      ]
+    },
+    {
+      "id": "M-closure-charge",
+      "kind": "method",
+      "statement": "For complex fields whose functional is unchanged by a phase rotation, the Noether charge of that rotation is conserved, and a stationary state with a rotating phase is a critical point of the energy at fixed charge with the frequency as Lagrange multiplier. A resonant triad of weakly interacting waves has two independent quadratic invariants.",
+      "scope": "Method imported with a declared applicability boundary",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.1, pages 3-5, Equations 5-15: conserved charge, energy at fixed charge and stationary ansatz",
+          "role": "method",
+          "note": "Conserved charge, energy at fixed charge with a Lagrange multiplier and the stationary ansatz."
+        },
+        {
+          "sourceId": "battye2000-qball-dynamics",
+          "locator": "Section 2, pages 3-6, Equations 2.1-2.12: complex scalar model, Noether charge, stationary ansatz, frequency range and stability against decay",
+          "role": "method",
+          "note": "Noether current and charge of the complex scalar model."
+        },
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 2, pages 4-5, Theorem 1 and Equations 2.4-2.7: quadratic invariants of a triad",
+          "role": "method",
+          "note": "The two quadratic invariants of a triad."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The published statements concern a single complex field and a weakly interacting triad; the declared three-field functional combines them, and its two charges are checked separately on the functional itself."
       ]
     },
     {
@@ -137270,6 +138348,513 @@
       "contextIds": [
         "ce-mensch2015-vesicle-release-myelination"
       ]
+    },
+    {
+      "id": "CE-0.5-0.25-charge-is-the-noether-charge-of-the-functional",
+      "kind": "method",
+      "statement": "In the published complex scalar models the conserved charge is the Noether charge of the phase symmetry of the Lagrangian, and the stationary state with a rotating phase is found by minimising the energy at fixed charge with the frequency as Lagrange multiplier. This is a model derivation for Admissibility Variational Functional → Conserved Closure Charge in the arising role: without a variational functional and its phase symmetry no such charge is defined.",
+      "scope": "Cause 0.5 > 0.25 (arising): Noether charge of a complex scalar Lagrangian with a phase symmetry; a published model class, not the functional of the source manuscript.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "battye2000-qball-dynamics",
+          "locator": "Section 2, pages 3-6, Equations 2.1-2.12: complex scalar model, Noether charge, stationary ansatz, frequency range and stability against decay",
+          "role": "method",
+          "note": "Equations 2.1-2.3: Lagrangian, Noether current and charge."
+        },
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.1, pages 3-5, Equations 5-15: conserved charge, energy at fixed charge and stationary ansatz",
+          "role": "method",
+          "note": "Equations 5-10: current, charge and energy at fixed charge with a Lagrange multiplier."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A single complex field with a potential of its modulus; the Level-0 functional of the source manuscript declares no phase symmetry.",
+        "A derivation inside a model class, not an observation."
+      ]
+    },
+    {
+      "id": "CE-0.6-0.25-closure-symmetry-fixes-two-charges",
+      "kind": "review-finding",
+      "statement": "The closure term Re(ψ1ψ2ψ3) of the declared functional is unchanged exactly under the two-parameter family of phase rotations whose phases sum to zero and changes under a rotation of one field alone, while the quadratic and quartic terms are unchanged under any rotation. The triadic closure therefore fixes two conserved charges, N1 − N3 and N2 − N3, instead of three. This is a model derivation for Triadic Resonant Closure (CRT Condition) → Conserved Closure Charge in the arising role.",
+      "scope": "Cause 0.6 > 0.25 (arising): phase symmetry of the declared three-field functional, checked on finite samples; not a statement about the functional of the source manuscript.",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "closure_phase_symmetry(): zero-sum rotations leave the closure term unchanged and single-field rotations change it."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/nodes",
+          "role": "supports",
+          "note": "The frequencies of every declared node sum to zero."
+        }
+      ],
+      "checkIds": [
+        "closure-phase-symmetry"
+      ],
+      "limitations": [
+        "A finite numerical witness of an elementary identity, on the declared functional only.",
+        "Conservation follows from the symmetry through Noether's theorem, which the check does not re-derive."
+      ]
+    },
+    {
+      "id": "CE-0.6-0.25-triad-has-two-quadratic-invariants",
+      "kind": "method",
+      "statement": "For three weakly interacting waves in a resonant triad of a Hamiltonian wave system, the triad equations have two independent quadratic invariants, |b1|² + |b3|² and |b2|² + |b3|² with mode 3 the sum mode (Manley-Rowe invariants). This is a model derivation for Triadic Resonant Closure (CRT Condition) → Conserved Closure Charge in the arising role: the invariants are a property of the triad coupling.",
+      "scope": "Cause 0.6 > 0.25 (arising): quadratic invariants of an isolated triad in a weakly nonlinear Hamiltonian wave system.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 2, pages 4-5, Theorem 1 and Equations 2.4-2.7: quadratic invariants of a triad",
+          "role": "method",
+          "note": "Theorem 1 and Equations 2.6-2.7."
+        },
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 1, pages 1-3, Equations 1.1-1.10: three-wave resonance conditions and triad equations from the cubic Hamiltonian",
+          "role": "method",
+          "note": "Equations 1.1-1.10: resonance conditions and the triad equations."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Weakly nonlinear amplitude equations for discrete wave vectors; the declared nodes are strongly nonlinear localized states.",
+        "The invariants are given for the triad equations, not for a full field theory."
+      ]
+    },
+    {
+      "id": "CE-0.25-0.8-node-is-a-saddle-held-at-fixed-charge",
+      "kind": "review-finding",
+      "statement": "Every qualified node of the declared model carries nonzero closure charges and has one negative direction of its unconstrained second variation, matched by one positive eigenvalue of the charge response: the node is a saddle of the energy functional and persists only at fixed charge. This is a model derivation for Conserved Closure Charge → Resonant Localized Configuration (CRT-Node) in the arising role.",
+      "scope": "Cause 0.25 > 0.8 (arising): the five qualified nodes of the declared three-field model in one space dimension.",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "saddle_at_free_charge(): charges, negative directions and charge responses of the qualified nodes."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/nodes",
+          "role": "supports",
+          "note": "Stored rows of the declared nodes."
+        }
+      ],
+      "checkIds": [
+        "node-saddle-at-free-charge"
+      ],
+      "limitations": [
+        "Model solutions in one space dimension; no physical instance.",
+        "The stored rows are replayed; the solver is rerun by the case runner, not by the canonical check."
+      ]
+    },
+    {
+      "id": "CE-0.25-0.8-stationary-charge-evades-the-scaling-argument",
+      "kind": "method",
+      "statement": "Derrick's scaling argument excludes stable, time-independent, localized solutions of scalar field equations with a potential in more than one space dimension. Solutions periodic in time with a conserved Noether charge are not covered by it, and for suitable potentials such localized stable solutions exist (Q-balls); at zero charge the virial relation of a Q-ball reduces to Derrick's theorem. This is a model derivation for Conserved Closure Charge → Resonant Localized Configuration (CRT-Node) in the arising role.",
+      "scope": "Cause 0.25 > 0.8 (arising): scalar field theories with potential interactions; the scaling argument is derived for three space dimensions and stated for more than one.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "herdeiro2021-virial-identities",
+          "locator": "Section 3.1, pages 7-8, Equations 26-33: Derrick's scaling argument in three space dimensions",
+          "role": "method",
+          "note": "Equations 26-33: the scaling argument and the instability of any static localized solution."
+        },
+        {
+          "sourceId": "herdeiro2021-virial-identities",
+          "locator": "Section 3.2, pages 8-9, Equations 34-41: Q-balls and the virial identity with harmonic time dependence",
+          "role": "method",
+          "note": "Equations 34-41: time-periodic solutions with a conserved Noether charge."
+        },
+        {
+          "sourceId": "endlich2011-derrick-beyond-potential",
+          "locator": "Opening paragraph, PDF page 1: Derrick's theorem for scalar fields with potential interactions in more than one space dimension",
+          "role": "method",
+          "note": "Statement of the theorem for more than one space dimension."
+        },
+        {
+          "sourceId": "endlich2011-derrick-beyond-potential",
+          "locator": "Concluding paragraph, PDF page 3: scalar theory with a potential in 1+1 dimensions",
+          "role": "limits",
+          "note": "A scalar theory with a potential in 1+1 dimensions is known to possess solitons; the theorem does not apply there."
+        },
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.5, pages 8-10, Equations 30-34: virial relation and Derrick's theorem at zero charge",
+          "role": "method",
+          "note": "The case of zero charge recovers Derrick's theorem; no condition appears in one and two space dimensions."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "In one space dimension the scaling argument does not exclude static solutions, so it does not show the charge to be necessary there; the declared 1+1 case shows it numerically for its own static and charged branches.",
+        "A single real or complex scalar field with a potential; the declared functional has three fields.",
+        "The general-dimension appendix of the first source is inconsistent as printed and is not used."
+      ]
+    },
+    {
+      "id": "CE-0.25-0.21-persistence-is-proved-at-fixed-charge",
+      "kind": "method",
+      "statement": "A standing wave is a relative equilibrium: a critical point of the energy on the surface of fixed conserved quantity, with the frequency as Lagrange multiplier. Its orbital stability follows from coercivity of the Lyapunov function on that surface, transverse to the symmetry orbit; with one negative direction of the unconstrained second variation, stability holds when the charge increases with the multiplier (slope condition). This is a model derivation for Conserved Closure Charge → Closure-Preserving Deformation in the arising role: persistence under small deformation is defined and proved at fixed charge.",
+      "scope": "Cause 0.25 > 0.21 (arising): orbital stability of relative equilibria of Hamiltonian systems with symmetry; sufficient conditions.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "debievre2015-orbital-stability",
+          "locator": "Sections 7-8, pages 43-58, Theorem 7.1, Equation 7.5, Proposition 8.8 and Theorems 8.5-8.11: relative equilibria as constrained critical points and coercivity of the Lyapunov function on the constraint surface",
+          "role": "method",
+          "note": "Constrained critical points, the Lyapunov function and coercivity on the constraint surface."
+        },
+        {
+          "sourceId": "debievre2015-orbital-stability",
+          "locator": "Section 10.3, pages 70-72, Equations 10.14-10.19 and Proposition 10.8: slope condition with one negative direction",
+          "role": "method",
+          "note": "One negative direction compensated by the slope condition."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Sufficient conditions under globally defined flows; the count for several charges is cited there, not reproduced.",
+        "The slope condition is worked for standing waves of an inhomogeneous nonlinear Schrödinger equation in one dimension, not for the declared three-field functional."
+      ]
+    },
+    {
+      "id": "CE-0.9-0.8-localized-state-needs-a-nonlinear-term",
+      "kind": "method",
+      "statement": "A localized stationary state of a complex scalar field exists only for frequencies between ω− and ω+, with ω−² = min(2U/σ²) and ω+² = m², and this existence condition shows that the potential must contain a nonlinear interaction. With a pure mass term the virial identity admits no bound solution even with harmonic time dependence. This is a model derivation for Nonlinear CRT Variational Functional → Resonant Localized Configuration (CRT-Node) in the arising role.",
+      "scope": "Cause 0.9 > 0.8 (arising): existence condition of a stationary charged soliton in a single-field model.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.3, pages 5-7, Equations 19-23: Q-ball equation and existence condition on the frequency",
+          "role": "method",
+          "note": "Equations 19-23 and the statement that the potential must have a nonlinear interaction."
+        },
+        {
+          "sourceId": "herdeiro2021-virial-identities",
+          "locator": "Section 3.2, pages 8-9, Equations 34-41: Q-balls and the virial identity with harmonic time dependence",
+          "role": "method",
+          "note": "Equations 39-40: self-interaction is required even with harmonic time dependence."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A single complex field with a nonnegative potential and a positive mass term; in the declared functional the attractive nonlinear term is the cubic closure coupling.",
+        "Existence in a model class; no physical instance."
+      ]
+    },
+    {
+      "id": "CE-0.18-0.8-nodes-rotate-below-the-mass",
+      "kind": "review-finding",
+      "statement": "Every qualified node of the declared model rotates below the mass of each of its three fields (ω_i² < m_i²), which gives each component an exponentially decaying tail; the smallest decay rate among the qualified nodes is 0.42. This is a model derivation for Configurational Mass as Integrability Condition → Resonant Localized Configuration (CRT-Node) in the arising role: the positive closure parameter is what makes the configuration integrable.",
+      "scope": "Cause 0.18 > 0.8 (arising): frequencies and closure parameters of the five qualified nodes of the declared model.",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "frequencies_below_mass(): frequencies against the mass of each field and the smallest decay rate."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/nodes",
+          "role": "supports",
+          "note": "Stored frequencies and closure parameters."
+        }
+      ],
+      "checkIds": [
+        "node-frequencies-below-mass"
+      ],
+      "limitations": [
+        "The check reads stored frequencies and parameters; it does not show that no localized state exists at or above the mass.",
+        "Model solutions in one space dimension."
+      ]
+    },
+    {
+      "id": "CE-0.18-0.8-existence-is-bounded-by-the-mass",
+      "kind": "method",
+      "statement": "In the single-field model a stationary charged soliton exists only for |ω| < ω+, where ω+² is the curvature of the potential at zero field, m², under the condition of a positive mass term: the upper end of the frequency range is the mass. This is a model derivation for Configurational Mass as Integrability Condition → Resonant Localized Configuration (CRT-Node) in the arising role.",
+      "scope": "Cause 0.18 > 0.8 (arising): upper frequency bound of the existence condition in a single-field model.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.3, pages 5-7, Equations 19-23: Q-ball equation and existence condition on the frequency",
+          "role": "method",
+          "note": "Equation 23 and the definition of ω+; the left member of Equation 22 is not used."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Assumes a positive mass term, no symmetry breaking and reflection symmetry of the potential; flat and false-vacuum potentials are excluded.",
+        "The bound is argued from a mechanical analogy for a single field."
+      ]
+    },
+    {
+      "id": "CE-0.6-0.8-no-node-without-the-closure-coupling",
+      "kind": "review-finding",
+      "statement": "In the declared functional with a nonnegative quartic term and frequencies below the mass of each field, multiplying the stationary equations by their fields and integrating gives Σ∫(f_i'² + (m_i² − ω_i²) f_i²) + g∫(Σ f_i²)² = 6λ∫f1 f2 f3. Without the closure coupling (λ = 0) every term on the left is nonnegative, so no localized stationary state exists; all six declared nodes satisfy the sign conditions. This is a model derivation for Triadic Resonant Closure (CRT Condition) → Resonant Localized Configuration (CRT-Node) in the arising role.",
+      "scope": "Cause 0.6 > 0.8 (arising): the declared three-field functional with a nonnegative quartic term; binding comes from the closure term alone.",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "closure_coupling_binding(): sign conditions on the declared parameters and a closed-form witness of the integral identity."
+        },
+        {
+          "sourceId": "charged-collective",
+          "locator": "/nodes",
+          "role": "supports",
+          "note": "Declared closure parameters, frequencies, coupling and quartic coefficients."
+        }
+      ],
+      "checkIds": [
+        "closure-coupling-binding"
+      ],
+      "limitations": [
+        "Necessity holds inside the declared functional; single-field charged solitons with an attractive self-interaction exist without a triad.",
+        "The identity is elementary; the check evaluates its sign conditions and one closed-form profile, not the stored node profiles."
+      ]
+    },
+    {
+      "id": "CE-0.6-0.8-three-coupled-waves-trap-into-a-solitary-wave",
+      "kind": "review-finding",
+      "statement": "In a KTP crystal cut for type II phase matching, a 20 µm input beam that diffracts at low power is, above about 10 GW/cm² at phase matching, locked to a stable 12.5 µm waist over five diffraction lengths: the two fundamental fields and the second harmonic trap one another into a two-dimensional solitary wave. With the input polarization rotated by 45° no self-focusing is observed even at 100 GW/cm², the second harmonic alone is not confined, and shifting the seeding phase by about 180° removes the solitary wave. This is evidence, in an optical analogue, for Triadic Resonant Closure (CRT Condition) → Resonant Localized Configuration (CRT-Node) in the arising role: three resonantly coupled waves form a self-trapped beam, and the controls without the full three-wave interaction show none.",
+      "scope": "Cause 0.6 > 0.8 (arising): spatial self-trapping of three resonantly coupled optical waves in a quadratic crystal; an analogue of the Level-0 construct, not an observation of it.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "ce-torruellas1995-quadratic-solitary-waves",
+          "locator": "Pages 5036-5037: KTP crystal cut for type II phase matching, 20 µm input waist, 15 ps pulses, three-wave model and five diffraction lengths",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "ce-torruellas1995-quadratic-solitary-waves",
+          "locator": "Pages 5038-5039, Figures 1-3: output waist locked at 12.5 µm above threshold, thresholds against phase mismatch, polarization and second-harmonic controls and seeding phase",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "An optical system at a higher level of organization realizes the same three-wave coupling; it is not an instance of the Level-0 node, so the cause stays model-supported.",
+        "Confinement is in the two transverse dimensions of a stationary beam, imaged at the exit face after five diffraction lengths with 15 ps pulses; no body localized in all dimensions is shown.",
+        "Reading the polarization control as the removal of one fundamental wave is the standard interpretation of type II phase matching, not stated in these terms by the source.",
+        "One crystal, wavelength and input waist; the authors speak of solitary waves."
+      ],
+      "contextIds": [
+        "ce-torruellas1995-quadratic-solitary-waves"
+      ]
+    },
+    {
+      "id": "CE-0.16-0.4-evolution-is-well-posed-only-in-a-hyperbolic-frame",
+      "kind": "method",
+      "statement": "Second-order field equations such as the wave and Klein-Gordon equations take the type of the metric signature: hyperbolic with one time dimension, elliptic with none, ultrahyperbolic with at least two dimensions of each sign. Hyperbolic equations allow well-posed initial-value problems, so data on a spacelike region determine the solution inside a cone; for an elliptic equation initial data on a non-closed surface give an ill-posed problem. This is a model derivation for Minimal Geometric Admissibility Frame → Admissible Wave Coherence in the arising role: ordered evolution of an oscillatory mode from local data requires the indefinite frame.",
+      "scope": "Cause 0.16 > 0.4 (arising): type of linear second-order field equations by metric signature and well-posedness of their initial-value problem.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "tegmark1997-dimensionality",
+          "locator": "Section III, PDF pages 3-4: classification of second-order field equations by metric signature and well-posed problems for the elliptic, hyperbolic and ultrahyperbolic cases",
+          "role": "method",
+          "note": "Classification by the signs of the eigenvalues, which are those of the metric, and the well-posed problems of each type."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The argument concerns predictability for an observer under linear equations, with the mathematics cited to Courant and Hilbert; it does not say that wave solutions fail to exist in other signatures.",
+        "The paper states that it does not rigorously exclude other dimensionalities and gives no dedicated argument for one space dimension."
+      ]
+    },
+    {
+      "id": "CE-0.5-0.6-dispersion-relation-decides-which-triads-close",
+      "kind": "method",
+      "statement": "In a Hamiltonian wave system a triad is resonant when k1 + k2 − k3 = 0 and ω(k1) + ω(k2) − ω(k3) = 0, with ω(k) the dispersion relation of the quadratic part of the Hamiltonian; which triads close is therefore decided by the quadratic functional. For the Klein-Gordon dispersion relation three modes of one mass have no resonant triad, while a massive mode can resonate with two massless ones. This is a model derivation for Admissibility Variational Functional → Triadic Resonant Closure (CRT Condition) in the arising role.",
+      "scope": "Cause 0.5 > 0.6 (arising): resonance conditions of weakly interacting waves on the dispersion relation of the quadratic Hamiltonian.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 1, pages 1-3, Equations 1.1-1.10: three-wave resonance conditions and triad equations from the cubic Hamiltonian",
+          "role": "method",
+          "note": "Equations 1.1-1.2 and 1.6-1.7: resonance conditions on the dispersion relation of the quadratic Hamiltonian."
+        },
+        {
+          "sourceId": "gallet2015-klein-gordon-wave-turbulence",
+          "locator": "Appendix A, pages 27-29: three-wave resonances of the massive and massless Klein-Gordon branches",
+          "role": "method",
+          "note": "Which three-wave resonances the massive and massless Klein-Gordon branches admit."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Weakly nonlinear propagating waves; the declared nodes are bound states below the mass and satisfy only the frequency balance.",
+        "The general mass condition for a resonant Klein-Gordon triad is not stated in the sources; it is checked separately as an elementary inequality."
+      ]
+    },
+    {
+      "id": "CE-0.4-0.6-a-triad-closes-three-wave-modes",
+      "kind": "method",
+      "statement": "A triad is made of three wave modes whose wave vectors and frequencies satisfy the three-wave conditions, and in the limit of small amplitudes only modes in exact resonance keep interacting. The closure is therefore a relation among persistent oscillatory modes and is not defined without them. This is a model derivation for Admissible Wave Coherence → Triadic Resonant Closure (CRT Condition) in the arising role.",
+      "scope": "Cause 0.4 > 0.6 (arising): definition of a resonant triad in a weakly nonlinear Hamiltonian wave system.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 1, pages 1-3, Equations 1.1-1.10: three-wave resonance conditions and triad equations from the cubic Hamiltonian",
+          "role": "method",
+          "note": "Equations 1.1-1.2: a triad is three modes that satisfy the three-wave conditions."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A dependence by definition inside the cited wave model; it does not show that coherent modes must form a closure.",
+        "Three propagating modes of one mass have no resonant triad, so the closure parameters of the three modes remain to be stated."
+      ]
+    },
+    {
+      "id": "CE-0.6-0.9-cubic-term-acts-through-resonant-triads",
+      "kind": "method",
+      "statement": "In the expansion of the Hamiltonian the cubic term describes the decay of one wave into two and the confluence of two waves into one. It dominates the weakly nonlinear dynamics only where triads satisfy the resonance conditions; otherwise the leading processes are of higher order. The cubic closure term of the nonlinear functional is thus the term that a closed triad selects. This is a model derivation for Triadic Resonant Closure (CRT Condition) → Nonlinear CRT Variational Functional in the arising role.",
+      "scope": "Cause 0.6 > 0.9 (arising): role of the cubic Hamiltonian term in a weakly nonlinear wave system with resonant triads.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 1, pages 1-3, Equations 1.1-1.10: three-wave resonance conditions and triad equations from the cubic Hamiltonian",
+          "role": "method",
+          "note": "Equations 1.6-1.10 and the accompanying text: the cubic term and the condition under which three-wave interaction dominates."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Asserted in the source for weakly interacting propagating waves, not derived there.",
+        "In the declared model the cubic term binds a node below the mass, where no triad of propagating modes is resonant."
+      ]
+    },
+    {
+      "id": "CE-0.5-0.9-nonlinear-functional-continues-the-quadratic-one",
+      "kind": "method",
+      "statement": "The Hamiltonian is expanded in powers of the wave amplitudes, H = H2 + H3 + …: the quadratic part defines the modes and their frequencies, and the cubic part is written in those modes. The nonlinear functional is therefore the continuation of the quadratic one and is not defined without it. This is a model derivation for Admissibility Variational Functional → Nonlinear CRT Variational Functional in the arising role.",
+      "scope": "Cause 0.5 > 0.9 (arising): expansion of a Hamiltonian in wave amplitudes; a published model class, not the functional of the source manuscript.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 1, pages 1-3, Equations 1.1-1.10: three-wave resonance conditions and triad equations from the cubic Hamiltonian",
+          "role": "method",
+          "note": "Equations 1.6-1.9: the quadratic and cubic parts of the Hamiltonian in the normal modes."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A dependence by construction of the expansion; it does not show that a quadratic functional must acquire a cubic term.",
+        "The stabilizing higher-order term of the declared functional lies outside this expansion to cubic order."
+      ]
+    },
+    {
+      "id": "CE-0.5-0.4-quadratic-functional-defines-the-modes",
+      "kind": "method",
+      "statement": "In a Hamiltonian wave system the quadratic part of the Hamiltonian is a sum over wave modes weighted by their frequencies: it defines the modes that oscillate without changing form and the dispersion relation they obey. Persistent oscillatory modes are therefore the normal modes of the quadratic functional and are not defined without it. This is a model derivation for Admissibility Variational Functional → Admissible Wave Coherence in the arising role.",
+      "scope": "Cause 0.5 > 0.4 (arising): normal modes and dispersion relation of the quadratic Hamiltonian of a wave system.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 1, pages 1-3, Equations 1.1-1.10: three-wave resonance conditions and triad equations from the cubic Hamiltonian",
+          "role": "method",
+          "note": "Equations 1.6-1.7: the quadratic Hamiltonian in the normal modes and their frequencies."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A dependence by definition inside a Hamiltonian wave model; it does not show that the functional of the source manuscript has this form.",
+        "Coherence in the source also asks for stability under the admissibility constraints, which this definition does not address."
+      ]
+    },
+    {
+      "id": "CE-0.1-0.16-well-posed-evolution-needs-one-sequential-axis",
+      "kind": "method",
+      "statement": "A second-order field equation is hyperbolic when the metric has one eigenvalue of one sign and the rest of the other. Without a time dimension it is elliptic and local data determine nothing elsewhere; with more than one it is ultrahyperbolic and has no well-posed problem. A frame that admits a well-posed initial-value problem therefore has exactly one sequential axis. This is a model derivation for Temporal Distinction → Minimal Geometric Admissibility Frame in the arising role.",
+      "scope": "Cause 0.1 > 0.16 (arising): classification of linear second-order field equations by the signature of the metric.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "tegmark1997-dimensionality",
+          "locator": "Section III, PDF pages 3-4: classification of second-order field equations by metric signature and well-posed problems for the elliptic, hyperbolic and ultrahyperbolic cases",
+          "role": "method",
+          "note": "Elliptic, hyperbolic and ultrahyperbolic cases and which of them admit well-posed problems."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "An argument about predictability for an observer under linear equations, with the mathematics cited to Courant and Hilbert; the paper states that it does not rigorously exclude other dimensionalities.",
+        "It fixes the number of sequential axes and gives no result on the number of spatial axes."
+      ]
+    },
+    {
+      "id": "CE-0.5-0.18-mass-is-the-vacuum-curvature-of-the-functional",
+      "kind": "method",
+      "statement": "In the equation of a stationary charged soliton the mass is the curvature of the potential of the functional at the vacuum, m² = U''(0). It is the upper bound of the frequencies at which a localized solution exists, and the existence condition requires a nonlinear interaction in the potential. The configurational mass is therefore a property of the variational functional. This is a model derivation for Admissibility Variational Functional → Configurational Mass as Integrability Condition in the arising role.",
+      "scope": "Cause 0.5 > 0.18 (arising): mass term of a single complex field with a nonnegative potential and no symmetry breaking.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.3, pages 5-7, Equations 19-23: Q-ball equation and existence condition on the frequency",
+          "role": "method",
+          "note": "Equation 23 and the definitions of the two frequency bounds."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A definition inside a published model class with a positive mass term; it does not show why the functional has one.",
+        "A single field; in the declared three-field functional each field has its own mass."
+      ]
+    },
+    {
+      "id": "CE-0.25-0.8-node-in-three-dimensions-is-held-at-fixed-charge",
+      "kind": "review-finding",
+      "statement": "In three space dimensions each of the six declared nodes carries both closure charges and has one negative direction of its unconstrained second variation, matched by one negative eigenvalue of E''(Q): the node is a saddle of the energy functional and persists only at fixed charge, in the dimension where the scaling argument excludes a static node. This is a model derivation for Conserved Closure Charge → Resonant Localized Configuration (CRT-Node) in the arising role.",
+      "scope": "Cause 0.25 > 0.8 (arising): the six declared nodes of the declared three-field model in three space dimensions.",
+      "status": "analytically-checked",
+      "citations": [
+        {
+          "sourceId": "charged-node-verifier",
+          "locator": "charged_node_checks()",
+          "role": "supports",
+          "note": "node_saddle_in_three_dimensions(): charges, negative directions per angular sector and curvature of the energy in charge of the declared nodes."
+        },
+        {
+          "sourceId": "three-dimensions",
+          "locator": "/declaredNodes",
+          "role": "supports",
+          "note": "Stored rows of the declared nodes."
+        }
+      ],
+      "checkIds": [
+        "node-saddle-in-three-dimensions"
+      ],
+      "limitations": [
+        "Model solutions in three space dimensions; no physical instance.",
+        "A static node of the three fields was not searched for in three space dimensions; the scaling argument that excludes it is cited for one field.",
+        "The stored rows are replayed; the solver is rerun by the case runner, not by the canonical check."
+      ]
     }
   ],
   "entities": [
@@ -137433,11 +139018,12 @@
       "id": "l0:triadic-closure",
       "name": "Triadic admission predicate",
       "kind": "admission-rule",
-      "description": "A proposed joint closure test for three modes. Simple-cycle minimality is conditional on the chosen graph class.",
+      "description": "A proposed joint closure test for three modes. Simple-cycle minimality is conditional on the chosen graph class. For propagating modes of the declared dispersion relation the frequency balance requires m3 ≥ m1 + m2.",
       "claimIds": [
         "D-triadic-closure",
         "F04",
-        "F05"
+        "F05",
+        "F16"
       ],
       "status": "definition",
       "sourceCoordinates": [
@@ -137513,12 +139099,14 @@
       "id": "l0:crt-node",
       "name": "CRT carrier class — no admitted instance",
       "kind": "carrier-class",
-      "description": "A proposed localized persistent carrier, admitted only after every declared objecthood gate passes. The existing expanded case admits none.",
+      "description": "A proposed localized persistent carrier, admitted only after every declared objecthood gate passes. Static candidates of the expanded case pass none. In the declared model with rotating phases five of six declared nodes pass every gate in one space dimension, and all six are stationary and stable by the count criterion in three, as model solutions. No physical instance is admitted.",
       "claimIds": [
         "D-crt-node",
         "F05",
         "F07",
-        "F08"
+        "F08",
+        "F13",
+        "F19"
       ],
       "status": "class-uninstantiated",
       "sourceCoordinates": [
@@ -137532,7 +139120,7 @@
         }
       ],
       "openObligations": [
-        "Objecthood is the conjunction of localization, nontrivial concentration and persistence. Existing bounded studies admit no CRT instance."
+        "Objecthood is the conjunction of localization, nontrivial concentration and persistence. The charged cases in one and in three space dimensions supply model solutions only; a physical instance needs an identified system and observable."
       ],
       "level": 0
     },
@@ -137540,11 +139128,13 @@
       "id": "l0:nonlinear-action",
       "name": "Nonlinear action family",
       "kind": "rule-family",
-      "description": "A candidate interaction model requiring explicit independent fields, constraints and boundedness analysis. Tested completions have not supplied an object-qualified CRT.",
+      "description": "A candidate interaction model requiring explicit independent fields, constraints and boundedness analysis. Static completions have not supplied an object-qualified CRT; a completion with rotating phases, conserved charges and a stabilizing quartic term has, as a model solution in one and in three space dimensions.",
       "claimIds": [
         "D-nonlinear-action",
         "F07",
-        "C-description-quadratic-action-nonlinear-action"
+        "C-description-quadratic-action-nonlinear-action",
+        "F13",
+        "F19"
       ],
       "status": "definition",
       "sourceCoordinates": [
@@ -137558,7 +139148,7 @@
         }
       ],
       "openObligations": [
-        "Specify independent fields, variation and boundedness before using the formula as a formation mechanism. The frozen cubic preflight is negative."
+        "Specify independent fields, variation and boundedness before using the formula as a formation mechanism. The free cubic term is unbounded below; a stabilizing term is a further assumption of the model."
       ],
       "level": 0
     },
@@ -137566,10 +139156,15 @@
       "id": "l0:ensemble",
       "name": "Ensemble carrier class",
       "kind": "carrier-class",
-      "description": "A proposed collection of admitted CRT carriers with a specified coupling and demonstrated collective persistence; no such input cohort exists in the current case.",
+      "description": "A proposed collection of admitted CRT carriers with a specified coupling and demonstrated collective persistence. In the declared model two nodes in one shared field merge, and pairs persist when each node has its own fields. With an added repulsion between densities the nodes of one field keep one preferred charge and stay apart, in one and in three space dimensions, but none are bound. No published mechanism read for the review binds separate nodes of one classical field.",
       "claimIds": [
         "D-ensemble",
-        "F09"
+        "F09",
+        "F14",
+        "F15",
+        "F17",
+        "F20",
+        "F21"
       ],
       "status": "class-uninstantiated",
       "sourceCoordinates": [
@@ -137583,7 +139178,7 @@
         }
       ],
       "openObligations": [
-        "Multiple objects do not automatically constitute a collective regime; coupling and collective persistence need independent evaluation."
+        "Multiple objects do not automatically constitute a collective regime; coupling and collective persistence need independent evaluation. With an added repulsion the members stay distinct but unbound: decide whether an ensemble is a bound state of nodes, which needs an attraction that the declared model lacks, or a collective of unbound nodes at a finite density, which needs something that keeps the density finite and an observable of the collective."
       ],
       "level": 0
     },
@@ -137591,10 +139186,14 @@
       "id": "l0:ensemble-action",
       "name": "Ensemble action family",
       "kind": "rule-family",
-      "description": "A proposed coupling functional for admitted carriers. Nonzero coupling alone does not establish a stable collective regime.",
+      "description": "A proposed coupling functional for admitted carriers. Nonzero coupling alone does not establish a stable collective regime: in the declared model nodes in one shared field interact through the same functional and merge, and with an added repulsion between densities they move apart without binding.",
       "claimIds": [
         "D-ensemble-action",
-        "C-description-nonlinear-action-ensemble-action"
+        "C-description-nonlinear-action-ensemble-action",
+        "F14",
+        "F17",
+        "F20",
+        "F21"
       ],
       "status": "definition",
       "sourceCoordinates": [
@@ -137608,7 +139207,8 @@
         }
       ],
       "openObligations": [
-        "Keep alternative coupling families with declared variables/units and input/output types."
+        "Keep alternative coupling families with declared variables/units and input/output types.",
+        "An added repulsion between densities gives the node of the declared model a preferred charge in one and in three space dimensions, but the term is static and put in by hand; derive it or replace it by a field with its own dynamics. For solitons with a gauge field the published estimate of a maximal charge is disputed."
       ],
       "level": 0
     },
@@ -137851,10 +139451,12 @@
       "id": "l0:anisotropy",
       "name": "Anisotropy hypothesis",
       "kind": "hypothesis",
-      "description": "A proposed directional criterion whose specific derivation and observables remain unresolved in the reviewed foundation paper.",
+      "description": "A proposed directional criterion whose specific derivation and observables remain unresolved in the reviewed foundation paper. Where the functional has no preferred direction and the coupling is cooperative, a positive stationary profile is radially symmetric, so a direction needs a stated source. In the declared model a node made too large under an added repulsion loses its spherical shape and divides; it does not keep a direction.",
       "claimIds": [
         "D-anisotropy",
-        "F12"
+        "F12",
+        "F18",
+        "F21"
       ],
       "status": "hypothesis",
       "sourceCoordinates": [
@@ -137864,7 +139466,8 @@
         }
       ],
       "openObligations": [
-        "No sufficiently specific derivation of this directional branch was located in the fully read topology paper; do not infer it from the time/space signature."
+        "No sufficiently specific derivation of this directional branch was located in the fully read topology paper; do not infer it from the time/space signature.",
+        "State the source of direction: a phase winding with angular momentum, a profile that changes sign, a term that depends on position or direction, or a coupling outside the cooperative class."
       ],
       "level": 0
     },
@@ -137872,10 +139475,11 @@
       "id": "l0:deformation",
       "name": "Perturbation test candidate",
       "kind": "perturbation-protocol-candidate",
-      "description": "A proposed perturbation protocol. Perturbative persistence motivates testing but does not establish directional mechanisms.",
+      "description": "A proposed perturbation protocol. Perturbative persistence motivates testing but does not establish directional mechanisms. For nodes with rotating phases the test is the second variation at fixed charge together with dynamic probes.",
       "claimIds": [
         "D-deformation",
-        "F12"
+        "F12",
+        "F13"
       ],
       "status": "definition",
       "sourceCoordinates": [
@@ -137976,6 +139580,36 @@
       ],
       "openObligations": [
         "Specify independent fields, regularity, measure, boundary conditions and the allowed variations. A trial field need not solve the field equation."
+      ],
+      "level": 0
+    },
+    {
+      "id": "l0:closure-charge",
+      "name": "Closure charge",
+      "kind": "quantity-definition",
+      "description": "For fields with rotating phases, the conserved quantity of a phase rotation that leaves the closure term unchanged. The declared three-field functional has two such charges; for three interacting waves they are the invariants of three-wave interaction.",
+      "claimIds": [
+        "M-closure-charge",
+        "F13",
+        "F19"
+      ],
+      "status": "definition",
+      "sourceCoordinates": [
+        {
+          "sourceId": "tsumagari2008-qball-stationary",
+          "locator": "Section 2.1, pages 3-5, Equations 5-15: conserved charge, energy at fixed charge and stationary ansatz"
+        },
+        {
+          "sourceId": "harper2013-quadratic-invariants",
+          "locator": "Section 2, pages 4-5, Theorem 1 and Equations 2.4-2.7: quadratic invariants of a triad"
+        },
+        {
+          "sourceId": "review",
+          "locator": "F13–F16"
+        }
+      ],
+      "openObligations": [
+        "The source manuscript introduces neither rotating phases nor a conserved charge; whether they belong to the theory is a decision of its author."
       ],
       "level": 0
     },
@@ -208717,7 +210351,8 @@
       "claimIds": [
         "F04",
         "F05",
-        "M-minimality"
+        "M-minimality",
+        "F16"
       ],
       "status": "bounded-Phase-B-positive-and-negative-controls-available",
       "instanceAdmission": "none",
@@ -208765,6 +210400,13 @@
           "maxCount": null,
           "distinct": false,
           "role": "declared-context"
+        },
+        {
+          "entityId": "l0:closure-charge",
+          "minCount": 1,
+          "maxCount": null,
+          "distinct": false,
+          "role": "declared-context"
         }
       ],
       "outputEntityIds": [
@@ -208775,15 +210417,18 @@
         "localization under domain enlargement",
         "nontrivial concentration",
         "stationarity",
-        "specified static and dynamic perturbative persistence"
+        "specified static and dynamic perturbative persistence",
+        "for rotating phases: stationarity and second variation at fixed closure charge"
       ],
       "claimIds": [
         "F05",
         "F06",
         "F07",
-        "F08"
+        "F08",
+        "F13",
+        "F19"
       ],
-      "status": "no-object-qualified-candidate-in-existing-portable-expanded-case",
+      "status": "static-candidates-rejected; charged-candidates-qualify-in-declared-1+1-model; charged-candidates-stable-by-count-in-3+1; no-physical-instance",
       "instanceAdmission": "none",
       "limitations": [
         "This is a rule specification, not an executed derivation or a physical cause. All premises are joint; the pairwise display preserves the explicit rule record."
@@ -208821,9 +210466,14 @@
         "defined collective observables"
       ],
       "claimIds": [
-        "F09"
+        "F09",
+        "F14",
+        "F15",
+        "F17",
+        "F20",
+        "F21"
       ],
-      "status": "not-instantiated-no-qualified-CRT-inputs-in-existing-case",
+      "status": "no-persistent-shared-field-pair-in-declared-1+1-model; own-field-pairs-persist; nodes-under-added-repulsion-stay-distinct-and-unbound; no-physical-instance",
       "instanceAdmission": "none",
       "limitations": [
         "This is a rule specification, not an executed derivation or a physical cause. All premises are joint; the pairwise display preserves the explicit rule record."
@@ -209097,6 +210747,17 @@
       "assertion": "Integrated density is the integral of local density over declared support and measure, when it exists; finiteness, invariance and localization are separate obligations.",
       "claimIds": [
         "N-density-integral"
+      ]
+    },
+    {
+      "id": "description:triadic-closure-closure-charge",
+      "source": "l0:triadic-closure",
+      "target": "l0:closure-charge",
+      "kind": "descriptive",
+      "role": "definition-dependency",
+      "assertion": "The closure charges are defined by the phase rotations that leave the triadic closure term unchanged. This is a formal dependency in the declared functional, not a physical creation order.",
+      "claimIds": [
+        "M-closure-charge"
       ]
     },
     {
@@ -265650,7 +267311,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -265674,9 +267335,7 @@
         }
       ],
       "claimIds": [],
-      "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
-      ]
+      "openObligations": []
     },
     {
       "id": "arising:0.5",
@@ -265692,7 +267351,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -265716,9 +267375,7 @@
         }
       ],
       "claimIds": [],
-      "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
-      ]
+      "openObligations": []
     },
     {
       "id": "arising:0.6",
@@ -265734,7 +267391,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -265761,7 +267418,7 @@
       ],
       "claimIds": [],
       "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
+        "Three propagating modes of one closure parameter cannot be resonant; state the closure parameters of the three modes, or the bound-state reading of the closure."
       ]
     },
     {
@@ -265778,7 +267435,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -265802,16 +267459,14 @@
         }
       ],
       "claimIds": [],
-      "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
-      ]
+      "openObligations": []
     },
     {
       "id": "arising:0.8",
       "code": "0.8",
       "name": "Resonant Localized Configuration (CRT-Node)",
-      "summary": "Persistent localized configuration formed by closed triadic resonance and stabilized by internal feedback and configurational concentration.",
-      "description": "Resonant Localized Configuration (CRT-Node) denotes the admissible object-like formation obtained when a closed triadic resonant contour achieves sufficient configurational concentration and internal feedback stability to persist as a localized unit. It is the first object-like unit at Level 0 with bounded identity, local support, and internal coherence. The CRT-node is not a classical particle and not an empirically asserted microscopic constituent of nature. It is a persistent resonant configuration whose stability depends on the closed coupling of constituent modes and the maintained concentration of the underlying configuration. Within SOMA this arising is classified as an object because it can be referenced as a stable localized unit that remains identifiable under small perturbations and can participate as a carrier in subsequent nonlinear interaction, ensemble formation, and higher-order closure.",
+      "summary": "Persistent localized configuration formed by closed triadic resonance and held at a fixed closure charge by a bounded nonlinear functional.",
+      "description": "Resonant Localized Configuration (CRT-Node) denotes the admissible object-like formation obtained when a closed triadic resonant contour achieves sufficient configurational concentration and internal feedback stability to persist as a localized unit. It is the first object-like unit at Level 0 with bounded identity, local support, and internal coherence. The CRT-node is not a classical particle and not an empirically asserted microscopic constituent of nature. It is a persistent resonant configuration whose stability depends on the closed coupling of constituent modes, the maintained concentration of the underlying configuration, and a conserved closure charge: the node is stationary with rotating phases rather than static, and it persists at a fixed value of that charge under a functional that is bounded below. Within SOMA this arising is classified as an object because it can be referenced as a stable localized unit that remains identifiable under small perturbations and can participate as a carrier in subsequent nonlinear interaction, ensemble formation, and higher-order closure.",
       "level": 0,
       "phase": 2,
       "typeRole": 1,
@@ -265820,7 +267475,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -265845,15 +267500,15 @@
       ],
       "claimIds": [],
       "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
+        "The node is a model solution of the declared functional in one and in three space dimensions; name an observable that would instantiate it."
       ]
     },
     {
       "id": "arising:0.9",
       "code": "0.9",
       "name": "Nonlinear CRT Variational Functional",
-      "summary": "Structural pattern of a nonlinear variational functional whose resonant coupling binds a closed triad into a self-sustaining localized node.",
-      "description": "Nonlinear CRT Variational Functional denotes the structural pattern by which the general admissibility variational functional is extended with a resonant coupling of the three modes of a closed triad, capturing the nonlinear closure through which a resonant localized configuration can form. It is not a physical interaction law and not an empirically fixed field equation. Instead, it is a formal variational pattern expressing how the constituent resonant modes are coupled so that localization, bounded amplitude, and internal reinforcement become admissible and remain stable under perturbation. Within SOMA this arising is classified as a pattern because it defines a reproducible structural rule for nonlinear resonant stabilization rather than constituting an object, a scalar property, or a time-extended process in itself. This arising marks the transition from passive resonant closure to actively stabilized node coherence and prepares the basis for node-node interaction and ensemble-scale organization at Level 0.",
+      "summary": "Structural pattern of a nonlinear variational functional whose resonant coupling binds a closed triad and whose stabilizing term keeps it bounded, so that a localized node can persist.",
+      "description": "Nonlinear CRT Variational Functional denotes the structural pattern by which the general admissibility variational functional is extended with a resonant coupling of the three modes of a closed triad, capturing the nonlinear closure through which a resonant localized configuration can form. The resonant coupling alone leaves the functional unbounded below, so the pattern includes a stabilizing higher-order term that bounds it. It is not a physical interaction law and not an empirically fixed field equation. Instead, it is a formal variational pattern expressing how the constituent resonant modes are coupled so that localization, bounded amplitude, and internal reinforcement become admissible and remain stable under perturbation. Within SOMA this arising is classified as a pattern because it defines a reproducible structural rule for nonlinear resonant stabilization rather than constituting an object, a scalar property, or a time-extended process in itself. This arising marks the transition from passive resonant closure to actively stabilized node coherence and prepares the basis for node-node interaction and ensemble-scale organization at Level 0.",
       "level": 0,
       "phase": 2,
       "typeRole": 2,
@@ -265862,7 +267517,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -265885,7 +267540,7 @@
       ],
       "claimIds": [],
       "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
+        "The cubic closure term alone is unbounded below; the stabilizing term is an added assumption that the theory must justify."
       ]
     },
     {
@@ -265893,7 +267548,7 @@
       "code": "0.10",
       "name": "CRT-Node Ensemble",
       "summary": "Coordinated object composed of multiple interacting resonant localized nodes within a shared admissibility architecture.",
-      "description": "CRT-Node Ensemble denotes the admissible object-like formation obtained when multiple resonant localized configurations become organized into a coordinated multi-node arrangement within a shared admissibility architecture. It is not a mere aggregate of independent CRT-nodes. It is a structured ensemble whose members remain distinguishable while participating in stable relations of mutual influence, compatibility, and collective organization. Within SOMA this arising is classified as an object because the ensemble can be referenced as a persistent higher-order unit with identifiable internal composition and bounded organizational coherence. The ensemble establishes the first collective object at Level 0: it becomes admissible only through the bounded inter-node coupling expressed by the ensemble-level variational structure, and it provides the carrier basis for synchronization modes, ensemble-scale quanta, and higher-order configurational dynamics.",
+      "description": "CRT-Node Ensemble denotes the admissible object-like formation obtained when multiple resonant localized configurations become organized into a coordinated multi-node arrangement within a shared admissibility architecture. It is not a mere aggregate of independent CRT-nodes. It is a structured ensemble whose members remain distinguishable while participating in stable relations of mutual influence, compatibility, and collective organization. Distinguishability of the members is a condition of its own: nodes that share one field and whose energy is concave in the closure charge merge into a single node instead of forming an ensemble. Within SOMA this arising is classified as an object because the ensemble can be referenced as a persistent higher-order unit with identifiable internal composition and bounded organizational coherence. The ensemble establishes the first collective object at Level 0: it becomes admissible only through the bounded inter-node coupling expressed by the ensemble-level variational structure, and it provides the carrier basis for synchronization modes, ensemble-scale quanta, and higher-order configurational dynamics.",
       "level": 0,
       "phase": 2,
       "typeRole": 1,
@@ -265902,7 +267557,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "speculative",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -265927,7 +267582,7 @@
       ],
       "claimIds": [],
       "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
+        "In the declared model nodes in one shared field merge. With an added repulsion between densities they keep one preferred charge and stay distinct, in one and in three space dimensions, but no pair is bound: free nodes move apart, and in one space dimension a pair stays together only between walls. Then decide whether an ensemble is a bound state of nodes, which needs an attraction that the declared model lacks, or a collective of unbound nodes at a finite density, which needs something that keeps the density finite and an observable of the collective. The published routes read so far provide no binding for one classical field: a maximal charge from a long-range repulsion is disputed, a topological charge lets solitons merge into one object, and the proved route is the exclusion principle of quantum fermions."
       ]
     },
     {
@@ -265967,7 +267622,8 @@
       ],
       "claimIds": [],
       "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
+        "Specify the observable or formal test that would instantiate this proposed arising.",
+        "State the coupling between nodes. Nodes of one field coupled through the same functional merge; an added repulsion between densities gives them a preferred charge and keeps them apart, but it binds none and is put in by hand."
       ]
     },
     {
@@ -266150,7 +267806,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -266174,9 +267830,7 @@
         }
       ],
       "claimIds": [],
-      "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
-      ]
+      "openObligations": []
     },
     {
       "id": "arising:0.17",
@@ -266234,7 +267888,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -266258,9 +267912,7 @@
         }
       ],
       "claimIds": [],
-      "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
-      ]
+      "openObligations": []
     },
     {
       "id": "arising:0.19",
@@ -266311,7 +267963,7 @@
       "code": "0.20",
       "name": "Configurational Anisotropy",
       "summary": "Property by which a closed configuration exhibits directionally non-uniform organization of bounded support and localized admissibility.",
-      "description": "Configurational Anisotropy denotes the property by which a closed configuration exhibits directionally non-uniform organization of bounded support and localized admissibility rather than only scalar concentration. It is not yet a deformation process, external force, or completed physical field asymmetry in the established scientific sense. Within SOMA it functions as the earliest admissible property expressing that closure, density, and integrability can be organized directionally, so that support is distributed with structurally meaningful orientation instead of remaining isotropically concentrated. This arising is classified as a property because it does not designate an independent object or process, but the directional condition of an already formed coherent and localized configuration. In the Level-0 reconstruction it provides the first explicit bridge from scalar configurational concentration toward directed admissibility structure, and later supports directional configurational deformation, directional admissibility gradients, and localized transport bias.",
+      "description": "Configurational Anisotropy denotes the property by which a closed configuration exhibits directionally non-uniform organization of bounded support and localized admissibility rather than only scalar concentration. It is not yet a deformation process, external force, or completed physical field asymmetry in the established scientific sense. Within SOMA it functions as the earliest admissible property expressing that closure, density, and integrability can be organized directionally, so that support is distributed with structurally meaningful orientation instead of remaining isotropically concentrated. A formed configuration does not have this property by itself: where the functional has no preferred direction, a positive stationary profile of one field, or of several fields with a cooperative coupling, is radially symmetric about one point, so a direction requires a further source such as a phase winding around an axis. This arising is classified as a property because it does not designate an independent object or process, but the directional condition of an already formed coherent and localized configuration. In the Level-0 reconstruction it provides the first explicit bridge from scalar configurational concentration toward directed admissibility structure, and later supports directional configurational deformation, directional admissibility gradients, and localized transport bias.",
       "level": 0,
       "phase": 2,
       "typeRole": 3,
@@ -266345,7 +267997,8 @@
       ],
       "claimIds": [],
       "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
+        "Specify the observable or formal test that would instantiate this proposed arising.",
+        "State what gives a node a direction. For one field, and for fields with a cooperative coupling, a positive stationary profile is proved to be radially symmetric about one point; published solitons with a direction carry a phase winding around an axis and have more energy than the spherical state of the same charge. In the declared model in three space dimensions the nodes are spherical; under an added repulsion a node above a threshold charge loses that shape and then divides into spherical nodes, so no persistent node with a direction was found."
       ]
     },
     {
@@ -266362,7 +268015,7 @@
       "disciplines": [
         1
       ],
-      "status": "methodological-placeholder",
+      "status": "hypothesized",
       "evidenceCoverage": "formal-or-computational",
       "requirements": {
         "mustCover": [
@@ -266387,9 +268040,7 @@
         }
       ],
       "claimIds": [],
-      "openObligations": [
-        "Specify the observable or formal test that would instantiate this proposed arising."
-      ]
+      "openObligations": []
     },
     {
       "id": "arising:0.22",
@@ -266518,6 +268169,46 @@
       "openObligations": [
         "Specify the observable or formal test that would instantiate this proposed arising.",
         "The subgraph holds no technical records yet; add the evidence that this arising occurs."
+      ]
+    },
+    {
+      "id": "arising:0.25",
+      "code": "0.25",
+      "name": "Conserved Closure Charge",
+      "summary": "Invariant property of a closed triadic configuration, fixed by the phase rotations that leave the closure unchanged and conserved under admissible variation.",
+      "description": "Conserved Closure Charge denotes the invariant property that a closed triadic configuration acquires when its modes rotate in phase: the phase rotations that leave the triadic closure unchanged define quantities that the variational functional conserves. It is not an electric charge, a particle number, or any measured physical quantity in the established scientific sense. Within SOMA it functions as the condition under which a localized configuration can be stationary without being static, so that a closed contour can persist at a fixed value of the charge although it is not a minimum of the unconstrained functional. This arising is classified as a property because it characterizes the closed configuration as a whole through a conserved attribute rather than constituting an object, a process, or a pattern. In the Level-0 reconstruction it is the invariant on which the persistence of the resonant localized configuration is defined; for three interacting waves it corresponds to the invariants of three-wave interaction, and for a single rotating field to the charge of a nontopological soliton.",
+      "level": 0,
+      "phase": 2,
+      "typeRole": 3,
+      "cluster": "l0-resonant-closure",
+      "domain": "admissibility",
+      "disciplines": [
+        1
+      ],
+      "status": "hypothesized",
+      "evidenceCoverage": "formal-or-computational",
+      "requirements": {
+        "mustCover": [
+          10
+        ],
+        "shouldCover": [],
+        "optionalCover": []
+      },
+      "anchorIds": [
+        "l0:closure-charge"
+      ],
+      "memberIds": [
+        "l0:closure-charge"
+      ],
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "openObligations": [
+        "The source manuscript introduces neither rotating phases nor a conserved charge; decide whether they belong to the theory."
       ]
     },
     {
@@ -280080,20 +281771,22 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.16-0.4-evolution-is-well-posed-only-in-a-hyperbolic-frame"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
       "openObligations": [
-        "Show that arising 0.4 does not first form without arising 0.16."
+        "The reviewed argument is about well-posed evolution under linear equations; it gives no dedicated result for one space dimension."
       ]
     },
     {
@@ -280155,21 +281848,21 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.5-0.4-quadratic-functional-defines-the-modes"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
-      "openObligations": [
-        "Show that arising 0.4 does not first form without arising 0.5."
-      ]
+      "openObligations": []
     },
     {
       "id": "cause:0.3>0.5",
@@ -280378,20 +282071,22 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.4-0.6-a-triad-closes-three-wave-modes"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
       "openObligations": [
-        "Show that arising 0.6 does not first form without arising 0.4."
+        "Three propagating modes of one closure parameter cannot be resonant; state the closure parameters of the modes that close, or the bound-state reading of the closure."
       ]
     },
     {
@@ -280415,21 +282110,21 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.5-0.6-dispersion-relation-decides-which-triads-close"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
-      "openObligations": [
-        "Show that arising 0.6 does not first form without arising 0.5."
-      ]
+      "openObligations": []
     },
     {
       "id": "cause:0.19>0.6",
@@ -280601,20 +282296,25 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.6-0.8-no-node-without-the-closure-coupling",
+        "CE-0.6-0.8-three-coupled-waves-trap-into-a-solitary-wave"
+      ],
       "evidence": {
         "relationIds": [],
-        "contextIds": []
+        "contextIds": [
+          "ce-torruellas1995-quadratic-solitary-waves"
+        ]
       },
       "openObligations": [
-        "Show that arising 0.8 does not first form without arising 0.6."
+        "Necessity of the triad holds inside the declared three-field functional; single-field charged solitons exist without one."
       ]
     },
     {
@@ -280675,21 +282375,22 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.18-0.8-nodes-rotate-below-the-mass",
+        "CE-0.18-0.8-existence-is-bounded-by-the-mass"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
-      "openObligations": [
-        "Show that arising 0.8 does not first form without arising 0.18."
-      ]
+      "openObligations": []
     },
     {
       "id": "cause:0.19>0.8",
@@ -280825,21 +282526,60 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.9-0.8-localized-state-needs-a-nonlinear-term"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
-      "openObligations": [
-        "Show that arising 0.8 does not first form without arising 0.9."
-      ]
+      "openObligations": []
+    },
+    {
+      "id": "cause:0.25>0.8",
+      "parent": "arising:0.25",
+      "child": "arising:0.8",
+      "causalDirections": [
+        1
+      ],
+      "interactionModes": [
+        1
+      ],
+      "dependencyType": 10,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": 3,
+        "type": 10,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "model-supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-0.25-0.8-node-is-a-saddle-held-at-fixed-charge",
+        "CE-0.25-0.8-stationary-charge-evades-the-scaling-argument",
+        "CE-0.25-0.8-node-in-three-dimensions-is-held-at-fixed-charge"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
     },
     {
       "id": "cause:0.5>0.9",
@@ -280862,21 +282602,21 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.5-0.9-nonlinear-functional-continues-the-quadratic-one"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
-      "openObligations": [
-        "Show that arising 0.9 does not first form without arising 0.5."
-      ]
+      "openObligations": []
     },
     {
       "id": "cause:0.6>0.9",
@@ -280899,21 +282639,21 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.6-0.9-cubic-term-acts-through-resonant-triads"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
-      "openObligations": [
-        "Show that arising 0.9 does not first form without arising 0.6."
-      ]
+      "openObligations": []
     },
     {
       "id": "cause:0.8>0.10",
@@ -280949,7 +282689,8 @@
         "contextIds": []
       },
       "openObligations": [
-        "Show that arising 0.10 does not first form without arising 0.8."
+        "Show that arising 0.10 does not first form without arising 0.8.",
+        "In the declared model nodes in one shared field merge, and with an added repulsion they stay distinct but unbound. Before testing this cause, decide whether an ensemble is a bound state of nodes, which needs an attraction that the declared model lacks, or a collective of unbound nodes at a finite density, which needs something that keeps the density finite and an observable of the collective."
       ]
     },
     {
@@ -280986,7 +282727,8 @@
         "contextIds": []
       },
       "openObligations": [
-        "Show that arising 0.10 does not first form without arising 0.9."
+        "Show that arising 0.10 does not first form without arising 0.9.",
+        "In the declared model nodes in one shared field merge, and with an added repulsion they stay distinct but unbound. Before testing this cause, decide whether an ensemble is a bound state of nodes, which needs an attraction that the declared model lacks, or a collective of unbound nodes at a finite density, which needs something that keeps the density finite and an observable of the collective."
       ]
     },
     {
@@ -281174,7 +282916,8 @@
         "contextIds": []
       },
       "openObligations": [
-        "Show that arising 0.10 does not first form without arising 0.11."
+        "Show that arising 0.10 does not first form without arising 0.11.",
+        "In the declared model nodes in one shared field merge, and with an added repulsion they stay distinct but unbound. Before testing this cause, decide whether an ensemble is a bound state of nodes, which needs an attraction that the declared model lacks, or a collective of unbound nodes at a finite density, which needs something that keeps the density finite and an observable of the collective."
       ]
     },
     {
@@ -281942,21 +283685,21 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.1-0.16-well-posed-evolution-needs-one-sequential-axis"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
-      "openObligations": [
-        "Show that arising 0.16 does not first form without arising 0.1."
-      ]
+      "openObligations": []
     },
     {
       "id": "cause:0.2>0.16",
@@ -282202,21 +283945,21 @@
         "nSat": null
       },
       "weight": null,
-      "status": "author-hypothesis",
+      "status": "model-supported",
       "sourceCoordinates": [
         {
           "sourceId": "arising-catalogue",
           "locator": "Complete catalogue"
         }
       ],
-      "claimIds": [],
+      "claimIds": [
+        "CE-0.5-0.18-mass-is-the-vacuum-curvature-of-the-functional"
+      ],
       "evidence": {
         "relationIds": [],
         "contextIds": []
       },
-      "openObligations": [
-        "Show that arising 0.18 does not first form without arising 0.5."
-      ]
+      "openObligations": []
     },
     {
       "id": "cause:0.17>0.18",
@@ -282624,7 +284367,8 @@
         "contextIds": []
       },
       "openObligations": [
-        "Show that arising 0.20 does not first form without arising 0.8."
+        "Show that arising 0.20 does not first form without arising 0.8.",
+        "A formed node does not by itself have a direction: in the cooperative class a positive stationary profile is radially symmetric, and the nodes computed in three space dimensions are spherical. State the further source of direction before testing this cause."
       ]
     },
     {
@@ -282739,6 +284483,44 @@
       "openObligations": [
         "Show that arising 0.19 changes the operating regime of arising 0.21 without being required for its formation or persistence."
       ]
+    },
+    {
+      "id": "cause:0.25>0.21",
+      "parent": "arising:0.25",
+      "child": "arising:0.21",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        1,
+        4
+      ],
+      "dependencyType": 10,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": 0,
+        "type": 1,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "model-supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-0.25-0.21-persistence-is-proved-at-fixed-charge"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
     },
     {
       "id": "cause:0.20>0.22",
@@ -283110,6 +284892,83 @@
       },
       "openObligations": [
         "Show that arising 0.24 does not first form without arising 0.21."
+      ]
+    },
+    {
+      "id": "cause:0.6>0.25",
+      "parent": "arising:0.6",
+      "child": "arising:0.25",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        4
+      ],
+      "dependencyType": 10,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": 0,
+        "type": 2,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "model-supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-0.6-0.25-closure-symmetry-fixes-two-charges",
+        "CE-0.6-0.25-triad-has-two-quadratic-invariants"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
+    },
+    {
+      "id": "cause:0.5>0.25",
+      "parent": "arising:0.5",
+      "child": "arising:0.25",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        0
+      ],
+      "dependencyType": 10,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": 0,
+        "type": 2,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "model-supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-0.5-0.25-charge-is-the-noether-charge-of-the-functional"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "The functional of the source manuscript declares no phase symmetry; state the one that defines the charge."
       ]
     },
     {

@@ -21,6 +21,14 @@ claims and proposed rules live in `references/canonical/graph.json`.
 python3 models/causal-emergence/reconstruction/verify.py
 ```
 
+Findings F13–F16 and F19–F21 rest on the evidence tables of the charged-node
+case, in one and in three space dimensions, and are replayed by a separate
+check:
+
+```sh
+python3 models/causal-emergence/canonical/verify-charged-node.py
+```
+
 ## What the sources contribute
 
 | Source and locator | Reusable contribution | Disposition and limit |
@@ -146,7 +154,8 @@ has a negative result for its declared free cubic potential. Stabilized
 follow-ups use additional model assumptions; the
 [integrated portable study](../../../cases/level-0-oscillator/LEVEL_ZERO_VALIDATION_V3.md)
 admits no object-qualified CRT candidate. This supports rejection within those
-specified models, not a theorem that every possible completion fails.
+specified models, not a theorem that every possible completion fails. Those
+follow-ups are static; a completion with rotating phases is assessed in F13.
 
 The proposed graph preserves the CRT carrier **class and hypothesis** but
 does not manufacture a successful instance or feed failed candidates into the
@@ -171,6 +180,163 @@ ensemble gate.
   fully reviewed topology paper. Perturbative persistence supplies a related
   question for the perturbation test, not a proof of the full branch.
   Keep these proposals available with their missing definitions recorded.
+
+### F13–F16 — A charged node exists in the declared model; an ensemble in one shared field does not
+
+The [charged-node case](../../../cases/level-0-oscillator/CHARGED_COLLECTIVE.md)
+completes the nonlinear action with three complex fields, the cubic closure
+term `Re(psi1 psi2 psi3)`, a stabilizing quartic term and rotating phases
+`psi_i = f_i(x) exp(i omega_i t)` with `omega1 + omega2 + omega3 = 0`. The
+closure term is invariant under the two-parameter family of phase rotations
+whose phases sum to zero, so two charges are conserved. For three-wave
+interaction these are the Manley–Rowe invariants.
+
+- **F13.** Five of six declared nodes pass every objecthood gate in `1+1`.
+  Each is a localized stationary state with two conserved charges. Its
+  unconstrained second variation has one negative direction, and the charge
+  response has one positive eigenvalue: the node is a saddle of the energy
+  that persists at fixed charge. This is the count criterion of
+  Vakhitov–Kolokolov and Grillakis–Shatah–Strauss. Four of the five have less
+  energy than free quanta that carry the same two charges; the fifth
+  (`weaker-coupling`) lies 0.7 % above that energy, so it is stable only
+  against small perturbations. The particle numbers of the three fields are
+  not conserved, so the comparison is with the least energy over all particle
+  numbers that give the two charges. The object is a model solution of the
+  class of nontopological solitons with a conserved charge (Q-balls); no
+  physical instance is admitted.
+- **F14.** No two-node state persists in one shared field: all 14 evaluated
+  states depart or have no stationary state, and none of 7 evaluated pairs of
+  larger nodes is bound. The node energy is concave in charge at every
+  qualified node, so one node of the total charge has less energy than two.
+  Published simulations of single-field Q-balls report the same: in-phase
+  Q-balls coalesce, out-of-phase ones repel, and no bound state of separate
+  Q-balls is reported in one, two or three space dimensions.
+- **F15.** When each node has its own three fields, all five evaluated pairs
+  persist, while the shared-field pairs in the same box depart. Persistence of
+  a pair therefore needs something that keeps the members distinct. The source
+  does not specify it.
+- **F16.** Propagating modes with `omega = sqrt(m2 + k^2)` close a resonant
+  triad only when the sum mode has `m3 >= m1 + m2`. Three modes of one closure
+  parameter cannot be resonant. The declared nodes with equal parameters are
+  bound states below the mass of each field, not triads of propagating modes.
+
+Represent the node as a model solution that depends on a conserved closure
+charge, keep the carrier class without a physical instance, and keep the
+ensemble as an open class: what bounds the size of a node, and what keeps
+members distinct, are obligations of the theory. The results concern one
+space dimension and the declared functional.
+
+### F17–F18 — What published results say about the ensemble and about direction
+
+F14–F15 leave open what keeps the members of an ensemble distinct and what
+bounds a node; F12 leaves the directional branch without a derivation.
+Published work was read for both. The canonical graph cites only the passages
+read, and each source record states the version and the pages read.
+
+- **F17.** None of the published mechanisms read yields an ensemble of
+  separate nodes in one classical field.
+  - *Long-range repulsion.* K. Lee, J. A. Stein-Schabes, R. Watkins and
+    L. M. Widrow claim a maximal charge for a soliton coupled to a gauge
+    field, defined by `dE/dQ = m`. I. E. Gulamov, E. Ya. Nugaev and
+    M. N. Smolyakov derive `dE/dQ = omega` for these solitons; since
+    `omega < m`, the defining condition cannot be met. They reject the
+    estimate and the general statement, allow a maximal charge as a property
+    of particular potentials, and leave stability against fission unsettled
+    in general. The claim is disputed, not established.
+  - *Topological charge.* It fixes the total charge, not the number of
+    objects. In the Skyrme model the minimal-energy states of baryon number 2
+    to 22 are single shells, bound against removal of one Skyrmion
+    (R. A. Battye, P. M. Sutcliffe; numerical).
+  - *Exclusion.* An energy bounded below in proportion to the number of
+    particles is proved for quantum Coulomb matter of fermions (Dyson and
+    Lenard; Lieb and Thirring) and fails for charged bosons, whose energy
+    falls as the 7/5 power of the number (Dyson; Conlon, Lieb and Yau). These
+    theorems, read in E. H. Lieb's survey, concern quantum particles and not
+    solitons of a classical field.
+- **F18.** A node has no direction by itself where the functional has none.
+  A positive solution of `Delta u + f(u) = 0` that vanishes on the boundary
+  of a ball is radially symmetric for every `f` (B. Gidas, W.-M. Ni,
+  L. Nirenberg). In the whole space, positive decaying solutions of a
+  cooperative, fully coupled system are radially symmetric about one common
+  point and decreasing (J. Busca, B. Sirakov); for one equation the condition
+  is `f'(u) <= 0` near zero, which holds for a soliton whose frequency lies
+  below the mass. Published
+  solitons with a direction leave these hypotheses: spinning Q-balls carry a
+  phase winding `exp(i N phi)`, their amplitude vanishes on the axis, their
+  angular momentum is `J = N Q`, and at equal charge their energy exceeds
+  that of the spherical state (M. S. Volkov, E. Wöhnert; numerical). In the
+  declared functional the envelopes obey `Delta f_i + F_i = 0` with
+  `dF_i/df_j = 2 lambda f_k - 2 g f_i f_j`, which is negative where
+  `g f_i f_j > lambda f_k`: the system is not cooperative for all field
+  values, as the theorem requires, so the theorem is not applied to it. This
+  does not make its nodes asymmetric: the nodes computed in three space
+  dimensions are spherical (F19).
+
+Keep the ensemble as an open class and state its obligation as distinctness
+of the members together with an energy proportional to their number. Keep
+anisotropy as a hypothesis that needs a stated source of direction: a phase
+winding, a profile that changes sign, a term that depends on position or
+direction, or a coupling outside the cooperative class. Neither finding
+changes a status, and neither has an executable check.
+
+### F19–F21 — The node exists in three space dimensions; a repulsion gives it a preferred charge and binds nothing
+
+F13–F16 concern one space dimension, and F17 leaves open what bounds a node
+and what keeps nodes apart. Two further cases compute both for the declared
+functional: [a repulsion of finite range](../../../cases/level-0-oscillator/FINITE_RANGE.md)
+in `1+1` and [three space dimensions](../../../cases/level-0-oscillator/THREE_DIMENSIONS.md).
+They add one term to the energy, `0.25 h n Phi` with `n = sum |psi_i|^2` and
+`(-Laplace + mu^2) Phi = n`: a repulsion between densities of range `1/mu`,
+of Coulomb type for `mu = 0`. The term is static and put in by hand. It is
+not a field with its own dynamics, and the source does not contain it.
+
+- **F19.** The node exists in `3+1`. All six declared nodes are spherically
+  symmetric stationary states with 0.70 to 0.98 of the energy of free quanta
+  that carry the same charges. Each has one negative direction, in the
+  spherical sector, matched by one negative eigenvalue of `E''(Q)`, and no
+  other in the sectors `l = 0` to `4`; the kernel holds only the two phase
+  rotations and the translations. The count criterion of F13 therefore holds.
+  Without the repulsion nothing bounds a node: the energy per charge falls
+  along all six branches as far as they were followed, and two nodes released
+  2 or 2.5 node radii apart merge in 12 of 12 cases.
+- **F20.** With the repulsion the energy per charge has a minimum at a finite
+  charge, on 17 of 18 branches in `1+1` and on 16 of 18 in `3+1`. The node at
+  the minimum has no negative direction and is stable by count, and
+  `E = omega_1 Q_1 + omega_2 Q_2` holds there to `1.8e-8`. No probe moves it:
+  17 of 17 nodes in `1+1` and the 12 nodes followed in time in `3+1`. Two
+  such nodes released apart move apart, 17 of 17 in `1+1` and 12 of 12 at 2.5
+  node radii in `3+1`, where the same pairs without the repulsion merge.
+  Nothing binds them. The overlap energy of two nodes is repulsive at every
+  evaluated distance in `3+1`; in `1+1` its deepest attraction is `3.1e-6` of
+  the pair energy, against `4e-4` required for a bound pair. In `1+1` two
+  nodes between walls form a stationary pair in 17 of 17 cases. Released in
+  contact in `3+1`, two nodes fuse in 8 of 12 cases.
+- **F21.** A node well above the preferred charge does not persist. In `3+1`
+  its centre becomes less dense than the shell around it, on 12 of 16
+  branches from 1.0 to 2.5 preferred charges. The sphere then loses stability
+  in the quadrupole sector `l = 2`: at 3.6 to 3.9 preferred charges under the
+  repulsion of Coulomb type (4 branches) and at 2.0 to 2.2 under the range of
+  10 (4 branches). Stretched by 2 %, a node above this onset divides in 6 of
+  6 cases, into two equal nodes or into two equal nodes with a smaller one
+  between them; below the onset it stays whole in 7 of 7. In `1+1` a lump of
+  three preferred charges breaks into two to five fragments in 12 of 12
+  cases. The loss of the spherical shape gives the node a direction, but the
+  outcome is division into spherical nodes: no persistent node with a
+  direction was found.
+
+Represent the node as a model solution in one and in three space dimensions.
+Keep the ensemble as an open class with a changed obligation. With the
+repulsion the members stay distinct and have one preferred charge, so
+distinctness no longer needs a field per node; what is missing is anything
+that holds them together. A bound state needs an attraction that the model
+does not have. A collective of unbound nodes at a finite density needs
+something that keeps the density finite, as the walls do in `1+1`, and an
+observable of the collective. Which of the two an ensemble is, is a decision
+of the theory. Keep anisotropy as a hypothesis: the spontaneous loss of the
+spherical shape ends in division. The repulsion itself is an added
+assumption; F17 stands for a gauge field with its own dynamics. The cases
+have not been reviewed independently, and no second implementation
+reproduces them.
 
 ## Archive issues to resolve before reuse
 

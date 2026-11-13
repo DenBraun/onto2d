@@ -4,7 +4,7 @@ import test from "node:test";
 import { createModelView, layoutNeighborhood } from "@onto2d/view";
 import { decodeJsonValueTable, isJsonValueTable } from "../../packages/model-pack/src/json-value-table.js";
 
-const releaseRoot = new URL("../../models/causal-emergence/releases/2026.11.08.0/", import.meta.url);
+const releaseRoot = new URL("../../models/causal-emergence/releases/2026.12.04.0/", import.meta.url);
 const loaded = new Map();
 
 function json(path) {
@@ -32,8 +32,8 @@ test("the Studio projection accepts the exact bundled release and draws a stable
   ]);
   const view = createModelView({ nodes, edges });
   assert.deepEqual(view.statistics, manifest.statistics);
-  assert.equal(view.statistics.nodeCount, 2796);
-  assert.equal(view.statistics.edgeCount, 4768);
+  assert.equal(view.statistics.nodeCount, 2798);
+  assert.equal(view.statistics.edgeCount, 4774);
   assert.deepEqual(view.facets.levels, levels.map(({ value, nodes: ids }) => ({ value, count: ids.length })));
   assert.equal(view.facets.levels.length, 8);
 

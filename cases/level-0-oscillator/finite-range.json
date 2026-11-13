@@ -1,0 +1,68 @@
+{
+  "description": "Charged nodes of the triad energy with an added repulsion of finite range in one dimension: does the energy per charge get a minimum at a finite charge, is the node there stable, and do several such nodes in one shared field stay separate? Parameters and thresholds of run-finite-range.mjs.",
+  "energy": "E=integral(0.5*sum_i(abs(dt(psi_i))^2+abs(dx(psi_i))^2+m2_i*abs(psi_i)^2)-2*lambda*Re(psi_1*psi_2*psi_3)+0.25*g*n^2+0.25*h*n*Phi)dx, n=sum_i(abs(psi_i)^2), (-dxx+mu^2)Phi=mu^2*n",
+  "potentials": {
+    "source": "charged-collective.json",
+    "nodes": [
+      "inspected-stable-branch",
+      "stiffer-quartic",
+      "weaker-coupling",
+      "asymmetric-frequencies",
+      "equal-effective-mass",
+      "phase-b-mass-ratios"
+    ]
+  },
+  "settings": [
+    { "id": "no-repulsion", "control": true, "repulsionStrength": 0, "rangeInverse": 0.1 },
+    { "id": "range-20", "repulsionStrength": 1, "rangeInverse": 0.05 },
+    { "id": "range-10", "repulsionStrength": 1, "rangeInverse": 0.1 },
+    { "id": "range-3.3", "repulsionStrength": 1, "rangeInverse": 0.3 }
+  ],
+  "controlChargeSetting": "range-10",
+  "numerics": {
+    "spacing": 0.125,
+    "declaredHalfWidth": 24,
+    "halfWidth": 48,
+    "startMultiple": 3,
+    "switchOnStages": 40,
+    "chargeStep": 1.04,
+    "minimumChargeStep": 0.001,
+    "minimumMultiple": 0.1,
+    "maximumMultiple": 60,
+    "domainFraction": 0.6,
+    "thresholdFrequencyFraction": 0.9995,
+    "optimumTolerance": 1e-7,
+    "kernelTolerance": 0.001,
+    "curvatureStep": 0.001,
+    "timeStep": 0.025,
+    "sampleInterval": 0.5,
+    "nodeDuration": 300,
+    "perturbationFraction": 0.02,
+    "shapeBandFactor": 2,
+    "overlapSeparationFactors": [2, 3, 4, 6, 8, 10, 12, 16],
+    "pairSeparationFactor": 4,
+    "pairDuration": 600,
+    "pairHalfWidth": 200,
+    "fissionMultiple": 3,
+    "fissionTilt": 0.001,
+    "fissionDuration": 300,
+    "fissionHalfWidth": 200,
+    "lumpFraction": 0.2,
+    "boxFactor": 6,
+    "boxDuration": 600
+  },
+  "thresholds": {
+    "identityDefectMaximum": 0.000001,
+    "curvatureAsymmetryMaximum": 0.01,
+    "separatedFactor": 2,
+    "mergedFactor": 0.5,
+    "imbalanceChangeMaximum": 0.05,
+    "separationBandFactor": 1.5,
+    "peakBandFactor": 2,
+    "energyRelativeDriftMaximum": 0.001,
+    "chargeRelativeDriftMaximum": 1e-9,
+    "lumpChargeShareMinimum": 0.05,
+    "separateLumpCentreRatio": 0.5,
+    "bindingFractionMinimum": 0.0004
+  }
+}

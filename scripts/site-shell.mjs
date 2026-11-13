@@ -17,7 +17,7 @@ const research = [
   ["apps/three-node-motif-explorer/", "Network Motifs", "Compare recurring patterns with null graphs"],
   ["apps/historical-load-explorer/", "Historical Load", "Measure the cost of admissibility rules"],
   ["apps/structural-geometry-lab/", "Structural Geometry", "Explore curvature, flow and response signatures"],
-  ["apps/level-zero-validation/", "Level-0 Validation", "Inspect the bounded numerical result"]
+  ["apps/level-zero-validation/", "Level 0: the node", "Follow the first object through numerical cases"]
 ];
 
 export async function publicPages(directory = "apps") {

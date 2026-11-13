@@ -255,6 +255,7 @@ export async function buildCanonicalRelease() {
     "models/causal-emergence/canonical/meson-family.mjs",
     "models/causal-emergence/canonical/virtual-process.mjs",
     "models/causal-emergence/canonical/field-dynamics.mjs",
+    "models/causal-emergence/canonical/charged-node.mjs",
     "models/causal-emergence/canonical/electroweak.mjs",
     "models/causal-emergence/canonical/neutrino.mjs",
     "models/causal-emergence/canonical/solar-neutrino.mjs",

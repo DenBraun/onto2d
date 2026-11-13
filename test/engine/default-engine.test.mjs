@@ -13,23 +13,23 @@ import {
 test("the root facade loads the exact bundled Causal Emergence Model Pack", async () => {
   const onto = await Onto2D.create();
   assert.equal(onto.model.name, "Causal Emergence — Canonical Reconstruction");
-  assert.equal(onto.model.version, "2026.11.08.0");
+  assert.equal(onto.model.version, "2026.12.04.0");
   assert.equal(onto.modelResolution.requested, "causal-emergence@stable");
-  assert.equal(onto.modelResolution.exact, "causal-emergence@2026.11.08.0");
-  assert.equal(onto.model.nodes().length, 2796);
-  assert.equal(onto.model.edges().length, 4768);
+  assert.equal(onto.modelResolution.exact, "causal-emergence@2026.12.04.0");
+  assert.equal(onto.model.nodes().length, 2798);
+  assert.equal(onto.model.edges().length, 4774);
   assert.equal(onto.model.get("l0:crt-node").name, "CRT carrier class — no admitted instance");
-  assert.equal(onto.model.get("R-object").parents().length, 5);
-  assert.equal(onto.model.edges({ relationLayer: "descriptive" }).length, 3378);
+  assert.equal(onto.model.get("R-object").parents().length, 6);
+  assert.equal(onto.model.edges({ relationLayer: "descriptive" }).length, 3380);
   assert.ok(onto.model.query({ level: 0, typeRole: "construction-rule" }).length > 0);
   assert.ok(onto.model.paths({ from: "l0:oscillatory-mode", to: "l0:crt-node" }).length > 0);
 });
 
 test("an exact version request selects the bundled release without the stable alias", async () => {
-  const onto = await Onto2D.create({ model: "causal-emergence@2026.11.08.0" });
-  assert.equal(onto.modelResolution.requested, "causal-emergence@2026.11.08.0");
-  assert.equal(onto.modelResolution.exact, "causal-emergence@2026.11.08.0");
-  assert.equal(onto.modelResolution.modelVersion, "2026.11.08.0");
+  const onto = await Onto2D.create({ model: "causal-emergence@2026.12.04.0" });
+  assert.equal(onto.modelResolution.requested, "causal-emergence@2026.12.04.0");
+  assert.equal(onto.modelResolution.exact, "causal-emergence@2026.12.04.0");
+  assert.equal(onto.modelResolution.modelVersion, "2026.12.04.0");
   assert.equal(onto.modelResolution.modelRootHash, bundledCausalEmergenceModelPack.manifest.rootHash);
   assert.equal(onto.model.version, bundledCausalEmergenceModelPack.manifest.model.version);
   assert.equal(onto.model.rootHash, bundledCausalEmergenceModelPack.manifest.rootHash);
@@ -43,7 +43,7 @@ test("an exact version request selects the bundled release without the stable al
 test("the Node loader accepts the current release within default transport budgets", async () => {
   const repositoryRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
   const loaded = await loadModelPackDirectory(
-    path.join(repositoryRoot, "models", "causal-emergence", "releases", "2026.11.08.0")
+    path.join(repositoryRoot, "models", "causal-emergence", "releases", "2026.12.04.0")
   );
   assert.equal(loaded.manifest.rootHash, bundledCausalEmergenceModelPack.manifest.rootHash);
   assert.equal(loaded.manifest.manifestHash, bundledCausalEmergenceModelPack.manifest.manifestHash);

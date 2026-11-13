@@ -657,7 +657,7 @@ Timing and cache hits do not enter artifacts.
 ### Verification and limits
 
 The [reference suite](../../cases/structural-geometry/ollivier/README.md) freezes
-40 runs / 266 edge values: 18 synthetic graphs and two explicit source-bound
+40 runs / 270 edge values: 18 synthetic graphs and two explicit source-bound
 Level-0 fragments of the canonical Causal Emergence graph, each at both
 idleness values. An external NetworkX
 3.2.1 run independently reconstructs measures and shortest paths, then uses its

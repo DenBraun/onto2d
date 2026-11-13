@@ -75,7 +75,7 @@ const graph = JSON.parse(readFileSync(new URL(`${releaseVersion}/graph.json`, da
 test("Over the real causes: every chain walks real edges, and two arisings are always told apart", () => {
   const isArising = (id) => id.startsWith("arising:");
   const causes = graph.edges.filter((item) => isArising(item.source) && isArising(item.target));
-  assert.equal(causes.length, 1085);
+  assert.equal(causes.length, 1089);
   const ids = [...new Set(causes.flatMap((item) => [item.source, item.target]))].sort();
   const kinds = { forward: 0, backward: 0, "common-cause": 0, none: 0 };
   let longest = 0;

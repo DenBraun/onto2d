@@ -2,9 +2,9 @@
   "schemaVersion": "1",
   "source": {
     "modelId": "causal-emergence",
-    "modelVersion": "2026.11.08.0",
-    "modelRootHash": "sha256:8fdd0d18ffaf176dd9f548653181cfa3b6ad5bd5be6a9d8a79e9834c6d32cf5d",
-    "manifestHash": "sha256:9d01d6a40bf2f5df7f3d149d1fbd530cdc2a0381e50dc6ee026958bdc9c7fd01"
+    "modelVersion": "2026.12.04.0",
+    "modelRootHash": "sha256:b9a94310c88735053a7535fe820b554900044d11db898e8a15c4a9ad28827b56",
+    "manifestHash": "sha256:99a012df5a29c3aa4b3a55b70d5121f9bd82748fe03837a307d19da29bd3ba7f"
   },
   "selection": "Level-0 records of the canonical graph: entity definitions alone, and definitions with their construction rules; the rule fragment analyzes only rule-premise and rule-conclusion edges.",
   "fragments": [
@@ -13,6 +13,7 @@
       "nodeIds": [
         "l0:anisotropy",
         "l0:carrier-promotion",
+        "l0:closure-charge",
         "l0:closure-parameter",
         "l0:cohort-selection",
         "l0:compensation",
@@ -52,6 +53,7 @@
         "R-triad",
         "l0:anisotropy",
         "l0:carrier-promotion",
+        "l0:closure-charge",
         "l0:closure-parameter",
         "l0:cohort-selection",
         "l0:compensation",

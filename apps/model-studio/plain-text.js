@@ -110,15 +110,16 @@ export function readingExtent(value) {
 function namedFindings(text) {
   return text
     .replace(/(?<![\w!:,./-])F(\d{2})\u2013F(\d{2})(?![\w:])/g, (match, first, last) => `Findings ${Number(first)} to ${Number(last)}`)
-    .replace(/(?<![\w!:,./-])F(0[1-9]|1[0-2])(?![\w:])/g, (match, number) => `Finding ${Number(number)}`);
+    .replace(/(?<![\w!:,./-])F(0[1-9]|1[0-9]|2[01])(?![\w:])/g, (match, number) => `Finding ${Number(number)}`);
 }
 
 /** Where in a source a claim was read. Page numbers and spreadsheet ranges stay exact; check names and document pointers read as words. */
 export function plainLocator(locator) {
   if (typeof locator !== "string") return locator;
-  const pointer = locator.match(/^\/([a-z]+)(?:\/(\d+))?$/);
+  const pointer = locator.match(/^\/([A-Za-z]+)(?:\/(\d+))?$/);
   if (pointer) {
-    return pointer[2] === undefined ? capitalized(pointer[1]) : `${capitalized(pointer[1].replace(/s$/, ""))} ${Number(pointer[2]) + 1}`;
+    const words = pointer[1].replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase();
+    return pointer[2] === undefined ? capitalized(words) : `${capitalized(words.replace(/s$/, ""))} ${Number(pointer[2]) + 1}`;
   }
   if (/^[a-z_]+\(\)$/.test(locator)) return capitalized(locator.slice(0, -2).replaceAll("_", " "));
   const checked = locator.replace(/^(?:[a-z_]+\(\)(?:, | and )?)+: /, "");

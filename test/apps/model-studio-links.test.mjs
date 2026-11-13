@@ -455,11 +455,11 @@ test("a case touches the arising itself and the arising owning any of its record
   assert.equal(casesByArising(null, fixture, new Set(["a"])).size, 0);
 });
 
-test("in the current release 15 of 259 arisings have interaction cases", () => {
+test("in the current release 15 of 260 arisings have interaction cases", () => {
   const graph = JSON.parse(read(`apps/model-studio/data/causal-emergence/${releaseVersion}/graph.json`));
   const layer = graph.presentation.arisingTable.layer;
   const arisings = new Set(graph.nodes.filter((node) => node.layer === layer).map((node) => node.id));
-  assert.equal(arisings.size, 259);
+  assert.equal(arisings.size, 260);
   const index = casesByArising(graph.interactionViews, graph.nodes, arisings);
   assert.equal(index.size, 15);
   const nodesById = new Map(graph.nodes.map((node) => [node.id, node]));

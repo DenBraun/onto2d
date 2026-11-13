@@ -4,7 +4,7 @@ import test from "node:test";
 import { arisingFactsFromNodes, carrierReading, factDisciplineIds, termDefinition, termDefinitions, typeRoleDefinition, usedDisciplines, vocabularyProjection } from "../../apps/model-studio/arising-facts.js";
 
 const root = new URL("../../", import.meta.url);
-const directory = new URL("apps/model-studio/data/causal-emergence/2026.11.08.0/", root);
+const directory = new URL("apps/model-studio/data/causal-emergence/2026.12.04.0/", root);
 const graph = JSON.parse(await readFile(new URL("graph.json", directory), "utf8"));
 const vocabulary = JSON.parse(await readFile(new URL("references/canonical/arising-vocabulary.json", root), "utf8"));
 const files = await readdir(directory);
@@ -32,15 +32,15 @@ test("facts keep what a reader can use of an arising and leave out whatever is e
 
 test("the browse graph holds the facts of every arising of the release, as its records state them", () => {
   const arisings = records.filter((record) => record.layer === "arising");
-  assert.equal(arisings.length, 259);
-  assert.equal(records.length - arisings.length, 2537);
+  assert.equal(arisings.length, 260);
+  assert.equal(records.length - arisings.length, 2538);
   assert.deepEqual(graph.arisingFacts, arisingFactsFromNodes(records, "arising"));
   const facts = Object.values(graph.arisingFacts);
-  assert.equal(facts.filter((fact) => fact.disciplines).length, 259);
+  assert.equal(facts.filter((fact) => fact.disciplines).length, 260);
   assert.equal(facts.filter((fact) => fact.openSlots).length, 88);
   assert.equal(facts.flatMap((fact) => fact.openSlots ?? []).length, 103);
-  assert.equal(facts.filter((fact) => fact.openObligations).length, 43);
-  assert.equal(new Set(facts.flatMap((fact) => fact.openObligations ?? [])).size, 3);
+  assert.equal(facts.filter((fact) => fact.openObligations).length, 38);
+  assert.equal(new Set(facts.flatMap((fact) => fact.openObligations ?? [])).size, 10);
   assert.equal(factDisciplineIds(graph.arisingFacts).length, 22);
   assert.deepEqual(graph.vocabulary, vocabularyProjection(vocabulary, factDisciplineIds(graph.arisingFacts)));
 });
@@ -100,7 +100,7 @@ test("a cause's carrier shows by name, with its definitions, or not at all", () 
   assert.equal(carrierReading({ group: 77, type: 88 }, graph.vocabulary), null, "A number nothing can name is left out");
   assert.equal(carrierReading({ group: 2, type: 88 }, graph.vocabulary).label, "Functional material carriers");
   let named = 0;
-  assert.equal(causes.length, 1085);
+  assert.equal(causes.length, 1089);
   for (const cause of causes) {
     const value = carrierReading(cause.carrier, graph.vocabulary);
     if (value === null) {
@@ -111,6 +111,6 @@ test("a cause's carrier shows by name, with its definitions, or not at all", () 
     assert.match(value.label, /^[A-Z][^\d]* \u00b7 [A-Z][^\d]*$/, "Never a bare number");
     assert.ok(value.definition.length > 0);
   }
-  assert.equal(named, 680);
+  assert.equal(named, 684);
   assert.equal(causes.length - named, 405);
 });

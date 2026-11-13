@@ -398,14 +398,14 @@ test("separate Python incidence reference agrees on additional deterministic gra
 });
 
 test("the complete Causal Emergence census agrees with the separate incidence reference", async () => {
-  const pack = JSON.parse(await readFile(new URL("../../../models/causal-emergence/releases/2026.11.08.0/bundle.json", import.meta.url), "utf8"));
+  const pack = JSON.parse(await readFile(new URL("../../../models/causal-emergence/releases/2026.12.04.0/bundle.json", import.meta.url), "utf8"));
   const lock = await json("causal-emergence/source-lock.json");
   const technical = { projectionPolicyId: "canonical-technical-directed-v1" };
   // Primary census: the ontological layer of arisings and the causes between them.
   const artifact = await json("causal-emergence/artifact.json");
   const projection = await json("causal-emergence/projection.json");
-  assert.equal(projection.nodes.length, 259);
-  assert.equal(projection.edges.length, 1085);
+  assert.equal(projection.nodes.length, 260);
+  assert.equal(projection.edges.length, 1089);
   assert.equal(projection.policy.id, "canonical-arising-causal-v1");
   assert.deepEqual(projection.model, lock);
   assert.deepEqual(verifyStructuralProjection(projection, pack), projection);
@@ -415,13 +415,13 @@ test("the complete Causal Emergence census agrees with the separate incidence re
   // Secondary census: the technical layer of evidence records inside arisings.
   const technicalArtifact = await json("causal-emergence/technical-artifact.json");
   const technicalProjection = await json("causal-emergence/technical-projection.json");
-  assert.equal(technicalProjection.nodes.length, 2537);
-  assert.equal(technicalProjection.edges.length, 3683);
+  assert.equal(technicalProjection.nodes.length, 2538);
+  assert.equal(technicalProjection.edges.length, 3685);
   assert.equal(technicalProjection.policy.id, "canonical-technical-directed-v1");
   assert.deepEqual(verifyStructuralProjection(technicalProjection, pack, technical), technicalProjection);
   assert.deepEqual(verifyStructuralGeometryArtifact(technicalArtifact, pack, technical), technicalArtifact);
   assert.deepEqual(compact(technicalArtifact.result), oracle(technicalProjection));
-  const expectedLayers = { descriptive: 3378, "functional-support": 305 };
+  const expectedLayers = { descriptive: 3380, "functional-support": 305 };
   assert.deepEqual(Object.fromEntries(technicalArtifact.result.groups.byRelationLayer.map((entry) => [entry.key.value, entry.summary.count])), expectedLayers);
   // A mixed scope or an unlayered policy cannot hide one layer inside the other.
   assert.throws(() => projectStructuralGeometry(pack, { projectionPolicyId: "canonical-relation-directed-v1" }), { code: "STRUCTURAL_GEOMETRY_RELATION_LAYER_UNSUPPORTED" });

@@ -85,6 +85,15 @@ change the frozen numerical result or mark its independent review complete.
     scenario and confirm the control, energy, and refinement gates.
 17. Confirm that the bounded dynamic-bank pass does not override either failed
     static stability gate and that Phase D still receives no eligible node.
+18. For [`CHARGED_COLLECTIVE.md`](CHARGED_COLLECTIVE.md), independently derive
+    the rotating-phase stationary equation, the two conserved charges and the
+    vacuum bound `27 min(m2) g - 8 lambda^2 >= 0`. Reproduce at least one
+    node, its count `n(H) = p(d'')` and its perturbed runs. The NumPy/SciPy
+    reference has the same author and does not replace this check.
+19. Reproduce at least one stationary two-node state and its departure, and
+    confirm that the sign of `E''(Q)` gives the direction of the exchange.
+20. Confirm that the own-field control is reported as a different model and
+    that no ensemble result is presented as Level-0 completion.
 
 ## Claim audit
 
@@ -111,6 +120,7 @@ Independent real-time dynamics check:
 Independent asymmetric stationary check:
 Independent real/phase Hessian check:
 Independent four-probe dynamics check:
+Independent charged-node and two-node check:
 Phase-B to Phase-C mapping accepted: yes/no
 Claim boundary accepted: yes/no
 Blocking findings:

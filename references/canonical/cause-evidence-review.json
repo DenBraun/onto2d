@@ -6838,6 +6838,34 @@
       "metadataCheckedAt": "2026-11-06",
       "metadataUrl": "https://doi.org/10.1038/sj.emboj.7601297",
       "correctionCheck": "Crossref record, Crossref update-notice search and the Europe PMC comment/correction list checked for corrections or retractions on 2026-11-06: none found. The text was read in the PMC HTML full text (PMC1570432) by targeted extraction; the publisher page was not opened."
+    },
+    {
+      "id": "ce-torruellas1995-quadratic-solitary-waves",
+      "sourceId": "ce-torruellas1995-quadratic-solitary-waves",
+      "studyType": "primary-experiment",
+      "doi": "10.1103/PhysRevLett.74.5036",
+      "journal": "Physical Review Letters",
+      "volume": "74",
+      "issue": "25",
+      "pages": "5036-5039",
+      "system": "A 1 cm long KTP crystal cut for type II phase matching, in which two orthogonally polarized fundamental fields at 1.064 µm and their second harmonic interact through the quadratic nonlinearity",
+      "preparation": "Focus single 15 ps pulses of a mode-locked Nd:YAG laser to a 20 µm waist at the entrance face, with the linear polarization exciting both fundamental fields and no second-harmonic input; the crystal is about five diffraction lengths long. Vary the input peak intensity up to 100 GW/cm² and the phase mismatch (0, +3π, −5π); as controls rotate the input polarization by 45°, launch the second harmonic alone, and seed the second harmonic with a controlled relative phase.",
+      "observable": "Beam profile at the exit face recorded with a camera; fitted output waist and peak intensity against input peak intensity",
+      "finding": "At phase matching the fundamental beam self-focuses beyond 5 GW/cm² and above 10 GW/cm² the three beams are trapped into a cylindrically symmetric solitary wave: the output waist stays locked at 12.5 µm, almost half of the input waist, where a low-power beam diffracts. Thresholds are 7.5 GW/cm² at +3π and 30 GW/cm² at −5π mismatch. With the polarization rotated by 45° no self-focusing is observed even at 100 GW/cm², the second harmonic alone is not confined, and with seeding the solitary wave forms at the right phase and disappears when the phase is shifted by about 180°.",
+      "limitations": [
+        "One crystal, wavelength and input waist; propagation over five diffraction lengths only.",
+        "Pulsed excitation with profiles integrated over the pulse and imaged at the exit face; the trapped second-harmonic profile is not shown.",
+        "Spatial confinement of a stationary beam in two transverse dimensions; nothing is localized in time.",
+        "The continuous-wave model needs the input intensity scaled by 1.5 to match the pulsed experiment."
+      ],
+      "readExtent": "full-letter-text-from-scanned-copy",
+      "reviewedLocators": [
+        "Pages 5036-5037: KTP crystal cut for type II phase matching, 20 µm input waist, 15 ps pulses, three-wave model and five diffraction lengths",
+        "Pages 5038-5039, Figures 1-3: output waist locked at 12.5 µm above threshold, thresholds against phase mismatch, polarization and second-harmonic controls and seeding phase"
+      ],
+      "metadataCheckedAt": "2026-12-03",
+      "metadataUrl": "https://doi.org/10.1103/PhysRevLett.74.5036",
+      "correctionCheck": "The Crossref record was read on 2026-12-03 for the bibliographic data; no search for corrections or retractions was made. The letter was read from a scanned copy hosted by the authors' institute; the publisher page was not opened."
     }
   ],
   "openObligations": [

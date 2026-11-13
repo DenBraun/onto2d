@@ -1,6 +1,6 @@
 # Causal Emergence: descriptive geometry of the canonical graph
 
-Source: complete verified `causal-emergence@2026.11.08.0`, the canonical graph,
+Source: complete verified `causal-emergence@2026.12.04.0`, the canonical graph,
 pinned by [source-lock.json](causal-emergence/source-lock.json).
 The release has two layers ([arising model](../../docs/architecture/ARISING_MODEL.md)).
 The outer layer holds the arisings of the author's catalogue, joined by their
@@ -17,17 +17,17 @@ a cause, directed from the cause to the arising it conditions.
 
 | Quantity | Frozen result |
 |---|---:|
-| Nodes | 259 |
-| Edges | 1085 |
-| Negative-curvature edges | 1055 |
+| Nodes | 260 |
+| Edges | 1089 |
+| Negative-curvature edges | 1059 |
 | Zero-curvature edges | 26 |
 | Positive-curvature edges | 4 |
 | Minimum | -38 |
 | Maximum | 1 |
-| Exact mean | -7812 / 1085 |
+| Exact mean | -7842 / 1089 |
 
 The [artifact](causal-emergence/artifact.json) has hash
-`sha256:c78430ed4a222a2fcac1c14abd7b9eba8e3ed27a6236c786becfc05746853c22`.
+`sha256:cde879785665917c5d38dafd8b3c04cd438386fe503a4dfa1cc79262b8c7a52d`.
 It includes:
 
 - every edge and node value;
@@ -37,8 +37,8 @@ It includes:
 
 No edge was sampled or filtered out.
 
-Of the 1085 causes, 441 are supported by primary studies, and the rest remain
-author hypotheses. The census weighs every cause alike. It therefore describes the
+Of the 1089 causes, 441 are supported by primary studies and 9 inside a declared
+model, and the rest remain author hypotheses. The census weighs every cause alike. It therefore describes the
 shape of the proposed causal structure, not its support.
 
 ### Reading an edge
@@ -62,14 +62,14 @@ causes enter its source, and 29 causes leave its target.
 
 | Ontological role | Causes | Curvature sum | Minimum | Maximum |
 |---|---:|---:|---:|---:|
-| `arising` | 666 | -4571 | -31 | 1 |
+| `arising` | 670 | -4599 | -31 | 1 |
 | `maintenance` | 109 | -921 | -38 | 0 |
-| `modulation` | 310 | -2320 | -26 | 0 |
+| `modulation` | 310 | -2322 | -26 | 0 |
 
 | Necessity | Causes | Curvature sum |
 |---|---:|---:|
-| `necessary` | 604 | -4146 |
-| `enabling` | 317 | -2355 |
+| `necessary` | 608 | -4173 |
+| `enabling` | 317 | -2358 |
 | `contextual` | 150 | -1216 |
 | `optional` | 14 | -95 |
 
@@ -95,17 +95,17 @@ premise to dependent.
 
 | Quantity | Frozen result |
 |---|---:|
-| Nodes | 2537 |
-| Edges | 3683 |
+| Nodes | 2538 |
+| Edges | 3685 |
 | Negative-curvature edges | 836 |
-| Zero-curvature edges | 891 |
-| Positive-curvature edges | 1956 |
+| Zero-curvature edges | 892 |
+| Positive-curvature edges | 1957 |
 | Minimum | -17 |
 | Maximum | 2 |
-| Exact mean | 920 / 3683 |
+| Exact mean | 920 / 3685 |
 
 The [technical artifact](causal-emergence/technical-artifact.json) has hash
-`sha256:a5f255722b55acb2b51b11247b4107cc58c297c52cd0b8cccca1faeb580ab66f`.
+`sha256:9c72d029992f839b31c35eca0399fe2628808f52eaf3f0d61d195e18bbc2589f`.
 It includes:
 
 - every edge and node value;
@@ -120,12 +120,12 @@ edge ID and the projection's source record hash to the exact Model Pack.
 | Relation role | Edges | Curvature sum | Minimum | Maximum |
 |---|---:|---:|---:|---:|
 | `interpretation-dependency` | 1429 | -141 | -9 | 2 |
-| `definition-dependency` | 1289 | 813 | -17 | 2 |
+| `definition-dependency` | 1290 | 814 | -17 | 2 |
 | `measurement-context` | 605 | 226 | -6 | 2 |
 | `scoped-operating-support` (functional) | 305 | 32 | -4 | 1 |
 | `computation-context` | 30 | 16 | -1 | 2 |
-| `rule-premise` | 19 | -10 | -3 | 1 |
-| `rule-conclusion` | 6 | -16 | -7 | -1 |
+| `rule-premise` | 20 | -10 | -3 | 1 |
+| `rule-conclusion` | 6 | -17 | -7 | -1 |
 
 Edges leaving Level 1 sum to -646 over 1063 edges. Edges leaving Level 6 sum to
 +1298 over 890 edges. The difference follows how the evidence is built:

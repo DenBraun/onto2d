@@ -19,7 +19,7 @@ further cross-domain relation. Admission rules are described in the
 | Quantity | Without bridges | With bridges |
 |---|---:|---:|
 | Weakly connected components | 119 | 2 |
-| Largest component (records) | 504 | 2531 |
+| Largest component (records) | 504 | 2532 |
 | Isolated records | 15 | 0 |
 | Relations between different levels | 34 | 109 |
 

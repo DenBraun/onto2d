@@ -14,7 +14,7 @@ import {
 } from "../../apps/model-studio/model-selection.js";
 
 const entries = Object.freeze([
-  Object.freeze({ modelId: "causal-emergence", version: "2026.11.08.0" }),
+  Object.freeze({ modelId: "causal-emergence", version: "2026.12.04.0" }),
   Object.freeze({ modelId: "live-bootstrap-provenance", version: "v2-example" })
 ]);
 const REPOSITORY_ROOT = new URL("../../", import.meta.url);
@@ -62,7 +62,7 @@ test("the address of a registered model holds no version unless the name cannot 
 
 test("only an address naming a model the registry does not hold counts as unknown", () => {
   const named = (values) => namesUnknownModel(entries, new URLSearchParams(values));
-  assert.equal(named({ model: "causal-emergence", version: "2026.11.08.0" }), false, "The current release");
+  assert.equal(named({ model: "causal-emergence", version: "2026.12.04.0" }), false, "The current release");
   assert.equal(named({ model: "causal-emergence", version: "2026.11.05.0" }), false, "An earlier version of the model");
   assert.equal(named({ model: "causal-emergence" }), false, "No version");
   assert.equal(named({}), false, "A bare address asks for nothing");
@@ -86,7 +86,7 @@ test("an address keeps its focus, depth and direction across versions of its mod
 test("switching models cannot reuse a node selection from another model", () => {
   const causalLocation = new URLSearchParams({
     model: "causal-emergence",
-    version: "2026.11.08.0",
+    version: "2026.12.04.0",
     node: "l0:crt-node",
     depth: "2",
     direction: "parents"

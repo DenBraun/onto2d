@@ -120,7 +120,7 @@ test("the release library titles interpretations by words, for every comparison 
   assert.equal(interpretationTitle("cog:opioid-common-route"), "Opioid common route");
   assert.equal(interpretationTitle("neural-wm-buffer"), "Neural wm buffer");
   assert.equal(interpretationTitle("ucn2017-2018-lifetime"), "Ucn 2017 2018 lifetime");
-  const directory = new URL("apps/model-studio/data/causal-emergence/2026.11.08.0/", root);
+  const directory = new URL("apps/model-studio/data/causal-emergence/2026.12.04.0/", root);
   const files = (await readdir(directory)).filter((name) => name.startsWith("review-"));
   const comparisons = [];
   const collect = (value) => {

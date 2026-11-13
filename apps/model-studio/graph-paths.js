@@ -2,7 +2,7 @@
  * Chains of causes between two arisings. Fewest steps come first, then the fewest links that cite no
  * evidence, then the alphabetical order of edge ids, so the same release always draws the same chain.
  */
-import { citesEvidence } from "./open-work.js?v=20261109.1";
+import { citesEvidence } from "./open-work.js?v=20261204.1";
 
 function indexEdges(edges) {
   const outgoing = new Map();

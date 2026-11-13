@@ -92,7 +92,7 @@
       "level": 0,
       "domain": "admissibility",
       "name": "Resonant closure and the localized CRT node",
-      "definition": "Triadic resonant closure, its configurational density, its persistence under small admissible deformation and its nonlinear self-binding, which together make the localized CRT node admissible."
+      "definition": "Triadic resonant closure, its configurational density, its conserved closure charge, its persistence under small admissible deformation and its nonlinear self-binding, which together make the localized CRT node admissible."
     },
     {
       "id": "l0-ensemble-seed",
@@ -654,7 +654,7 @@
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10
@@ -792,7 +792,7 @@
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10
@@ -909,7 +909,7 @@
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10
@@ -993,7 +993,7 @@
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10
@@ -1068,15 +1068,15 @@
     {
       "Code": "0.8",
       "Name": "Resonant Localized Configuration (CRT-Node)",
-      "ShortDescription": "Persistent localized configuration formed by closed triadic resonance and stabilized by internal feedback and configurational concentration.",
-      "Description": "Resonant Localized Configuration (CRT-Node) denotes the admissible object-like formation obtained when a closed triadic resonant contour achieves sufficient configurational concentration and internal feedback stability to persist as a localized unit. It is the first object-like unit at Level 0 with bounded identity, local support, and internal coherence. The CRT-node is not a classical particle and not an empirically asserted microscopic constituent of nature. It is a persistent resonant configuration whose stability depends on the closed coupling of constituent modes and the maintained concentration of the underlying configuration. Within SOMA this arising is classified as an object because it can be referenced as a stable localized unit that remains identifiable under small perturbations and can participate as a carrier in subsequent nonlinear interaction, ensemble formation, and higher-order closure.",
+      "ShortDescription": "Persistent localized configuration formed by closed triadic resonance and held at a fixed closure charge by a bounded nonlinear functional.",
+      "Description": "Resonant Localized Configuration (CRT-Node) denotes the admissible object-like formation obtained when a closed triadic resonant contour achieves sufficient configurational concentration and internal feedback stability to persist as a localized unit. It is the first object-like unit at Level 0 with bounded identity, local support, and internal coherence. The CRT-node is not a classical particle and not an empirically asserted microscopic constituent of nature. It is a persistent resonant configuration whose stability depends on the closed coupling of constituent modes, the maintained concentration of the underlying configuration, and a conserved closure charge: the node is stationary with rotating phases rather than static, and it persists at a fixed value of that charge under a functional that is bounded below. Within SOMA this arising is classified as an object because it can be referenced as a stable localized unit that remains identifiable under small perturbations and can participate as a carrier in subsequent nonlinear interaction, ensemble formation, and higher-order closure.",
       "Level": 0,
       "Phase": 2,
       "TypeRole": 1,
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10
@@ -1220,21 +1220,41 @@
           "Necessity": "necessary",
           "DependencyType": 10,
           "OntologicalRole": "arising"
+        },
+        {
+          "ParentCode": "0.25",
+          "CausalDirections": [
+            1
+          ],
+          "InteractionModes": [
+            1
+          ],
+          "Weight": null,
+          "Necessity": "necessary",
+          "DependencyType": 10,
+          "OntologicalRole": "arising",
+          "Quantization": {
+            "CarrierGroupId": 3,
+            "CarrierTypeId": 10,
+            "N_min": null,
+            "N_crit": null,
+            "N_sat": null
+          }
         }
       ]
     },
     {
       "Code": "0.9",
       "Name": "Nonlinear CRT Variational Functional",
-      "ShortDescription": "Structural pattern of a nonlinear variational functional whose resonant coupling binds a closed triad into a self-sustaining localized node.",
-      "Description": "Nonlinear CRT Variational Functional denotes the structural pattern by which the general admissibility variational functional is extended with a resonant coupling of the three modes of a closed triad, capturing the nonlinear closure through which a resonant localized configuration can form. It is not a physical interaction law and not an empirically fixed field equation. Instead, it is a formal variational pattern expressing how the constituent resonant modes are coupled so that localization, bounded amplitude, and internal reinforcement become admissible and remain stable under perturbation. Within SOMA this arising is classified as a pattern because it defines a reproducible structural rule for nonlinear resonant stabilization rather than constituting an object, a scalar property, or a time-extended process in itself. This arising marks the transition from passive resonant closure to actively stabilized node coherence and prepares the basis for node-node interaction and ensemble-scale organization at Level 0.",
+      "ShortDescription": "Structural pattern of a nonlinear variational functional whose resonant coupling binds a closed triad and whose stabilizing term keeps it bounded, so that a localized node can persist.",
+      "Description": "Nonlinear CRT Variational Functional denotes the structural pattern by which the general admissibility variational functional is extended with a resonant coupling of the three modes of a closed triad, capturing the nonlinear closure through which a resonant localized configuration can form. The resonant coupling alone leaves the functional unbounded below, so the pattern includes a stabilizing higher-order term that bounds it. It is not a physical interaction law and not an empirically fixed field equation. Instead, it is a formal variational pattern expressing how the constituent resonant modes are coupled so that localization, bounded amplitude, and internal reinforcement become admissible and remain stable under perturbation. Within SOMA this arising is classified as a pattern because it defines a reproducible structural rule for nonlinear resonant stabilization rather than constituting an object, a scalar property, or a time-extended process in itself. This arising marks the transition from passive resonant closure to actively stabilized node coherence and prepares the basis for node-node interaction and ensemble-scale organization at Level 0.",
       "Level": 0,
       "Phase": 2,
       "TypeRole": 2,
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10
@@ -1283,14 +1303,14 @@
       "Code": "0.10",
       "Name": "CRT-Node Ensemble",
       "ShortDescription": "Coordinated object composed of multiple interacting resonant localized nodes within a shared admissibility architecture.",
-      "Description": "CRT-Node Ensemble denotes the admissible object-like formation obtained when multiple resonant localized configurations become organized into a coordinated multi-node arrangement within a shared admissibility architecture. It is not a mere aggregate of independent CRT-nodes. It is a structured ensemble whose members remain distinguishable while participating in stable relations of mutual influence, compatibility, and collective organization. Within SOMA this arising is classified as an object because the ensemble can be referenced as a persistent higher-order unit with identifiable internal composition and bounded organizational coherence. The ensemble establishes the first collective object at Level 0: it becomes admissible only through the bounded inter-node coupling expressed by the ensemble-level variational structure, and it provides the carrier basis for synchronization modes, ensemble-scale quanta, and higher-order configurational dynamics.",
+      "Description": "CRT-Node Ensemble denotes the admissible object-like formation obtained when multiple resonant localized configurations become organized into a coordinated multi-node arrangement within a shared admissibility architecture. It is not a mere aggregate of independent CRT-nodes. It is a structured ensemble whose members remain distinguishable while participating in stable relations of mutual influence, compatibility, and collective organization. Distinguishability of the members is a condition of its own: nodes that share one field and whose energy is concave in the closure charge merge into a single node instead of forming an ensemble. Within SOMA this arising is classified as an object because the ensemble can be referenced as a persistent higher-order unit with identifiable internal composition and bounded organizational coherence. The ensemble establishes the first collective object at Level 0: it becomes admissible only through the bounded inter-node coupling expressed by the ensemble-level variational structure, and it provides the carrier basis for synchronization modes, ensemble-scale quanta, and higher-order configurational dynamics.",
       "Level": 0,
       "Phase": 2,
       "TypeRole": 1,
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "speculative",
       "Requirements": {
         "MustCover": [
           10
@@ -1857,7 +1877,7 @@
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10
@@ -1999,7 +2019,7 @@
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10
@@ -2197,7 +2217,7 @@
       "Code": "0.20",
       "Name": "Configurational Anisotropy",
       "ShortDescription": "Property by which a closed configuration exhibits directionally non-uniform organization of bounded support and localized admissibility.",
-      "Description": "Configurational Anisotropy denotes the property by which a closed configuration exhibits directionally non-uniform organization of bounded support and localized admissibility rather than only scalar concentration. It is not yet a deformation process, external force, or completed physical field asymmetry in the established scientific sense. Within SOMA it functions as the earliest admissible property expressing that closure, density, and integrability can be organized directionally, so that support is distributed with structurally meaningful orientation instead of remaining isotropically concentrated. This arising is classified as a property because it does not designate an independent object or process, but the directional condition of an already formed coherent and localized configuration. In the Level-0 reconstruction it provides the first explicit bridge from scalar configurational concentration toward directed admissibility structure, and later supports directional configurational deformation, directional admissibility gradients, and localized transport bias.",
+      "Description": "Configurational Anisotropy denotes the property by which a closed configuration exhibits directionally non-uniform organization of bounded support and localized admissibility rather than only scalar concentration. It is not yet a deformation process, external force, or completed physical field asymmetry in the established scientific sense. Within SOMA it functions as the earliest admissible property expressing that closure, density, and integrability can be organized directionally, so that support is distributed with structurally meaningful orientation instead of remaining isotropically concentrated. A formed configuration does not have this property by itself: where the functional has no preferred direction, a positive stationary profile of one field, or of several fields with a cooperative coupling, is radially symmetric about one point, so a direction requires a further source such as a phase winding around an axis. This arising is classified as a property because it does not designate an independent object or process, but the directional condition of an already formed coherent and localized configuration. In the Level-0 reconstruction it provides the first explicit bridge from scalar configurational concentration toward directed admissibility structure, and later supports directional configurational deformation, directional admissibility gradients, and localized transport bias.",
       "Level": 0,
       "Phase": 2,
       "TypeRole": 3,
@@ -2323,7 +2343,7 @@
       "Science": [
         1
       ],
-      "ScientificStatus": "methodological-placeholder",
+      "ScientificStatus": "hypothesized",
       "Requirements": {
         "MustCover": [
           10,
@@ -2395,6 +2415,27 @@
             "CarrierTypeId": 1,
             "N_min": 1,
             "N_crit": 1,
+            "N_sat": null
+          }
+        },
+        {
+          "ParentCode": "0.25",
+          "CausalDirections": [
+            0
+          ],
+          "InteractionModes": [
+            1,
+            4
+          ],
+          "Weight": null,
+          "Necessity": "necessary",
+          "DependencyType": 10,
+          "OntologicalRole": "arising",
+          "Quantization": {
+            "CarrierGroupId": 0,
+            "CarrierTypeId": 1,
+            "N_min": null,
+            "N_crit": null,
             "N_sat": null
           }
         }
@@ -2645,6 +2686,69 @@
           "Necessity": "enabling",
           "DependencyType": 10,
           "OntologicalRole": "arising"
+        }
+      ]
+    },
+    {
+      "Code": "0.25",
+      "Name": "Conserved Closure Charge",
+      "ShortDescription": "Invariant property of a closed triadic configuration, fixed by the phase rotations that leave the closure unchanged and conserved under admissible variation.",
+      "Description": "Conserved Closure Charge denotes the invariant property that a closed triadic configuration acquires when its modes rotate in phase: the phase rotations that leave the triadic closure unchanged define quantities that the variational functional conserves. It is not an electric charge, a particle number, or any measured physical quantity in the established scientific sense. Within SOMA it functions as the condition under which a localized configuration can be stationary without being static, so that a closed contour can persist at a fixed value of the charge although it is not a minimum of the unconstrained functional. This arising is classified as a property because it characterizes the closed configuration as a whole through a conserved attribute rather than constituting an object, a process, or a pattern. In the Level-0 reconstruction it is the invariant on which the persistence of the resonant localized configuration is defined; for three interacting waves it corresponds to the invariants of three-wave interaction, and for a single rotating field to the charge of a nontopological soliton.",
+      "Level": 0,
+      "Phase": 2,
+      "TypeRole": 3,
+      "Science": [
+        1
+      ],
+      "ScientificStatus": "hypothesized",
+      "Requirements": {
+        "MustCover": [
+          10
+        ],
+        "ShouldCover": [],
+        "OptionalCover": []
+      },
+      "Cluster": "l0-resonant-closure",
+      "Parents": [
+        {
+          "ParentCode": "0.6",
+          "CausalDirections": [
+            0
+          ],
+          "InteractionModes": [
+            4
+          ],
+          "Weight": null,
+          "Necessity": "necessary",
+          "DependencyType": 10,
+          "OntologicalRole": "arising",
+          "Quantization": {
+            "CarrierGroupId": 0,
+            "CarrierTypeId": 2,
+            "N_min": null,
+            "N_crit": null,
+            "N_sat": null
+          }
+        },
+        {
+          "ParentCode": "0.5",
+          "CausalDirections": [
+            0
+          ],
+          "InteractionModes": [
+            0
+          ],
+          "Weight": null,
+          "Necessity": "necessary",
+          "DependencyType": 10,
+          "OntologicalRole": "arising",
+          "Quantization": {
+            "CarrierGroupId": 0,
+            "CarrierTypeId": 2,
+            "N_min": null,
+            "N_crit": null,
+            "N_sat": null
+          }
         }
       ]
     },

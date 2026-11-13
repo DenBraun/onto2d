@@ -1,0 +1,70 @@
+{
+  "description": "Charged nodes of the triad energy in three space dimensions with a repulsion between densities of Coulomb type or of finite range: does a stable node exist, does the energy per charge get a minimum at a finite charge, where do large nodes lose their shape, and do several nodes in one shared field merge, part or bind? Parameters and thresholds of run-three-dimensions.mjs.",
+  "energy": "E=integral(0.5*sum_i(abs(dt(psi_i))^2+abs(grad(psi_i))^2+m2_i*abs(psi_i)^2)-2*lambda*Re(psi_1*psi_2*psi_3)+0.25*g*n^2+0.25*h*n*Phi)d3x, n=sum_i(abs(psi_i)^2), (-laplace+mu^2)Phi=s*n",
+  "potentials": {
+    "source": "charged-collective.json",
+    "nodes": [
+      "inspected-stable-branch",
+      "stiffer-quartic",
+      "weaker-coupling",
+      "asymmetric-frequencies",
+      "equal-effective-mass",
+      "phase-b-mass-ratios"
+    ]
+  },
+  "settings": [
+    { "id": "no-repulsion", "control": true, "dynamics": false, "repulsionStrength": 0, "rangeInverse": 0, "sourceStrength": 1 },
+    { "id": "coulomb-weak", "dynamics": true, "repulsionStrength": 0.01, "rangeInverse": 0, "sourceStrength": 1 },
+    { "id": "coulomb-strong", "dynamics": false, "repulsionStrength": 0.03, "rangeInverse": 0, "sourceStrength": 1 },
+    { "id": "range-10", "dynamics": true, "repulsionStrength": 0.03, "rangeInverse": 0.1, "sourceStrength": 1 }
+  ],
+  "controlChargeSetting": "coulomb-weak",
+  "numerics": {
+    "radialSpacing": 0.125,
+    "radialExtent": 40,
+    "startMultiples": [1, 0.5, 0.25, 0.125],
+    "switchOnStages": 40,
+    "chargeStep": 1.06,
+    "minimumChargeStep": 0.001,
+    "minimumMultiple": 0.02,
+    "maximumMultiple": 3000,
+    "domainFraction": 0.6,
+    "thresholdFrequencyFraction": 0.9995,
+    "optimumTolerance": 1e-7,
+    "kernelTolerance": 0.001,
+    "curvatureStep": 0.001,
+    "angularMomenta": [0, 1, 2, 3, 4],
+    "shellRatio": 0.99,
+    "onsetTolerance": 0.001,
+    "axialSpacing": 0.25,
+    "radiusFactor": 2.5,
+    "radiusMargin": 4,
+    "minimumRadius": 16,
+    "timeStep": 0.1,
+    "sampleInterval": 1,
+    "nodeDuration": 100,
+    "nodeHalfLength": 32,
+    "perturbationFraction": 0.02,
+    "stretchFraction": 0.05,
+    "shapeBandFactor": 2,
+    "overlapSeparationFactors": [1.5, 2, 2.5, 3, 4, 6],
+    "pairSeparationFactors": [2, 2.5, 4],
+    "pairDuration": 400,
+    "pairHalfLength": 64,
+    "mergeHoldTime": 100,
+    "fissionOnsetFactors": [0.8, 1.25],
+    "fissionStretch": 0.02,
+    "fissionDuration": 1200,
+    "fissionHalfLength": 64,
+    "lumpFraction": 0.2
+  },
+  "thresholds": {
+    "identityDefectMaximum": 0.000001,
+    "curvatureAsymmetryMaximum": 0.01,
+    "separatedFactor": 2,
+    "energyRelativeDriftMaximum": 0.001,
+    "chargeRelativeDriftMaximum": 1e-9,
+    "lumpChargeShareMinimum": 0.05,
+    "bindingFractionMinimum": 0.0004
+  }
+}

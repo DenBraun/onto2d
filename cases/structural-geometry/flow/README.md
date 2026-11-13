@@ -20,7 +20,7 @@ sufficient. No web server is needed for this backend stage.
 [fixtures.mjs](fixtures.mjs) constructs nine synthetic controls and reuses two
 locked source fragments from the [Ollivier suite](../ollivier/README.md).
 [suite.json](suite.json) indexes all 11 artifacts, their identities, final
-summaries and stopping records: 66 states and 1233 exact edge calculations.
+summaries and stopping records: 67 states and 1299 exact edge calculations.
 
 | Control | Expected behavior |
 |---|---|
@@ -51,23 +51,24 @@ than 2 recovers the three known groups. The stored reason is `iteration-limit`.
 
 The source examples run half steps at half idleness, starting at unit length
 and applying no cut. The definition fragment runs six steps. The rule fragment
-runs four, the largest count within the policy's exact rational digit bound; a
-fifth step exceeds it:
+runs five, the largest count within the policy's exact rational digit bound; a
+sixth step exceeds it:
 
 | Induced Causal Emergence fragment | Nodes / edges / boundary edges | Longest final links |
 |---|---|---|
-| Level-0 definitions | 28 / 22 / 40 | `description:sequential-axis-quadratic-action`, `description:spatial-axis-quadratic-action`, length about 1.586064 |
-| Level-0 definitions with rules | 34 / 47 / 15 | `l0:triad-configuration->R-object` and `l0:ensemble-action->R-ensemble`, lengths about 1.421635 and 1.421299 |
+| Level-0 definitions | 29 / 23 / 41 | `description:sequential-axis-quadratic-action`, `description:spatial-axis-quadratic-action`, length about 1.645707 |
+| Level-0 definitions with rules | 35 / 49 / 15 | `l0:ensemble-action->R-ensemble` and `description:nonlinear-action-ensemble-action`, lengths about 1.524519 and 1.498126 |
 
 Their average length remains exactly one; both end at their iteration limit.
 In the rule fragment the shortest final links are
-`description:oscillatory-mode-closure-parameter` (about 0.415615) and
-`l0:closure-parameter->R-mode` (about 0.419155), on the fragment's only directed
+`description:oscillatory-mode-closure-parameter` (about 0.376134) and
+`l0:closure-parameter->R-mode` (about 0.378309), on the fragment's only directed
 cycle (`l0:closure-parameter -> R-mode -> l0:oscillatory-mode ->
-l0:closure-parameter`), followed by `l0:hyperbolic-frame->R-mode` (about 0.471449).
+l0:closure-parameter`), followed by `l0:hyperbolic-frame->R-mode` (about 0.436940).
 In the definition fragment they are the isolated
-`description:ensemble-synchronization` (about 0.166449) and the compensation
-shortcut `bridge:oscillatory-mode-discrete-scale` (about 0.337143).
+`description:ensemble-synchronization` and
+`description:triadic-closure-closure-charge` (about 0.172708 each) and the
+compensation shortcut `bridge:oscillatory-mode-discrete-scale` (about 0.349821).
 These rankings describe relative separation under the selected transformation.
 They do not establish causal importance, full-model geometry or true communities.
 The source Model Pack remains unchanged.

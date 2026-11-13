@@ -6,7 +6,7 @@ import { plainFailure, plainLocator, plainProse, plainSlug, readingExtent, recor
 import { resolveRecordEvidence } from "../../apps/model-studio/record-evidence.js";
 
 const root = new URL("../../", import.meta.url);
-const directory = new URL("apps/model-studio/data/causal-emergence/2026.11.08.0/", root);
+const directory = new URL("apps/model-studio/data/causal-emergence/2026.12.04.0/", root);
 const graph = JSON.parse(await readFile(new URL("graph.json", directory), "utf8"));
 const names = new Map(graph.nodes.map((node) => [node.id, recordDisplayName(node.name)]));
 const nameOf = (id) => names.get(id);
@@ -82,6 +82,11 @@ test("locators keep pages and cells and lose check names and document pointers",
   assert.equal(plainLocator("coefficient-not-absorptance"), "Coefficient not absorptance");
   assert.equal(plainLocator("/reviews/0"), "Review 1");
   assert.equal(plainLocator("/conclusion"), "Conclusion");
+  assert.equal(plainLocator("/ownField"), "Own field");
+  assert.equal(plainLocator("F14"), "Finding 14");
+  assert.equal(plainLocator("F18"), "Finding 18");
+  assert.equal(plainLocator("F20"), "Finding 20");
+  assert.equal(plainLocator("F19\u2013F21"), "Findings 19 to 21");
   assert.equal(plainLocator(undefined), undefined);
 });
 
@@ -126,7 +131,7 @@ test("over the whole release no cell code, record key or study key reaches a rea
   walk(graph.edges.map(({ assertion }) => ({ assertion })), (text, field) => texts.set(text, field));
   assert.ok(texts.size > 10000 && extents.size > 300 && locators.size > 1000 && keys.study.size > 500);
   // Bibliographic strings keep their own forms: a DOI ends in "/nrn2618", a spreadsheet cell in "E12,F12", a ratio reads "myristoleate:glycerol-monomyristoleate".
-  const leaks = (text) => (text.match(/\b(?:[Aa]rising|[Cc]ause) \d+\.\d+|\bP-[a-z]+\d{4}\b|\bC-phys-|\borginfl-|(?<![\w./-])[a-z]{2,}\d{4}\b(?![-.\w/])|(?<![\w!:,/])F(?:0[1-9]|1[0-2])\b(?!:)|(?<![\w:])(?:bio|cell|cog|l0|neur|opt|org|phys|ret|soc|vis):[a-z0-9-]+/g) ?? []);
+  const leaks = (text) => (text.match(/\b(?:[Aa]rising|[Cc]ause) \d+\.\d+|\bP-[a-z]+\d{4}\b|\bC-phys-|\borginfl-|(?<![\w./-])[a-z]{2,}\d{4}\b(?![-.\w/])|(?<![\w!:,/])F(?:0[1-9]|1[0-9]|2[01])\b(?!:)|(?<![\w:])(?:bio|cell|cog|l0|neur|opt|org|phys|ret|soc|vis):[a-z0-9-]+/g) ?? []);
   const namedClaims = [...keys.claim].filter((key) => /^(?:P-|C-phys-l0)/.test(key));
   assert.ok(namedClaims.includes("P-fesenko1985") && namedClaims.includes("C-phys-l0-bridge"));
   let changed = 0;
@@ -204,7 +209,7 @@ test("a name that is no study key stays byte-identical", () => {
 });
 
 test("over the release's names, only study keys change and they all read as words", () => {
-  assert.equal(technicalNames.length, 2537);
+  assert.equal(technicalNames.length, 2538);
   const changed = technicalNames.filter((name) => recordDisplayName(name) !== name);
   assert.equal(changed.length, 216);
   for (const node of graph.nodes.filter((candidate) => candidate.layer === "arising")) assert.equal(recordDisplayName(node.name), node.name, "No arising is touched");
@@ -276,7 +281,7 @@ test("the flat list finds a record by the name a reader sees and by its declared
       ordered.push(...page.items.map((node) => node.name.toLowerCase()));
       offset = page.nextOffset;
     }
-    assert.equal(ordered.length, 2537);
+    assert.equal(ordered.length, 2538);
     assert.deepEqual(ordered, [...ordered].sort((left, right) => (left < right ? -1 : left > right ? 1 : 0)));
     assert.ok(ordered.indexOf("aged peritonitis: acquisition context") < ordered.indexOf("albring 2012, four re-exposures: acquisition context"), "A dropped prefix does not decide the order");
   } finally { presentation.close(); }

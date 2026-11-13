@@ -76,7 +76,7 @@ child traversal, ancestors, descendants, bounded neighborhoods, and bounded
 all-shortest directed paths. It does not assign new scientific meaning to
 source relations.
 
-The current default is `causal-emergence@2026.11.08.0`, a partial research
+The current default is `causal-emergence@2026.12.04.0`, a partial research
 reconstruction. `stable` identifies the bundled software artifact, not
 scientific confirmation.
 

@@ -1,42 +1,42 @@
 import {
   loadModelPackBundle,
   loadModelPackHttpDirectory
-} from "../../packages/model-pack/src/browser.js?v=20261109.1";
+} from "../../packages/model-pack/src/browser.js?v=20261204.1";
 import {
   createIndexedDbModelPackCacheStorage,
   createVerifiedModelPackCache
-} from "../../packages/model-pack/src/cache.js?v=20261109.1";
+} from "../../packages/model-pack/src/cache.js?v=20261204.1";
 import {
   loadModelPackRegistryHttp,
   matchModelPackRegistryResolution,
   resolveModelPackRegistry
-} from "../../packages/model-pack/src/registry.js?v=20261109.1";
-import { createModelPackWorkerClient } from "../../packages/model-pack/src/worker.js?v=20261109.1";
-import { RDF_IMPORT_LIMITS, importNTriples } from "../../packages/rdf-import/src/index.js?v=20261109.1";
+} from "../../packages/model-pack/src/registry.js?v=20261204.1";
+import { createModelPackWorkerClient } from "../../packages/model-pack/src/worker.js?v=20261204.1";
+import { RDF_IMPORT_LIMITS, importNTriples } from "../../packages/rdf-import/src/index.js?v=20261204.1";
 import {
   buildRdfMappedModelPack,
   verifyRdfMappingPolicy
-} from "../../packages/rdf-mapping/src/index.js?v=20261109.1";
-import { validateShacl } from "../../packages/shacl-validation/src/index.js?v=20261109.1";
-import { createVerifiedModelPresentation } from "../../packages/engine/src/presentation.js?v=20261109.1";
-import { wrapGraphNodeLabel } from "../../packages/view/src/index.js?v=20261109.1";
+} from "../../packages/rdf-mapping/src/index.js?v=20261204.1";
+import { validateShacl } from "../../packages/shacl-validation/src/index.js?v=20261204.1";
+import { createVerifiedModelPresentation } from "../../packages/engine/src/presentation.js?v=20261204.1";
+import { wrapGraphNodeLabel } from "../../packages/view/src/index.js?v=20261204.1";
 import { createLazyModelPresentation } from "@onto2d/view/lazy";
-import { graphHighlight } from "./graph-interactions.js?v=20261109.1";
-import { causalOrderLayers, columnHeadingY, layoutLayeredGraph, longestPathLayers, neighbourhoodLayers } from "./graph-layout.js?v=20261109.1";
-import { PAPER_CLASS, buildExportSvg, downloadBlob, exportFileName, pngScale, svgToPngBlob } from "./graph-export.js?v=20261109.1";
-import { EXPANSION_LIMITS, expandGraph, reachableWithin, relationToFocus } from "./graph-expansion.js?v=20261109.1";
-import { connection, matchNames } from "./graph-paths.js?v=20261109.1";
-import { createGraphViewport } from "./graph-viewport.js?v=20261109.1";
-import { interactionViewCatalog, selectInteractionGraph, interactionCaseOverview, layoutIsolatedCaseCards, casesByArising } from "./interaction-views.js?v=20261109.1";
-import { citationLinks, resolveClaimCitations } from "./evidence-links.js?v=20261109.1";
-import { recordEvidenceContext, resolveRecordEvidence } from "./record-evidence.js?v=20261109.1";
-import { plainFailure, plainLocator, plainProse, plainSlug, readingExtent, recordCatalogEntry, recordDisplayName, slugWords } from "./plain-text.js?v=20261109.1";
-import { arisingFactsFromNodes, carrierReading, termDefinition, termDefinitions, typeRoleDefinition, usedDisciplines } from "./arising-facts.js?v=20261109.1";
-import { evidenceTint, fitNamesColumns, fitTableMap, levelRangeText, shortDomainName, tableMapRows, tileGap } from "./table-map.js?v=20261109.1";
-import { citesEvidence, openWork } from "./open-work.js?v=20261109.1";
-import { arrowDirection, firstCard, nearestInDirection, nextInCycle, orderedCardLines, rovingEntry, rovingStep, treeKeyAction } from "./keyboard-nav.js?v=20261109.1";
-import { holdInspectorOpen, inspectorHeldOpen, loadPreferences, savePreference } from "./preferences.js?v=20261109.1";
-import { loadBrowseModel } from "./browse-data.js?v=20261109.1";
+import { graphHighlight } from "./graph-interactions.js?v=20261204.1";
+import { causalOrderLayers, columnHeadingY, layoutLayeredGraph, longestPathLayers, neighbourhoodLayers } from "./graph-layout.js?v=20261204.1";
+import { PAPER_CLASS, buildExportSvg, downloadBlob, exportFileName, pngScale, svgToPngBlob } from "./graph-export.js?v=20261204.1";
+import { EXPANSION_LIMITS, expandGraph, reachableWithin, relationToFocus } from "./graph-expansion.js?v=20261204.1";
+import { connection, matchNames } from "./graph-paths.js?v=20261204.1";
+import { createGraphViewport } from "./graph-viewport.js?v=20261204.1";
+import { interactionViewCatalog, selectInteractionGraph, interactionCaseOverview, layoutIsolatedCaseCards, casesByArising } from "./interaction-views.js?v=20261204.1";
+import { citationLinks, resolveClaimCitations } from "./evidence-links.js?v=20261204.1";
+import { recordEvidenceContext, resolveRecordEvidence } from "./record-evidence.js?v=20261204.1";
+import { plainFailure, plainLocator, plainProse, plainSlug, readingExtent, recordCatalogEntry, recordDisplayName, slugWords } from "./plain-text.js?v=20261204.1";
+import { arisingFactsFromNodes, carrierReading, termDefinition, termDefinitions, typeRoleDefinition, usedDisciplines } from "./arising-facts.js?v=20261204.1";
+import { evidenceTint, fitNamesColumns, fitTableMap, levelRangeText, shortDomainName, tableMapRows, tileGap } from "./table-map.js?v=20261204.1";
+import { citesEvidence, openWork } from "./open-work.js?v=20261204.1";
+import { arrowDirection, firstCard, nearestInDirection, nextInCycle, orderedCardLines, rovingEntry, rovingStep, treeKeyAction } from "./keyboard-nav.js?v=20261204.1";
+import { holdInspectorOpen, inspectorHeldOpen, loadPreferences, savePreference } from "./preferences.js?v=20261204.1";
+import { loadBrowseModel } from "./browse-data.js?v=20261204.1";
 import {
   addressNeedsVersion,
   modelSelectionKey,
@@ -45,15 +45,15 @@ import {
   registryEntryForKey,
   requestedRegistryEntry,
   requestedWorkspaceState
-} from "./model-selection.js?v=20261109.1";
+} from "./model-selection.js?v=20261204.1";
 
 const MODEL_REGISTRY_URL = new URL("../../models/registry.json", import.meta.url);
-const DEFAULT_MODEL_SELECTION = Object.freeze({ modelId: "causal-emergence", version: "2026.11.08.0" });
+const DEFAULT_MODEL_SELECTION = Object.freeze({ modelId: "causal-emergence", version: "2026.12.04.0" });
 const MODEL_PACK_WORKER_URL = new URL(
-  "../../assets/js/model-pack-worker.js?v=20261109.1",
+  "../../assets/js/model-pack-worker.js?v=20261204.1",
   import.meta.url
 );
-const EXPECTED_REGISTRY_HASH = "sha256:59ad68cad0bfe571978c549746225b62afd06d76537196c453dcd04a815ffa04";
+const EXPECTED_REGISTRY_HASH = "sha256:c4e7a44a7c372c39f6c69908865ff0eed256e7bcf6661b78ba1510598c443347";
 const MODEL_CACHE_OPTIONS = Object.freeze({
   databaseName: "onto2d-model-studio-cache-v1",
   maxEntries: 4,
@@ -92,6 +92,8 @@ const RELATION_STATUS_TEXT = Object.freeze({
   "model-supported": Object.freeze({ label: "Model-supported", meaning: "Cites a specified model that derives the dependency." }),
   "author-hypothesis": Object.freeze({ label: "Author hypothesis", meaning: "The author's proposal; it stays an open obligation until evidence is added." })
 });
+const RELATION_STATUS_TONE = Object.freeze({ supported: "good", "model-supported": "model" });
+const TABLE_ARROWS = Object.freeze({ supported: "table-arrow-supported", "model-supported": "table-arrow-model" });
 const NECESSITY_ORDER = Object.freeze({ necessary: 0, enabling: 1, contextual: 2, optional: 3 });
 const WORK_PAGE = 100;
 const WORK_SECTIONS = Object.freeze([
@@ -2338,6 +2340,11 @@ function renderLegend() {
     const supported = createElement("i", "legend-line");
     supported.dataset.status = "supported";
     items.push(legendItem(supported, "supported"));
+    if (elements["graph-edges"].querySelector('[data-status="model-supported"]')) {
+      const model = createElement("i", "legend-line");
+      model.dataset.status = "model-supported";
+      items.push(legendItem(model, "model-supported"));
+    }
     items.push(legendItem(createElement("i", "legend-line"), "hypothesis"));
     const dashed = createElement("i", "legend-card");
     dashed.dataset.style = "dashed";
@@ -2656,7 +2663,7 @@ function drawTableLinks(linked, causes, dependents) {
       const control = { x: mx - ((end.y - start.y) / length) * bend, y: my + ((end.x - start.x) / length) * bend };
       d = `M ${start.x} ${start.y} Q ${control.x} ${control.y} ${end.x} ${end.y}`;
     }
-    const path = svgElement("path", { d, "marker-end": edge.status === "supported" ? "url(#table-arrow-supported)" : "url(#table-arrow)" });
+    const path = svgElement("path", { d, "marker-end": `url(#${TABLE_ARROWS[edge.status] ?? "table-arrow"})` });
     path.dataset.role = edge.role;
     path.dataset.status = edge.status;
     return path;
@@ -2862,7 +2869,7 @@ function buildArisingTable(table) {
   // The table draws its arrowheads with its own markers.
   const links = svgElement("svg", { class: "arising-links", "aria-hidden": "true" });
   const defs = svgElement("defs");
-  for (const [id, className] of [["table-arrow", "arrow-hypothesis"], ["table-arrow-supported", "arrow-supported"], ["table-arrow-highlight", "arrow-highlight"]]) {
+  for (const [id, className] of [["table-arrow", "arrow-hypothesis"], ["table-arrow-supported", "arrow-supported"], ["table-arrow-model", "arrow-model"], ["table-arrow-highlight", "arrow-highlight"]]) {
     const marker = svgElement("marker", { id, class: className, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 8, markerHeight: 8, markerUnits: "userSpaceOnUse", orient: "auto-start-reverse" });
     marker.append(svgElement("path", { d: "M0 1 10 5 0 9z" }));
     defs.append(marker);
@@ -3399,7 +3406,7 @@ function causeRow(edge, endpoint) {
   badge.dataset.relationId = edge.id;
   badge.title = `${ROLE_TEXT[edge.role]?.label ?? edge.role} cause, ${RELATION_STATUS_TEXT[edge.status]?.label ?? edge.status}. Open its evidence and obligations.`;
   badge.setAttribute("aria-label", `${ROLE_TEXT[edge.role]?.label ?? humanize(edge.role)} cause ${endpoint === "source" ? "from" : "of"} ${node?.name ?? "another arising"}, ${(RELATION_STATUS_TEXT[edge.status]?.label ?? humanize(edge.status)).toLowerCase()}`);
-  badge.append(createElement("i"), document.createTextNode(`${(ROLE_TEXT[edge.role]?.label ?? humanize(edge.role)).toLowerCase()}${edge.status === "supported" ? " \u2713" : ""}`));
+  badge.append(createElement("i"), document.createTextNode(`${(ROLE_TEXT[edge.role]?.label ?? humanize(edge.role)).toLowerCase()}${citesEvidence(edge) ? " \u2713" : ""}`));
   badge.addEventListener("click", () => inspectRelation(edge.id));
   row.append(button, badge);
   return row;
@@ -3437,6 +3444,11 @@ function renderLineage(node) {
     if (via?.status === "supported") {
       const mark = createElement("small", "", "supported");
       mark.title = "The cause from the previous step is supported by published evidence";
+      row.append(mark);
+    } else if (via?.status === "model-supported") {
+      const mark = createElement("small", "", "model");
+      mark.dataset.status = "model-supported";
+      mark.title = "The cause from the previous step is derived in a specified model";
       row.append(mark);
     }
     row.addEventListener("click", () => inspectNode(id));
@@ -3981,7 +3993,7 @@ function renderRelationInspector(id, sequence) {
   heading.append(kicker, title);
   const tags = createElement("div", "tag-row");
   if (causal) {
-    tags.append(tag(RELATION_STATUS_TEXT[edge.status]?.label ?? humanize(edge.status), edge.status === "supported" ? "good" : "warn"),
+    tags.append(tag(RELATION_STATUS_TEXT[edge.status]?.label ?? humanize(edge.status), RELATION_STATUS_TONE[edge.status] ?? "warn"),
       tag(humanize(edge.necessity), "status"));
     const dependency = dependencyName(edge.dependencyType);
     if (dependency) {
@@ -4336,9 +4348,9 @@ function renderGuide() {
       line.dataset.role = role;
       roles.append(guideCard(ROLE_TEXT[role].label, ROLE_TEXT[role].meaning, { line }));
     }
-    for (const status of ["supported", "author-hypothesis"]) {
+    for (const status of ["supported", "model-supported", "author-hypothesis"]) {
       const line = createElement("i", "legend-line");
-      if (status === "supported") line.dataset.status = "supported";
+      if (status !== "author-hypothesis") line.dataset.status = status;
       roles.append(guideCard(RELATION_STATUS_TEXT[status].label, RELATION_STATUS_TEXT[status].meaning, { line }));
     }
     roles.append(guideCard("Line width", "Necessary causes are drawn thickest, then enabling, contextual and optional ones. Necessity says how essential a cause is in the description and is independent of its role: a modulation can be necessary while the dependent still forms and persists without it."));
