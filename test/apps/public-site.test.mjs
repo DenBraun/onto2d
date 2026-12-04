@@ -1088,33 +1088,28 @@ test("the committed Model Pack worker is a self-contained generated browser asse
   assert.match(modelPackWorker, /installModelPackWorkerEndpoint/);
 });
 
-test("the Level-0 view projects frozen evidence into interactive branches", () => {
-  assert.match(levelZeroMarkup, /id="branches"/);
-  assert.match(levelZeroMarkup, /data-branch="localized-pulse"/);
-  assert.match(levelZeroMarkup, /data-branch="stable-plateau"/);
-  assert.match(levelZeroMarkup, /data-branch="uncoupled-vacuum"/);
-  assert.match(levelZeroMarkup, /id="base-profile"/);
-  assert.match(levelZeroMarkup, /id="extended-profile"/);
-  assert.match(levelZeroMarkup, /id="dynamics"/);
-  assert.match(levelZeroMarkup, /id="dynamics-time-slider"/);
-  assert.match(levelZeroMarkup, /id="dynamics-profile-perturbed"/);
-  assert.match(levelZeroMarkup, /id="dynamics-profile-difference"/);
-  assert.match(levelZeroMarkup, /id="dynamics-amplification-symmetric"/);
-  assert.match(levelZeroMarkup, /id="dynamics-playhead"/);
-  assert.match(levelZeroMarkup, /id="expanded"/);
-  assert.match(levelZeroMarkup, /id="expanded-scenario-tabs"/);
-  assert.match(levelZeroMarkup, /id="expanded-component-1"/);
-  assert.match(levelZeroMarkup, /id="expanded-trace-off-center"/);
-  assert.match(levelZeroMarkup, /id="expanded-failed-gates"/);
-  assert.match(levelZeroMarkup, /A visual explanation, not a new calculation/i);
-  assert.match(levelZeroApp, /artifacts\/level-zero-validation-v3\.json/);
-  assert.match(levelZeroApp, /artifacts\/phase-c-objecthood-v2\.json/);
-  assert.match(levelZeroApp, /artifacts\/phase-c-dynamics-v2\.json/);
-  assert.match(levelZeroApp, /artifacts\/phase-c-expanded-search-v2\.json/);
+test("the Level-0 page reads its numbers from the evidence tables and plays recorded scenes", () => {
+  for (const id of ["overview", "node", "scenes", "repulsion", "size", "ensemble", "static", "boundary"]) {
+    assert.match(levelZeroMarkup, new RegExp(`<section class="[a-z]+" id="${id}"`), `missing section ${id}`);
+  }
+  assert.match(levelZeroMarkup, /No physical instance, no independent review/);
+  assert.match(levelZeroMarkup, /claim no priority/);
+  assert.match(levelZeroMarkup, /decision of the theory/);
+  // Outcomes are counts read from the tables, not numbers typed into the page.
+  assert.ok([...levelZeroMarkup.matchAll(/data-value="[a-z]+\.[A-Za-z]+">\.\.\.</g)].length > 30);
+  assert.match(levelZeroApp, /cases\/level-0-oscillator\/artifacts\//);
+  for (const table of ["level-zero-validation-v3", "charged-collective", "finite-range", "three-dimensions"]) {
+    assert.match(levelZeroApp, new RegExp(`"${table}\\.json"`), `missing table ${table}`);
+  }
+  assert.match(levelZeroApp, /\.\/scenes\/index\.json/);
   assertScriptIdsExist(levelZeroApp, levelZeroMarkup);
-  const appRevision = levelZeroMarkup.match(/level-zero-study\.js\?v=([^"']+)/)?.[1];
-  const modelRevision = levelZeroApp.match(/level-zero-visual-model\.js\?v=([^"']+)/)?.[1];
-  assert.equal(modelRevision, appRevision);
+  const revision = levelZeroMarkup.match(/level-zero-study\.js\?v=([^"']+)/)?.[1];
+  assert.ok(revision);
+  const player = read("apps/level-zero-validation/scene-player.js");
+  for (const [script, module] of [[levelZeroApp, "level-zero-model"], [levelZeroApp, "scene-player"], [player, "level-zero-model"]]) {
+    assert.equal(script.match(new RegExp(`${module}\\.js\\?v=([^"']+)`))?.[1], revision, module);
+  }
+  assert.equal(levelZeroMarkup.match(/study-level-zero\.css\?v=([^"']+)/)?.[1], revision);
 });
 
 test("the dedicated motif Explorer has complete interactive hooks", () => {

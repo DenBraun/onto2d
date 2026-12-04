@@ -3,12 +3,12 @@
     "id": "structural-ollivier",
     "version": "1"
   },
-  "artifactHash": "sha256:5e2ef270cb22616a61342111d7ee5db58ed2e261ef232430be2d0e3918eb42be",
+  "artifactHash": "sha256:0597fbb0705a6bc2cdb6ae715ca448471b8c19d8e014b5998b6b071b05421f57",
   "model": {
-    "manifestHash": "sha256:9d01d6a40bf2f5df7f3d149d1fbd530cdc2a0381e50dc6ee026958bdc9c7fd01",
+    "manifestHash": "sha256:99a012df5a29c3aa4b3a55b70d5121f9bd82748fe03837a307d19da29bd3ba7f",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:8fdd0d18ffaf176dd9f548653181cfa3b6ad5bd5be6a9d8a79e9834c6d32cf5d",
-    "modelVersion": "2026.11.08.0"
+    "modelRootHash": "sha256:b9a94310c88735053a7535fe820b554900044d11db898e8a15c4a9ad28827b56",
+    "modelVersion": "2026.12.04.0"
   },
   "request": {
     "analysis": {
@@ -20,13 +20,13 @@
         {
           "id": "R-ensemble->l0:ensemble",
           "source": "R-ensemble",
-          "sourceRecordHash": "sha256:3615e512491fb01bb0987ce3c74dd051a025edcd947c5878627052aa2fc9e4ba",
+          "sourceRecordHash": "sha256:8027b52b27ae2de2c720e4d8a5e1c818f27cbf6d243ab7cc6e507582e1b4e0aa",
           "target": "l0:ensemble"
         },
         {
           "id": "R-ensemble->l0:synchronization",
           "source": "R-ensemble",
-          "sourceRecordHash": "sha256:0bfc517085b8ad82cc3a63014ddec7f0c74ec811c611c5b3156309a89343f588",
+          "sourceRecordHash": "sha256:c83a7f5982ad59be7cc6c2c6326e416bd9f7f3472fc593ab89c347aecab37c5c",
           "target": "l0:synchronization"
         },
         {
@@ -38,7 +38,7 @@
         {
           "id": "R-object->l0:crt-node",
           "source": "R-object",
-          "sourceRecordHash": "sha256:3332cb3237ac65c5640fe4fc0e7eb9070cdd0d81045d07d6c52014a43fdc2fc2",
+          "sourceRecordHash": "sha256:7874d60ba9a75ff978bc7a8114504b1b72d226981570f24dafcc8e6c98f6ecb2",
           "target": "l0:crt-node"
         },
         {
@@ -50,7 +50,7 @@
         {
           "id": "R-triad->l0:triad-configuration",
           "source": "R-triad",
-          "sourceRecordHash": "sha256:2dfe61999d9067b5413f818f8ed58eac06291235ff4b014abc44baf96be4e92b",
+          "sourceRecordHash": "sha256:d5e524e81fe9f808c4be594ce557a50d57bf6a290fc8f7dcd72c3e2f25ea6f82",
           "target": "l0:triad-configuration"
         },
         {
@@ -186,10 +186,22 @@
           "target": "l0:quadratic-action"
         },
         {
+          "id": "description:triadic-closure-closure-charge",
+          "source": "l0:triadic-closure",
+          "sourceRecordHash": "sha256:059ff50783b62b3d468ea362262ceec158c50918d9a427bc520fa98a69c35db7",
+          "target": "l0:closure-charge"
+        },
+        {
           "id": "l0:carrier-promotion->R-promote",
           "source": "l0:carrier-promotion",
           "sourceRecordHash": "sha256:b7f0dec8b6d60ac049611df21b70dc6caff222427fd0a9ed03d007144643c4a1",
           "target": "R-promote"
+        },
+        {
+          "id": "l0:closure-charge->R-object",
+          "source": "l0:closure-charge",
+          "sourceRecordHash": "sha256:5a1e3f4e767b6214e1451e019ee823cbd31f2a6bba974e766f8f98e05e94ae81",
+          "target": "R-object"
         },
         {
           "id": "l0:closure-parameter->R-mode",
@@ -206,13 +218,13 @@
         {
           "id": "l0:crt-node->R-ensemble",
           "source": "l0:crt-node",
-          "sourceRecordHash": "sha256:38e39071a16a541515a6859a8e47ec408cabcb9366fa31710a16ab4857e1f487",
+          "sourceRecordHash": "sha256:76aad317daa3eb3fd3d60757f1d941e75c86640822d0ab30966f4538bfd3a649",
           "target": "R-ensemble"
         },
         {
           "id": "l0:deformation->R-object",
           "source": "l0:deformation",
-          "sourceRecordHash": "sha256:d3f693087e4556df58116197d88584b66d0b6c923c37f14833fca5779b352dc6",
+          "sourceRecordHash": "sha256:d65a1c7fe902269aa058c9227c5851469712b47370d44f27444ee33684918cb5",
           "target": "R-object"
         },
         {
@@ -224,7 +236,7 @@
         {
           "id": "l0:ensemble-action->R-ensemble",
           "source": "l0:ensemble-action",
-          "sourceRecordHash": "sha256:6245f1aff95d12f431a46b6b1642c3795e38d713c1c00ec99c623fc8d1efd0ba",
+          "sourceRecordHash": "sha256:f46c8f44f64dc7073613291b670ae624283577a721028965710afff0d7b7b0e2",
           "target": "R-ensemble"
         },
         {
@@ -236,25 +248,25 @@
         {
           "id": "l0:integrated-density->R-object",
           "source": "l0:integrated-density",
-          "sourceRecordHash": "sha256:92db2b4fc3c4e3e129680f89f0e3e4da4bad87cfba6dd529ab28e34feace96d8",
+          "sourceRecordHash": "sha256:4976c07e4ed6ebe8df59b2a54e26250e83a0d50a2d937455acf02ba824f7091f",
           "target": "R-object"
         },
         {
           "id": "l0:local-density->R-object",
           "source": "l0:local-density",
-          "sourceRecordHash": "sha256:be37f631bf67ce5701e2980d1a74b27a1196a941c89d77aed7aad8a3d44c1f9f",
+          "sourceRecordHash": "sha256:b3119704029a7fb478edb0cd49dd75df441c787f3ec177b09faef072600af9f2",
           "target": "R-object"
         },
         {
           "id": "l0:nonlinear-action->R-object",
           "source": "l0:nonlinear-action",
-          "sourceRecordHash": "sha256:b16797b023897cc3354ae757686263e2c850a44caea39ee38b48f1f5abc73adc",
+          "sourceRecordHash": "sha256:96adade598a41bbd6c9fa05b4154fa1efac5ef09bb36d631287aa93fbb87ef4a",
           "target": "R-object"
         },
         {
           "id": "l0:oscillatory-mode->R-triad",
           "source": "l0:oscillatory-mode",
-          "sourceRecordHash": "sha256:c82c53caa958e03e2342e006449e3ab85c68ecde407a20db6d3bed54027603dd",
+          "sourceRecordHash": "sha256:b77632e03de739d2beea3bfeef319159b8a81c5f32f8767194caf2a928445334",
           "target": "R-triad"
         },
         {
@@ -284,13 +296,13 @@
         {
           "id": "l0:triad-configuration->R-object",
           "source": "l0:triad-configuration",
-          "sourceRecordHash": "sha256:5f08284c3e2f6275f463d44bb4decf10441c10acddc607667674d7d98e7a539d",
+          "sourceRecordHash": "sha256:1b1cb125cefee9a096fda24d16d08886ad05f89d62078ca0a7a3ae1e6d47cfa3",
           "target": "R-object"
         },
         {
           "id": "l0:triadic-closure->R-triad",
           "source": "l0:triadic-closure",
-          "sourceRecordHash": "sha256:b5a91cb317777aae67a89443e054ac552d708f1f5617e3ec88224e7ca0d924c1",
+          "sourceRecordHash": "sha256:bf6268242f93f05fab5c557566d04f825a9ae75c0fefd4158941a6f766bc1af3",
           "target": "R-triad"
         },
         {
@@ -303,7 +315,7 @@
       "nodes": [
         {
           "id": "R-ensemble",
-          "sourceRecordHash": "sha256:4a785f1e1826df134dc3de4c134a9cc61bda2d9875e99116fdd3efef91bfe127"
+          "sourceRecordHash": "sha256:f6227d13f77a267ae89a06a027b02a2887f81477f73965d5082acb207aa29e4a"
         },
         {
           "id": "R-mode",
@@ -311,7 +323,7 @@
         },
         {
           "id": "R-object",
-          "sourceRecordHash": "sha256:ef9d86296bef77ebb9e9b8b371756d83de8864e8074540ee0b6354f819b0c755"
+          "sourceRecordHash": "sha256:4300038d0ae699687b2df53856b8ed21f6b9bc92dff29225905e7bb5305ab86b"
         },
         {
           "id": "R-promote",
@@ -323,15 +335,19 @@
         },
         {
           "id": "R-triad",
-          "sourceRecordHash": "sha256:8848332fb73e063880c7d68ff13347c644838415e5ce9d5f7972c54eaffbf8a3"
+          "sourceRecordHash": "sha256:b703c303051358205c2e9122d82d04fce6e361d3adecbebd997b5ffb74e0ec46"
         },
         {
           "id": "l0:anisotropy",
-          "sourceRecordHash": "sha256:07f20096d399cc8c734cbf4c0dbf43194a39c280b42d5b80fb434c3dd1578952"
+          "sourceRecordHash": "sha256:7065bcdec5d864d47b8aef8e84dac55b76a058aa7bbc3effb80274627710c307"
         },
         {
           "id": "l0:carrier-promotion",
           "sourceRecordHash": "sha256:174eb504df1fb148d7454878a63a6f98ef12c98cd44948584871282e4296ecb7"
+        },
+        {
+          "id": "l0:closure-charge",
+          "sourceRecordHash": "sha256:5663f7db782308a7051d0787d42e905d0a0f19ddfea84db8b719e0c92c94d7ec"
         },
         {
           "id": "l0:closure-parameter",
@@ -347,11 +363,11 @@
         },
         {
           "id": "l0:crt-node",
-          "sourceRecordHash": "sha256:9d3cf1b3c2336b0a1fc5856316f8b3cbb02d026e3fb33ea3e4370f71a290ed19"
+          "sourceRecordHash": "sha256:7565f583643624620508ee1c9dc47a88fde805c0d4116f2420e99119941a02d5"
         },
         {
           "id": "l0:deformation",
-          "sourceRecordHash": "sha256:23d9b7ea1afee6e85ee2a228d5f66ef1602996d7f8efc3c95f743bdb120a4abd"
+          "sourceRecordHash": "sha256:fae2aa58585e46ce54a6722e702c447bd4f13b75e030687c0540975a67d4c05e"
         },
         {
           "id": "l0:directional-gradient",
@@ -367,11 +383,11 @@
         },
         {
           "id": "l0:ensemble",
-          "sourceRecordHash": "sha256:6764a59928bcf32e678d3e65da6f9eed213e0a8beb473d5634d7a52c78fac6c6"
+          "sourceRecordHash": "sha256:d7fe72abaefe1af9b91fed50909b517dd8ae7e45dae2871f6ab1676b0d76bb3f"
         },
         {
           "id": "l0:ensemble-action",
-          "sourceRecordHash": "sha256:37ef9c31c0c2afde5ba7ee3d9af042455010fca57e11215ed744675b634377d3"
+          "sourceRecordHash": "sha256:8fecc43f62e25bbdcd4febbbcfde36dbaa011513d22b97d4424f40a430c20602"
         },
         {
           "id": "l0:ensemble-quantum",
@@ -391,7 +407,7 @@
         },
         {
           "id": "l0:nonlinear-action",
-          "sourceRecordHash": "sha256:b5d167b1f6210002e1652f8c0b6e26232928ad25df0047eb50d691ac9a36d021"
+          "sourceRecordHash": "sha256:83532c21446431dea1cc4989713a3ce267c246c0709d1a759bfeaede87dced8d"
         },
         {
           "id": "l0:omega",
@@ -431,7 +447,7 @@
         },
         {
           "id": "l0:triadic-closure",
-          "sourceRecordHash": "sha256:3eb3dcaa3c4b44845b86ded4e90cf4f201a2e0a164d6cb615f82588fc83e34ba"
+          "sourceRecordHash": "sha256:6c1b945c9f5b5f47f98ff525ed1b3c1082ab6d93c2a5cc4edf7889ef037e08c6"
         },
         {
           "id": "l0:trial-field",
@@ -440,10 +456,10 @@
       ]
     },
     "model": {
-      "manifestHash": "sha256:9d01d6a40bf2f5df7f3d149d1fbd530cdc2a0381e50dc6ee026958bdc9c7fd01",
+      "manifestHash": "sha256:99a012df5a29c3aa4b3a55b70d5121f9bd82748fe03837a307d19da29bd3ba7f",
       "modelId": "causal-emergence",
-      "modelRootHash": "sha256:8fdd0d18ffaf176dd9f548653181cfa3b6ad5bd5be6a9d8a79e9834c6d32cf5d",
-      "modelVersion": "2026.11.08.0"
+      "modelRootHash": "sha256:b9a94310c88735053a7535fe820b554900044d11db898e8a15c4a9ad28827b56",
+      "modelVersion": "2026.12.04.0"
     },
     "parameters": {
       "edgeIds": [
@@ -454,6 +470,7 @@
         "R-promote->l0:ensemble-quantum",
         "R-triad->l0:triad-configuration",
         "l0:carrier-promotion->R-promote",
+        "l0:closure-charge->R-object",
         "l0:closure-parameter->R-mode",
         "l0:cohort-selection->R-select",
         "l0:crt-node->R-ensemble",
@@ -485,6 +502,7 @@
           "R-triad",
           "l0:anisotropy",
           "l0:carrier-promotion",
+          "l0:closure-charge",
           "l0:closure-parameter",
           "l0:cohort-selection",
           "l0:compensation",
@@ -762,6 +780,10 @@
             2
           ],
           [
+            3,
+            2
+          ],
+          [
             2,
             2
           ],
@@ -772,12 +794,16 @@
         ],
         "distance": 1,
         "edgeId": "R-object->l0:crt-node",
-        "massDenominator": 10,
+        "massDenominator": 12,
         "source": "R-object",
         "sourceMeasure": [
           {
             "nodeId": "R-object",
-            "units": 5
+            "units": 6
+          },
+          {
+            "nodeId": "l0:closure-charge",
+            "units": 1
           },
           {
             "nodeId": "l0:deformation",
@@ -804,11 +830,11 @@
         "targetMeasure": [
           {
             "nodeId": "R-ensemble",
-            "units": 5
+            "units": 6
           },
           {
             "nodeId": "l0:crt-node",
-            "units": 5
+            "units": 6
           }
         ]
       },
@@ -868,7 +894,7 @@
             2
           ],
           [
-            3,
+            2,
             2
           ]
         ],
@@ -927,6 +953,43 @@
           },
           {
             "nodeId": "l0:ensemble-quantum",
+            "units": 1
+          }
+        ]
+      },
+      {
+        "costs": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "distance": 1,
+        "edgeId": "l0:closure-charge->R-object",
+        "massDenominator": 2,
+        "source": "l0:closure-charge",
+        "sourceMeasure": [
+          {
+            "nodeId": "l0:closure-charge",
+            "units": 1
+          },
+          {
+            "nodeId": "l0:triadic-closure",
+            "units": 1
+          }
+        ],
+        "target": "R-object",
+        "targetMeasure": [
+          {
+            "nodeId": "R-object",
+            "units": 1
+          },
+          {
+            "nodeId": "l0:crt-node",
             "units": 1
           }
         ]
@@ -1636,8 +1699,8 @@
         ]
       }
     ],
-    "projectionHash": "sha256:eb5e8f8dc78995e0e4cb5fdfe27b00483971b50ef2d7f37512cd7d4a55362e64",
-    "requestHash": "sha256:7c802c1972c7e0ceca76034f5848bc16402281cf4b20246306c0bbd52f893401",
+    "projectionHash": "sha256:eb296decd013e4bd22e1667269d0db139242046bd5dda12a05fa794dd24e596c",
+    "requestHash": "sha256:17e5ba6d12af065b7c9a9f65d4a098f5743d495c51263ca5747aa1a42737ed47",
     "schemaVersion": "1",
     "scope": {
       "boundaryEdgeCount": 15,
@@ -1653,6 +1716,7 @@
         "R-triad",
         "l0:anisotropy",
         "l0:carrier-promotion",
+        "l0:closure-charge",
         "l0:closure-parameter",
         "l0:cohort-selection",
         "l0:compensation",
@@ -1686,10 +1750,10 @@
       "method": "integer-successive-shortest-path-primal-dual-v1",
       "version": "1"
     },
-    "sourceProjectionHash": "sha256:df2020da6644baaafebae5da13c4f0d77d49a4bacab40c38446305c8960ccca3"
+    "sourceProjectionHash": "sha256:570229cd006dedb7d8a8613f12bd229b2bca7413d68219e2066dbfd727e6df7e"
   },
   "response": {
-    "requestHash": "sha256:7c802c1972c7e0ceca76034f5848bc16402281cf4b20246306c0bbd52f893401",
+    "requestHash": "sha256:17e5ba6d12af065b7c9a9f65d4a098f5743d495c51263ca5747aa1a42737ed47",
     "schemaVersion": "1",
     "solutions": [
       {
@@ -1814,12 +1878,16 @@
         ]
       },
       {
-        "costNumerator": 19,
+        "costNumerator": 23,
         "edgeId": "R-object->l0:crt-node",
         "flow": [
           [
             0,
-            5
+            6
+          ],
+          [
+            1,
+            0
           ],
           [
             1,
@@ -1844,6 +1912,7 @@
         ],
         "sourcePotentials": [
           2,
+          3,
           3,
           3,
           3,
@@ -1883,7 +1952,7 @@
         ]
       },
       {
-        "costNumerator": 8,
+        "costNumerator": 7,
         "edgeId": "R-triad->l0:triad-configuration",
         "flow": [
           [
@@ -1902,7 +1971,7 @@
         "sourcePotentials": [
           2,
           3,
-          3
+          2
         ],
         "targetPotentials": [
           0,
@@ -1920,6 +1989,28 @@
         ],
         "sourcePotentials": [
           2
+        ],
+        "targetPotentials": [
+          -1,
+          0
+        ]
+      },
+      {
+        "costNumerator": 4,
+        "edgeId": "l0:closure-charge->R-object",
+        "flow": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "sourcePotentials": [
+          2,
+          3
         ],
         "targetPotentials": [
           -1,
@@ -2398,16 +2489,16 @@
       },
       {
         "curvature": {
-          "denominator": "10",
-          "numerator": "-9"
+          "denominator": "12",
+          "numerator": "-11"
         },
         "id": "R-object->l0:crt-node",
         "sign": "negative",
         "source": "R-object",
         "target": "l0:crt-node",
         "wasserstein": {
-          "denominator": "10",
-          "numerator": "19"
+          "denominator": "12",
+          "numerator": "23"
         }
       },
       {
@@ -2426,16 +2517,16 @@
       },
       {
         "curvature": {
-          "denominator": "1",
-          "numerator": "-1"
+          "denominator": "4",
+          "numerator": "-3"
         },
         "id": "R-triad->l0:triad-configuration",
         "sign": "negative",
         "source": "R-triad",
         "target": "l0:triad-configuration",
         "wasserstein": {
-          "denominator": "1",
-          "numerator": "2"
+          "denominator": "4",
+          "numerator": "7"
         }
       },
       {
@@ -2450,6 +2541,20 @@
         "wasserstein": {
           "denominator": "2",
           "numerator": "3"
+        }
+      },
+      {
+        "curvature": {
+          "denominator": "1",
+          "numerator": "-1"
+        },
+        "id": "l0:closure-charge->R-object",
+        "sign": "negative",
+        "source": "l0:closure-charge",
+        "target": "R-object",
+        "wasserstein": {
+          "denominator": "1",
+          "numerator": "2"
         }
       },
       {
@@ -2706,19 +2811,19 @@
       }
     ],
     "summary": {
-      "count": 25,
+      "count": 26,
       "mean": {
-        "denominator": "1500",
-        "numerator": "-1079"
+        "denominator": "104",
+        "numerator": "-75"
       },
       "signs": {
-        "negative": 23,
+        "negative": 24,
         "positive": 0,
         "zero": 2
       },
       "sum": {
-        "denominator": "60",
-        "numerator": "-1079"
+        "denominator": "4",
+        "numerator": "-75"
       }
     }
   },

@@ -4,21 +4,21 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script src="../../assets/js/document-state-reset.js" defer></script>
-    <meta name="description" content="Interactive evidence view for the frozen Onto2D Level-0 numerical validation result.">
-    <title>Level-0 Numerical Validation - Onto2D</title>
+    <meta name="description" content="Level 0 of Onto2D in numbers: a node of three coupled fields in one and in three space dimensions, with recorded scenes.">
+    <title>Level 0: the node in numbers - Onto2D</title>
     <link rel="icon" href="../../assets/icons/favicon.ico?v=20260816.12" type="image/x-icon">
     <link rel="stylesheet" href="../../assets/css/ui-icons.css?v=20260816.12">
-    <link rel="stylesheet" href="../../assets/css/study-level-zero.css?v=20260816.12">
-    <script type="module" src="./level-zero-study.js?v=20260816.12"></script>
+    <link rel="stylesheet" href="../../assets/css/study-level-zero.css?v=20261204.1">
+    <script type="module" src="./level-zero-study.js?v=20261204.1"></script>
   <!-- project:assets -->
 <link rel="stylesheet" href="../../assets/css/project-shell.css?v=20260909.3">
 <script type="module" src="../../assets/js/project-navigation.js?v=20260909.3"></script>
 <!-- /project:assets -->
 </head>
-  <body data-project-subtitle="Level-0 Numerical Validation">
+  <body data-project-subtitle="Level 0: numerical cases">
 <a class="project-skip-link" href="#project-main">Skip to content</a><!-- project:header -->
 <header class="project-header"><div class="project-header-inner">
-<a class="project-brand" href="../../" aria-label="Onto2D home"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="7" cy="17" r="3"/><circle cx="27" cy="8" r="3"/><circle cx="27" cy="26" r="3"/><path d="M10 17h7m2-3 5-4m-5 10 5 4"/></svg><span><strong>Onto2D</strong><small>Level-0 Numerical Validation</small></span></a>
+<a class="project-brand" href="../../" aria-label="Onto2D home"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="7" cy="17" r="3"/><circle cx="27" cy="8" r="3"/><circle cx="27" cy="26" r="3"/><path d="M10 17h7m2-3 5-4m-5 10 5 4"/></svg><span><strong>Onto2D</strong><small>Level 0: numerical cases</small></span></a>
 <nav class="project-nav" aria-label="Main navigation">
 <details class="project-menu" name="project-menu"><summary>Research <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary><div class="project-menu-panel project-research-panel"><a href="../../"><strong>Research map</strong><small>All directions and their connections</small></a>
 <a href="../../apps/structural-geometry-lab/#distinctions"><strong>Distinguishability</strong><small>Declare which differences count</small></a>
@@ -26,267 +26,175 @@
 <a href="../../apps/three-node-motif-explorer/"><strong>Network Motifs</strong><small>Compare recurring patterns with null graphs</small></a>
 <a href="../../apps/historical-load-explorer/"><strong>Historical Load</strong><small>Measure the cost of admissibility rules</small></a>
 <a href="../../apps/structural-geometry-lab/"><strong>Structural Geometry</strong><small>Explore curvature, flow and response signatures</small></a>
-<a href="../../apps/level-zero-validation/" aria-current="page"><strong>Level-0 Validation</strong><small>Inspect the bounded numerical result</small></a></div></details>
+<a href="../../apps/level-zero-validation/" aria-current="page"><strong>Level 0: the node</strong><small>Follow the first object through numerical cases</small></a></div></details>
 <a href="../../apps/history-matters-benchmark/">History Matters</a>
 <details class="project-menu" name="project-menu"><summary>Case Studies <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary><div class="project-menu-panel project-cases-panel"><div class="project-cases-heading"><a href="../../apps/history-atlas/"><strong>History Atlas</strong><small>24 cases by history access and effect</small></a><label class="project-case-search" hidden>Find a case<input type="search" data-case-filter placeholder="Name or subject" autocomplete="off"></label></div><p class="project-filter-count" data-case-count role="status">24 cases shown</p><div class="project-case-groups"><section class="project-case-group" data-case-group><h3>Recorded</h3><ul><li data-case-search="live bootstrap provenance live-bootstrap software bootstrap"><a class="project-case-link" href="../../apps/external-cases/live-bootstrap-provenance/">live-bootstrap</a><a aria-label="Open Live Bootstrap Provenance laboratory" class="project-lab-link" href="../../apps/bootstrap-provenance-explorer/">Lab</a></li><li data-case-search="git history identity git version control"><a class="project-case-link" href="../../apps/external-cases/git-history-identity/">Git</a><a aria-label="Open Git History Identity laboratory" class="project-lab-link" href="../../apps/git-history-identity-lab/">Lab</a></li><li data-case-search="nix derivation identity nix package management"><a class="project-case-link" href="../../apps/external-cases/nix-derivation-identity/">Nix</a><a aria-label="Open Nix Derivation Identity laboratory" class="project-lab-link" href="../../apps/nix-derivation-explorer/">Lab</a></li><li data-case-search="oci layer history oci container images"><a class="project-case-link" href="../../apps/external-cases/oci-layer-history/">OCI</a><a aria-label="Open OCI Layer History laboratory" class="project-lab-link" href="../../apps/oci-layer-history-lab/">Lab</a></li><li data-case-search="in-toto admissibility in-toto software supply chain"><a class="project-case-link" href="../../apps/external-cases/in-toto-admissibility/">in-toto</a><a aria-label="Open in-toto Admissibility laboratory" class="project-lab-link" href="../../apps/in-toto-admissibility-explorer/">Lab</a></li><li data-case-search="reproducible build equivalence reproducible builds build reproducibility"><a class="project-case-link" href="../../apps/external-cases/reproducible-build-equivalence/">Reproducible Builds</a><a aria-label="Open Reproducible Build Equivalence laboratory" class="project-lab-link" href="../../apps/history-equivalence-lab/">Lab</a></li><li data-case-search="slsa provenance evidence slsa software supply chain"><a class="project-case-link" href="../../apps/external-cases/slsa-provenance-evidence/">SLSA</a><small class="project-case-status">PLANNED</small></li><li data-case-search="software heritage lineage software heritage software archival"><a class="project-case-link" href="../../apps/external-cases/software-heritage-lineage/">Software Heritage</a><small class="project-case-status">PLANNED</small></li><li data-case-search="chemical synthesis history chemical synthesis chemistry"><a class="project-case-link" href="../../apps/external-cases/chemical-synthesis-history/">Chemical Synthesis</a><a aria-label="Open Chemical Synthesis History laboratory" class="project-lab-link" href="../../apps/synthesis-route-explorer/">Lab</a></li><li data-case-search="artwork provenance artwork provenance cultural heritage"><a class="project-case-link" href="../../apps/external-cases/artwork-provenance/">Artwork Provenance</a><a aria-label="Open Artwork Provenance laboratory" class="project-lab-link" href="../../apps/artwork-provenance-identity-lab/">Lab</a></li><li data-case-search="legal precedent legal precedent law"><a class="project-case-link" href="../../apps/external-cases/legal-precedent-history/">Legal Precedent</a><a aria-label="Open Legal Precedent laboratory" class="project-lab-link" href="../../apps/legal-precedent-history-lab/">Lab</a></li><li data-case-search="seshat epistemic dependency and provenance historical evidence dependency historical social science"><a class="project-case-link" href="../../apps/external-cases/seshat-epistemic-provenance/">Historical Evidence Dependency</a><a aria-label="Open Seshat Epistemic Dependency and Provenance laboratory" class="project-lab-link" href="../../apps/seshat-evidence-dependency-lab/">Lab</a></li><li data-case-search="airflow dependency constraints airflow constraints python dependency resolution"><a class="project-case-link" href="../../apps/external-cases/airflow-dependency-constraints/">Airflow Constraints</a><a aria-label="Open Airflow Dependency Constraints laboratory" class="project-lab-link" href="../../apps/airflow-constraint-resolution-lab/">Lab</a></li></ul></section><section class="project-case-group" data-case-group><h3>Embodied</h3><ul><li data-case-search="ltee evolutionary contingency ltee experimental evolution"><a class="project-case-link" href="../../apps/external-cases/ltee-evolutionary-contingency/">LTEE</a><a aria-label="Open LTEE Evolutionary Contingency laboratory" class="project-lab-link" href="../../apps/evolutionary-contingency-lab/">Lab</a></li><li data-case-search="material process history am-bench materials science"><a class="project-case-link" href="../../apps/external-cases/material-process-history/">AM-Bench</a><a aria-label="Open Material Process History laboratory" class="project-lab-link" href="../../apps/material-process-history-lab/">Lab</a></li><li data-case-search="operational aging operational aging mechanical prognostics"><a class="project-case-link" href="../../apps/external-cases/operational-aging/">Operational Aging</a><a aria-label="Open Operational Aging laboratory" class="project-lab-link" href="../../apps/operational-aging-lab/">Lab</a></li><li data-case-search="ecological memory ecological memory ecology"><a class="project-case-link" href="../../apps/external-cases/ecological-memory/">Ecological Memory</a><a aria-label="Open Ecological Memory laboratory" class="project-lab-link" href="../../apps/ecological-memory-lab/">Lab</a></li><li data-case-search="clinical trajectories clinical trajectories clinical medicine"><a class="project-case-link" href="../../apps/external-cases/clinical-trajectories/">Clinical Trajectories</a><a aria-label="Open Clinical Trajectories laboratory" class="project-lab-link" href="../../apps/clinical-trajectory-lab/">Lab</a></li></ul></section><section class="project-case-group" data-case-group><h3>Reconstructed</h3><ul><li data-case-search="mineral formation history mineral formation mineralogy"><a class="project-case-link" href="../../apps/external-cases/mineral-formation-history/">Mineral Formation</a><a aria-label="Open Mineral Formation History laboratory" class="project-lab-link" href="../../apps/mineral-history-explorer/">Lab</a></li><li data-case-search="cell lineage identity cell lineage developmental biology"><a class="project-case-link" href="../../apps/external-cases/cell-lineage-identity/">Cell Lineage</a><a aria-label="Open Cell Lineage Identity laboratory" class="project-lab-link" href="../../apps/cell-lineage-identity-lab/">Lab</a></li><li data-case-search="lithic operational history lithic history archaeology"><a class="project-case-link" href="../../apps/external-cases/lithic-operational-history/">Lithic History</a><small class="project-case-status">PLANNED</small></li><li data-case-search="manuscript stemmatics manuscripts textual scholarship"><a class="project-case-link" href="../../apps/external-cases/manuscript-stemmatics/">Manuscripts</a><a aria-label="Open Manuscript Stemmatics laboratory" class="project-lab-link" href="../../apps/textual-transmission-lab/">Lab</a></li><li data-case-search="historical linguistics linguistics historical linguistics"><a class="project-case-link" href="../../apps/external-cases/historical-linguistics/">Linguistics</a><a aria-label="Open Historical Linguistics laboratory" class="project-lab-link" href="../../apps/language-lineage-borrowing-lab/">Lab</a></li><li data-case-search="galactic archaeology galactic archaeology galactic astronomy"><a class="project-case-link" href="../../apps/external-cases/galactic-archaeology/">Galactic Archaeology</a><a aria-label="Open Galactic Archaeology laboratory" class="project-lab-link" href="../../apps/galactic-archaeology-lab/">Lab</a></li></ul></section></div><p class="project-menu-empty" data-case-empty hidden>No matching cases. Try another name or subject.</p></div></details>
 <a class="project-studio-link" href="../../apps/model-studio/">Model Studio</a>
 </nav></div></header>
 <!-- /project:header -->
-<div class="project-page-context"><nav class="project-page-links" aria-label="On this page"><a href="#branches">Try the branches</a><a href="#dynamics">Dynamics</a><a href="#expanded">Expanded search</a><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/LEVEL_ZERO_VALIDATION_V2.md" target="_blank" rel="noopener noreferrer">Full report on GitHub <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a></nav></div>
+<div class="project-page-context"><nav class="project-page-links" aria-label="On this page"><a href="#node">The node</a><a href="#scenes">Scenes</a><a href="#repulsion">Repulsion</a><a href="#ensemble">Open question</a><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/THREE_DIMENSIONS.md" target="_blank" rel="noopener noreferrer">Report on GitHub <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a></nav></div>
 
 
 
 
 
     <main id="project-main">
-      <section class="hero" aria-labelledby="page-title">
-        <div class="hero-index" aria-hidden="true">RESEARCH RESULT<br>LEVEL 0 / V2</div>
-        <div class="hero-copy">
-          <p class="overline">Integrated disposition</p>
-          <h1 id="page-title">Structural closure passes.<br><em>Objecthood does not.</em></h1>
-          <p>The resonant triad passes Phase B. The preregistered asymmetric search also finds localized, non-trivial branches, but none passes both real-amplitude and complex-phase stability.</p>
-        </div>
-        <div class="hero-result">
-          <span>Final answer</span>
-          <strong>NOT VALIDATED</strong>
-          <p>inside this declared model</p>
-          <i id="load-status">Loading frozen artifact...</i>
-        </div>
+      <header class="page-head">
+        <p class="overline">Level 0 / numerical cases</p>
+        <h1 id="page-title">A node holds in three dimensions. What an ensemble is stays open.</h1>
+        <p class="lead">Level 0 of the theory proposes a first object: a localized, persistent configuration of three coupled modes, called a node. These cases compute it in one declared model. A static candidate fails. A node with rotating phases and a conserved charge holds, in one and in three space dimensions. With an added repulsion it gets a preferred size, nodes stop merging, and a node that is too large divides. No pair of nodes is bound.</p>
+        <dl class="page-status">
+          <div><dt>Status</dt><dd>Model solutions. No physical instance, no independent review.</dd></div>
+          <div><dt>Evidence</dt><dd id="load-status" data-state="loading">Loading the evidence tables...</dd></div>
+        </dl>
+      </header>
+
+      <section class="block" id="overview" aria-labelledby="overview-title">
+        <h2 id="overview-title">Four questions, in order</h2>
+        <p class="block-lead">Each question is asked only after the one before it is answered. The answers below are read from the evidence tables of the case.</p>
+        <ol class="questions">
+          <li data-state="yes"><span class="verdict">Yes</span><h3>Do three modes close into a triad?</h3><p>Balance, stationarity and the three-part loop pass the declared gate.</p></li>
+          <li data-state="no"><span class="verdict">No</span><h3>Is a static configuration an object?</h3><p>No static candidate is localized, nonzero and stable at once. The preregistered search of asymmetric scenarios qualifies <b data-value="static.qualified">...</b>.</p></li>
+          <li data-state="yes"><span class="verdict">Yes, in the model</span><h3>Is a node with rotating phases an object?</h3><p><b data-value="node.one">...</b> declared nodes pass every gate in one space dimension. <b data-value="node.three">...</b> are stationary and stable by count in three.</p></li>
+          <li data-state="open"><span class="verdict">Open</span><h3>Do nodes form an ensemble?</h3><p>In one shared field two nodes merge. With a repulsion they stay apart, and nothing binds them.</p></li>
+        </ol>
       </section>
 
-      <section class="before-after" id="story" aria-labelledby="before-title">
-        <div class="section-heading"><span>01</span><div><p class="overline">Evidence added</p><h2 id="before-title">From structural admission to numerical disposition.</h2></div></div>
-        <div class="comparison-grid">
-          <article class="before-card">
-            <header><span>PHASE B</span><strong>Structural contract</strong></header>
-            <div class="triangle-visual" aria-hidden="true">
-              <svg viewBox="0 0 340 190">
-                <defs><marker id="before-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7z"></path></marker></defs>
-                <path d="M170 28 70 150M70 150h200M270 150 170 28"></path>
-                <circle cx="170" cy="28" r="18"></circle><circle cx="70" cy="150" r="18"></circle><circle cx="270" cy="150" r="18"></circle>
-                <text x="170" y="34">1</text><text x="70" y="156">2</text><text x="270" y="156">3</text>
-              </svg>
-            </div>
-            <p><b>Established:</b> balance, stationarity and irreducible three-mode closure.</p>
-            <p class="weakness"><b>Open at this boundary:</b> whether the admitted relation supports a CRT-node.</p>
-          </article>
-
-          <div class="upgrade-arrow" aria-hidden="true"><svg class="ui-icon"><use href="../../assets/icons/ui-symbols.svg#arrow-right"></use></svg><span>ADD PHASE C</span></div>
-
-          <article class="after-card">
-            <header><span>PHASE C</span><strong>Numerical objecthood</strong></header>
-            <div class="mini-gates" aria-label="Six tested gates">
-              <span class="pass"><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#check"></use></svg>balance</span>
-              <span class="pass"><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#check"></use></svg>closure</span>
-              <span class="pass"><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#check"></use></svg>bounded extension</span>
-              <span><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#reject"></use></svg>localization</span>
-              <span><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#reject"></use></svg>nonzero Gamma</span>
-              <span><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#reject"></use></svg>stability</span>
-            </div>
-            <p><b>Established:</b> every tested branch fails at least one necessary objecthood gate.</p>
-            <p class="strength"><b>Stronger disposition:</b> the stop condition is explicit, reproducible and branch-specific.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="pipeline" aria-labelledby="pipeline-title">
-        <div class="section-heading"><span>02</span><div><p class="overline">Read left to right</p><h2 id="pipeline-title">Four gates, one honest stop.</h2></div></div>
-        <div class="gate-strip">
-          <article data-state="pass"><header><span>GATE B</span><b id="phase-b-state">...</b></header><strong>Does the triangle close?</strong><p>Yes. Balance, stationarity and the three-part loop all pass.</p><footer>One candidate moves forward</footer></article>
-          <i aria-hidden="true"><svg class="ui-icon"><use href="../../assets/icons/ui-symbols.svg#arrow-right"></use></svg></i>
-          <article data-state="fail"><header><span>GATE C0</span><b id="cubic-state">...</b></header><strong>Is the minimal energy safe?</strong><p>No. The free cubic model can fall without a lower bound.</p><footer>Add a disclosed stabilizer</footer></article>
-          <i aria-hidden="true"><svg class="ui-icon"><use href="../../assets/icons/ui-symbols.svg#arrow-right"></use></svg></i>
-          <article data-state="fail"><header><span>GATE C1</span><b id="object-state">...</b></header><strong>Does any branch become an object?</strong><p>No. Localized, nonzero and stable never occur together.</p><footer>No CRT-node is promoted</footer></article>
-          <i aria-hidden="true"><svg class="ui-icon"><use href="../../assets/icons/ui-symbols.svg#arrow-right"></use></svg></i>
-          <article data-state="stop"><header><span>GATE D</span><b id="phase-d-state">...</b></header><strong>Can objects form a collective?</strong><p>Not tested, because there is no valid object to use as input.</p><footer>This is a rule, not a crash</footer></article>
-        </div>
-      </section>
-
-      <section class="branch-lab" id="branches" aria-labelledby="branch-lab-title">
-        <header class="branch-header">
-          <div><p class="overline">Interactive explanation</p><h2 id="branch-lab-title">Try the three Phase-C branches.</h2></div>
-          <p>Metrics come from the frozen solver artifact. Profile curves are disclosed visual references.</p>
-        </header>
-        <div class="branch-grid">
-          <aside class="branch-tabs" aria-label="Choose a tested branch">
-            <button class="is-active" type="button" data-branch="localized-pulse" aria-pressed="true"><span>01</span><strong>Localized pulse</strong><small>Compact, but unstable</small></button>
-            <button type="button" data-branch="stable-plateau" aria-pressed="false"><span>02</span><strong>Stable plateau</strong><small>Stable, but box-filling</small></button>
-            <button type="button" data-branch="uncoupled-vacuum" aria-pressed="false"><span>03</span><strong>Empty vacuum</strong><small>Stable, but Gamma = 0</small></button>
-            <div class="plain-rule"><span>ADMISSION RULE</span><strong>localized AND nonzero AND stable</strong><p>All three necessary gates must pass for trial objecthood.</p></div>
-          </aside>
-
-          <section class="profile-stage" aria-label="Selected field profile">
-            <header><div><p class="overline">Field shape</p><h3 id="branch-title">Localized pulse</h3></div><div class="plot-legend"><span><i class="base"></i>box L=8</span><span><i class="extended"></i>box L=12</span></div></header>
-            <svg class="profile-plot" viewBox="0 0 760 330" role="img" aria-labelledby="plot-title plot-description">
-              <title id="plot-title">Selected profile</title>
-              <desc id="plot-description">Loading profile.</desc>
-              <g class="grid-lines" aria-hidden="true"><path d="M44 20V292M207 20V292M370 20V292M533 20V292M742 20V292"></path><path d="M44 292H742M44 224H742M44 156H742M44 88H742M44 20H742"></path></g>
-              <g class="axes" aria-hidden="true"><path d="M44 20V292H742"></path><text x="35" y="297">0</text><text x="39" y="317">-12</text><text x="358" y="317">0</text><text x="725" y="317">12</text><text x="690" y="312">position x</text><text x="10" y="32">u(x)</text></g>
-              <path id="extended-profile" class="profile-line extended" d=""></path>
-              <path id="base-profile" class="profile-line base" d=""></path>
-              <g class="domain-guides" aria-hidden="true"><path d="M137 285v14M603 285v14"></path><text x="137" y="279">-8</text><text x="596" y="279">8</text></g>
-            </svg>
-            <p class="shape-note" id="shape-note">Loading shape note.</p>
-          </section>
-
-          <aside class="branch-readout" aria-live="polite">
-            <div class="plain-result"><p id="branch-verdict">Loading result.</p><strong id="branch-interpretation">Loading interpretation.</strong></div>
-            <div class="gate-checks">
-              <div id="gate-localization" data-state="pass"><span><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#check"></use></svg>Localized?</span><b>YES</b></div>
-              <div id="gate-gamma" data-state="pass"><span><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#check"></use></svg>Nonzero Gamma?</span><b>YES</b></div>
-              <div id="gate-stability" data-state="fail"><span><svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#reject"></use></svg>Stable?</span><b>NO</b></div>
-            </div>
-            <div class="metric-grid">
-              <p><span>Gamma, L=8</span><b id="gamma-base">...</b></p>
-              <p><span>Gamma, L=12</span><b id="gamma-extended">...</b></p>
-              <p><span>Domain change</span><b id="domain-change">...</b></p>
-              <p><span>Stability direction</span><b id="rayleigh-value">...</b></p>
-            </div>
-            <div class="branch-decision" id="branch-decision" data-state="fail"><strong>STOP: NOT AN OBJECT</strong><span>Loading failed gate.</span></div>
-          </aside>
-        </div>
-      </section>
-
-      <section class="dynamics-study" id="dynamics" aria-labelledby="dynamics-title">
-        <div class="section-heading"><span>03</span><div><p class="overline">Post-disposition extension</p><h2 id="dynamics-title">The negative direction is now evolved.</h2></div></div>
-        <div class="dynamics-shell">
-          <header class="dynamics-header">
-            <div><p class="overline">Three-envelope real-time probe</p><h3>Localized pulse under a 0.001 perturbation</h3></div>
-            <strong id="dynamics-status">LOADING DYNAMICS</strong>
-          </header>
-
-          <div class="dynamics-metrics" aria-label="Dynamics result metrics">
-            <p><span>Symmetric maximum</span><b id="dynamics-maximum">...</b><small>declared instability probe</small></p>
-            <p><span>Antisymmetric maximum</span><b id="dynamics-antisymmetric-maximum">...</b><small>bounded control</small></p>
-            <p><span>10x departure</span><b id="dynamics-departure">...</b><small>preregistered threshold</small></p>
-            <p><span>Energy drift</span><b id="dynamics-energy-drift">...</b><small>refined symmetric run</small></p>
-            <p><span>Resolution change</span><b id="dynamics-resolution">...</b><small>largest time/space change</small></p>
+      <section class="block" id="node" aria-labelledby="node-title">
+        <h2 id="node-title">The node</h2>
+        <div class="split">
+          <div class="prose">
+            <p>The model has three complex fields joined by one cubic term, the closure of the triad, and a quartic term that keeps the energy bounded below. The closure term is unchanged by two families of phase rotations, so two charges are conserved.</p>
+            <p>A node is a localized state whose phases rotate at fixed frequencies. It is a saddle of the energy: it has one direction along which the energy falls, and that direction is closed only by keeping the charges fixed. This is why the static candidates failed and the rotating ones hold.</p>
+            <p>In one space dimension <b data-value="node.one">...</b> declared nodes pass every gate, including perturbations followed in time. In three dimensions <b data-value="node.three">...</b> are stable by the count criterion in the angular sectors <span data-value="node.sectors">...</span>.</p>
           </div>
+          <figure class="chart" aria-labelledby="node-energy-title">
+            <figcaption>
+              <h3 id="node-energy-title">Energy of a node relative to free quanta with the same charges</h3>
+              <p>Below 1 the node cannot fall apart into free quanta. One row for each of the <span data-value="node.potentials">...</span> declared potentials.</p>
+              <ul class="legend" aria-label="Series"><li><i class="mark mark-one" aria-hidden="true"></i>one space dimension</li><li><i class="mark mark-three" aria-hidden="true"></i>three space dimensions</li></ul>
+            </figcaption>
+            <div class="chart-plot"><svg id="node-energy-chart" role="img" aria-labelledby="node-energy-title"></svg></div>
+            <details class="chart-table"><summary>Values as a table</summary><div id="node-energy-table"></div></details>
+          </figure>
+        </div>
+      </section>
 
-          <div class="dynamics-plots">
-            <article class="dynamics-panel">
-              <header><div><p class="overline">Profile evolution</p><h3>Control versus perturbed field</h3></div><div class="plot-legend"><span><i class="dynamics-control"></i>control</span><span><i class="dynamics-perturbed"></i>perturbed</span></div></header>
-              <svg class="dynamics-plot" viewBox="0 0 720 300" role="img" aria-labelledby="dynamics-profile-title dynamics-profile-description">
-                <title id="dynamics-profile-title">Composite pulse profile over time</title>
-                <desc id="dynamics-profile-description">The frozen stationary control and symmetrically perturbed composite envelope at the selected time.</desc>
-                <g class="grid-lines" aria-hidden="true"><path d="M48 22V262M211 22V262M375 22V262M538 22V262M702 22V262"></path><path d="M48 262H702M48 202H702M48 142H702M48 82H702M48 22H702"></path></g>
-                <g class="axes" aria-hidden="true"><path d="M48 22V262H702"></path><text x="39" y="267">0</text><text x="40" y="286">-8</text><text x="370" y="286">0</text><text x="694" y="286">8</text><text x="646" y="285">position x</text><text x="8" y="34">Psi</text></g>
-                <path id="dynamics-profile-control" class="dynamics-line control" d=""></path>
-                <path id="dynamics-profile-perturbed" class="dynamics-line perturbed" d=""></path>
-              </svg>
-              <div class="dynamics-difference-heading"><span>Pointwise difference / initial maximum difference</span><b id="dynamics-pointwise-difference">...</b></div>
-              <svg class="dynamics-difference-plot" viewBox="0 0 720 170" role="img" aria-labelledby="dynamics-difference-title dynamics-difference-description">
-                <title id="dynamics-difference-title">Visible difference between perturbed and control profiles</title>
-                <desc id="dynamics-difference-description">The absolute pointwise profile difference divided by its maximum at the initial frame.</desc>
-                <g class="grid-lines" aria-hidden="true"><path d="M48 22V132M211 22V132M375 22V132M538 22V132M702 22V132"></path><path d="M48 132H702M48 98H702M48 64H702M48 30H702"></path></g>
-                <g class="axes" aria-hidden="true"><path d="M48 22V132H702"></path><text x="39" y="137">0</text><text x="20" y="103">10x</text><text x="20" y="69">20x</text><text x="20" y="35">30x</text><text x="40" y="156">-8</text><text x="370" y="156">0</text><text x="694" y="156">8</text></g>
-                <path id="dynamics-profile-difference" class="dynamics-line difference" d=""></path>
-              </svg>
-              <div class="dynamics-scrubber">
-                <label for="dynamics-time-slider">Frame time <b>t = <output id="dynamics-time">...</output></b></label>
-                <input id="dynamics-time-slider" type="range" min="0" max="24" value="24" step="1">
-                <p><span>Deviation amplification <b id="dynamics-amplification">...</b></span><span>Gamma change <b id="dynamics-gamma-change">...</b></span></p>
-              </div>
-            </article>
-
-            <article class="dynamics-panel">
-              <header><div><p class="overline">Perturbation response</p><h3>Deviation from the paired control</h3></div><div class="plot-legend"><span><i class="dynamics-symmetric"></i>symmetric</span><span><i class="dynamics-antisymmetric"></i>antisymmetric</span></div></header>
-              <svg class="dynamics-plot" viewBox="0 0 720 300" role="img" aria-labelledby="dynamics-growth-title dynamics-growth-description">
-                <title id="dynamics-growth-title">Perturbation amplification over time</title>
-                <desc id="dynamics-growth-description">The symmetric deviation crosses ten times its initial norm while the antisymmetric control remains bounded.</desc>
-                <g class="grid-lines" aria-hidden="true"><path d="M48 22V262M211 22V262M375 22V262M538 22V262M702 22V262"></path><path d="M48 262H702M48 182H702M48 102H702M48 22H702"></path></g>
-                <g class="axes" aria-hidden="true"><path d="M48 22V262H702"></path><text x="39" y="267">0</text><text x="26" y="187">10</text><text x="26" y="107">20</text><text x="26" y="27">30</text><text x="45" y="286">0</text><text x="370" y="286">2</text><text x="696" y="286">4</text><text x="666" y="285">time</text><text x="8" y="34">x</text></g>
-                <g class="dynamics-threshold" aria-hidden="true"><path id="dynamics-threshold-line" d="M48 182H702"></path><text id="dynamics-threshold-label" x="610" y="176">10x threshold</text></g>
-                <path id="dynamics-amplification-symmetric" class="dynamics-line symmetric" d=""></path>
-                <path id="dynamics-amplification-antisymmetric" class="dynamics-line antisymmetric" d=""></path>
-                <g class="dynamics-current-frame" aria-hidden="true"><path id="dynamics-playhead" d=""></path><circle id="dynamics-symmetric-marker" class="symmetric-marker" r="5"></circle><circle id="dynamics-antisymmetric-marker" class="antisymmetric-marker" r="4"></circle></g>
-              </svg>
-              <div class="dynamics-interpretation"><strong>Static and dynamic evidence agree.</strong><p>The symmetric negative Hessian direction grows under time evolution. The antisymmetric positive control does not. This confirms the reason for rejection; it does not change the frozen gate sequence.</p></div>
-            </article>
+      <section class="block" id="scenes" aria-labelledby="scenes-title">
+        <h2 id="scenes-title">Runs in three dimensions</h2>
+        <p class="block-lead">Each scene is a run of the declared model with the parameters of the evidence. The picture shows the density of the three fields. The runs are axisymmetric, so one plane through the axis holds the whole state; the volume view turns it around the axis and removes a quarter to show the inside.</p>
+        <div class="player">
+          <div class="player-tabs" id="scene-tabs" role="tablist" aria-label="Scenes"></div>
+          <div class="player-stage">
+            <canvas id="scene-canvas" tabindex="0" aria-label="Density of the fields. Drag to turn, Space to play, arrow keys to step."></canvas>
+            <p class="player-note" id="scene-status" role="status">Loading the scenes...</p>
+            <div class="player-scale" aria-hidden="true"><i id="scene-bar"></i><span id="scene-bar-label"></span></div>
+            <div class="player-ramp" aria-hidden="true"><span>density</span><i id="scene-ramp"></i><span>low</span><span>high</span></div>
+          </div>
+          <div class="player-track" id="scene-track">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="" /></svg>
+            <input type="range" id="scene-time" min="0" max="1" step="1" value="0" aria-label="Time in the run">
+          </div>
+          <div class="player-controls">
+            <button type="button" id="scene-play" aria-pressed="false">Play</button>
+            <label>Speed <select id="scene-speed"><option value="0.5">0.5x</option><option value="1" selected>1x</option><option value="2">2x</option><option value="4">4x</option></select></label>
+            <div class="player-views" id="scene-views" role="group" aria-label="View"><button type="button" data-view="volume" aria-pressed="true">Volume</button><button type="button" data-view="section" aria-pressed="false">Section</button></div>
+            <label class="player-cut"><input type="checkbox" id="scene-cut" checked> Cut open</label>
+            <output id="scene-clock" for="scene-time"></output>
+          </div>
+          <div class="player-text">
+            <h3 id="scene-title">...</h3>
+            <p id="scene-caption"></p>
+            <p class="player-hint">The line above the controls is the spread of the density along the axis: it falls when nodes merge and rises when they part or divide.</p>
           </div>
         </div>
       </section>
 
-      <section class="expanded-study" id="expanded" aria-labelledby="expanded-title-section">
-        <div class="section-heading"><span>04</span><div><p class="overline">Preregistered bounded extension</p><h2 id="expanded-title-section">Asymmetry changes the shape, not the disposition.</h2></div></div>
-        <div class="expanded-shell">
-          <header class="expanded-header">
-            <div><p class="overline">Six scenarios / four perturbations</p><h3>Asymmetric parameters and complex dynamics</h3></div>
-            <div class="expanded-header-result"><strong id="expanded-summary">... / ... qualified</strong><span id="expanded-status">LOADING EXPANDED SEARCH</span></div>
-          </header>
+      <section class="block" id="repulsion" aria-labelledby="repulsion-title">
+        <h2 id="repulsion-title">What a repulsion changes</h2>
+        <p class="block-lead">Without a repulsion nothing bounds a node: the larger it is, the less energy per charge it has, so two nodes gain energy by merging. The cases add one term, a static repulsion between densities, of Coulomb type or with a finite range. It is put in by hand; the source of the theory does not contain it.</p>
+        <div class="table-scroll">
+          <table class="results">
+            <thead><tr><th scope="col">Question</th><th scope="col">Without a repulsion</th><th scope="col">With a repulsion, one dimension</th><th scope="col">With a repulsion, three dimensions</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Branches where the energy per charge has a minimum</th><td><b data-value="minimum.noneOne">...</b> and <b data-value="minimum.noneThree">...</b></td><td><b data-value="minimum.one">...</b></td><td><b data-value="minimum.three">...</b></td></tr>
+              <tr><th scope="row">The node at the minimum is stable by count</th><td>no minimum</td><td><b data-value="stable.one">...</b></td><td><b data-value="stable.three">...</b></td></tr>
+              <tr><th scope="row">Perturbed nodes that keep their shape</th><td>not followed</td><td><b data-value="stable.probesOne">...</b></td><td><b data-value="stable.probesThree">...</b></td></tr>
+              <tr><th scope="row">Two nodes released apart</th><td>merge: <b data-value="released.noneOne">...</b> and <b data-value="released.noneThree">...</b></td><td>move apart: <b data-value="released.one">...</b></td><td>move apart: <b data-value="released.three">...</b></td></tr>
+              <tr><th scope="row">Two nodes released in contact</th><td>merge: <b data-value="contact.noneThree">...</b></td><td>not computed</td><td>fuse: <b data-value="contact.three">...</b></td></tr>
+              <tr><th scope="row">Pairs bound by their overlap energy</th><td>they merge instead</td><td><b data-value="bound.one">...</b></td><td><b data-value="bound.three">...</b></td></tr>
+              <tr><th scope="row">Two nodes between walls</th><td>merge: <b data-value="walls.noneOne">...</b></td><td>stay as a pair: <b data-value="walls.one">...</b></td><td>not computed</td></tr>
+              <tr><th scope="row">A node made too large divides</th><td>no size limit</td><td><b data-value="large.one">...</b></td><td><b data-value="large.above">...</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">A count such as <span data-value="minimum.one">...</span> gives the cases with that outcome among those evaluated: every declared potential under every setting of the repulsion. Where two counts stand in the first column, the first is for one dimension and the second for three. The strongest attraction found between two nodes is <b data-value="bound.deepest">...</b> of the pair energy, against <b data-value="bound.required">...</b> required for a bound pair.</p>
+      </section>
 
-          <div class="expanded-tabs" id="expanded-scenario-tabs" aria-label="Choose a preregistered expanded scenario"></div>
-
-          <div class="expanded-selection" aria-live="polite">
-            <header>
-              <div><p class="overline">Selected scenario</p><h3 id="expanded-title">Loading scenario</h3><p id="expanded-note">Loading frozen evidence.</p></div>
-              <div><span id="expanded-eligibility" data-state="test">PREREGISTERED TEST</span><strong id="expanded-decision" data-state="fail">LOADING</strong></div>
-            </header>
-
-            <div class="expanded-metrics" aria-label="Expanded scenario metrics">
-              <p><span>Component asymmetry</span><b id="expanded-asymmetry">...</b><small>zero only for the control</small></p>
-              <p><span>Gamma</span><b id="expanded-gamma">...</b><small>non-triviality functional</small></p>
-              <p><span>Real Hessian</span><b id="expanded-real-hessian">...</b><small>amplitude sector</small></p>
-              <p><span>Phase Hessian</span><b id="expanded-phase-hessian">...</b><small>complex phase sector</small></p>
-              <p><span>Worst dynamic probe</span><b id="expanded-worst-dynamics">...</b><small>10x departure gate</small></p>
-            </div>
-
-            <div class="expanded-plots">
-              <article>
-                <header><div><p class="overline">Stationary solution</p><h3>Three component envelopes</h3></div><div class="plot-legend expanded-component-legend"><span><i></i>u1</span><span><i></i>u2</span><span><i></i>u3</span></div></header>
-                <svg class="expanded-plot" viewBox="0 0 720 300" role="img" aria-labelledby="expanded-profile-title expanded-profile-description">
-                  <title id="expanded-profile-title">Three stationary component profiles</title>
-                  <desc id="expanded-profile-description">The independently solved component envelopes for the selected frozen scenario.</desc>
-                  <g class="grid-lines" aria-hidden="true"><path d="M48 22V262M211 22V262M375 22V262M538 22V262M702 22V262"></path><path d="M48 262H702M48 202H702M48 142H702M48 82H702M48 22H702"></path></g>
-                  <g class="axes" aria-hidden="true"><path d="M48 22V262H702"></path><text x="39" y="267">0</text><text x="40" y="286">-8</text><text x="370" y="286">0</text><text x="694" y="286">8</text><text x="646" y="285">position x</text><text x="8" y="34">u(x)</text></g>
-                  <path id="expanded-component-1" class="expanded-line component-1" d=""></path>
-                  <path id="expanded-component-2" class="expanded-line component-2" d=""></path>
-                  <path id="expanded-component-3" class="expanded-line component-3" d=""></path>
-                </svg>
-              </article>
-
-              <article>
-                <header><div><p class="overline">Complex real-time bank</p><h3>Amplification by perturbation</h3></div></header>
-                <svg class="expanded-plot" viewBox="0 0 720 300" role="img" aria-labelledby="expanded-dynamics-title expanded-dynamics-description">
-                  <title id="expanded-dynamics-title">Four perturbation amplification traces</title>
-                  <desc id="expanded-dynamics-description">The four preregistered refined dynamics traces remain below the ten-times departure threshold.</desc>
-                  <g class="grid-lines" aria-hidden="true"><path d="M48 22V262M211 22V262M375 22V262M538 22V262M702 22V262"></path><path d="M48 262H702M48 205H702M48 148H702M48 91H702M48 34H702"></path></g>
-                  <g class="axes" aria-hidden="true"><path d="M48 22V262H702"></path><text x="39" y="267">0</text><text x="27" y="210">2.5</text><text x="27" y="153">5</text><text x="27" y="96">7.5</text><text x="20" y="39">10</text><text x="45" y="286">0</text><text x="370" y="286">2</text><text x="696" y="286">4</text><text x="666" y="285">time</text><text x="8" y="34">x</text></g>
-                  <path class="expanded-threshold" d="M48 33.43H702"></path>
-                  <text class="expanded-threshold-label" x="690" y="27">10x threshold</text>
-                  <path id="expanded-trace-common" class="expanded-line trace-common" d=""></path>
-                  <path id="expanded-trace-relative" class="expanded-line trace-relative" d=""></path>
-                  <path id="expanded-trace-off-center" class="expanded-line trace-off-center" d=""></path>
-                  <path id="expanded-trace-wave" class="expanded-line trace-wave" d=""></path>
-                </svg>
-                <div class="expanded-trace-legend" aria-label="Perturbation trace legend"><span><i></i>common phase</span><span><i></i>relative phase</span><span><i></i>off-center real</span><span><i></i>complex wave packet</span></div>
-              </article>
-            </div>
-
-            <div class="expanded-disposition"><span>SCENARIO DISPOSITION</span><strong id="expanded-failed-gates">Loading failed gates.</strong><p>The unreduced phase sector includes neutral relative-phase directions. A symmetry-reduced gate needs a new protocol; real-amplitude stability also fails independently.</p></div>
+      <section class="block" id="size" aria-labelledby="size-title">
+        <h2 id="size-title">How large a node can get</h2>
+        <div class="split">
+          <figure class="chart chart-wide" aria-labelledby="branch-life-title">
+            <figcaption>
+              <h3 id="branch-life-title">Along each branch, in units of the preferred charge</h3>
+              <p>Three space dimensions. Each bar is one potential under one repulsion, from the smallest to the largest node computed.</p>
+              <ul class="legend" aria-label="Segments and marks"><li><i class="swatch swatch-solid" aria-hidden="true"></i>dense centre</li><li><i class="swatch swatch-hollow" aria-hidden="true"></i>hollow centre</li><li><i class="swatch swatch-unstable" aria-hidden="true"></i>sphere unstable</li><li><i class="mark mark-whole" aria-hidden="true"></i>stretched, stayed whole</li><li><i class="mark mark-split" aria-hidden="true"></i>stretched, divided</li></ul>
+            </figcaption>
+            <div class="chart-plot"><svg id="branch-life-chart" role="img" aria-labelledby="branch-life-title"></svg></div>
+            <details class="chart-table"><summary>Values as a table</summary><div id="branch-life-table"></div></details>
+          </figure>
+          <div class="prose">
+            <p>At the preferred charge the node is a dense ball. Above it the centre thins out: on <b data-value="large.hollow">...</b> branches the centre becomes less dense than the shell around it, from <b data-value="large.hollowFrom">...</b> preferred charges.</p>
+            <p>Further up the sphere itself stops being the stable shape. The first mode to fail is the quadrupole one, a stretch along an axis: at <b data-value="large.coulombOnset">...</b> preferred charges under the repulsion of Coulomb type and at <b data-value="large.rangedOnset">...</b> under the repulsion of finite range.</p>
+            <p>A node stretched by 2 % above that charge divides in <b data-value="large.above">...</b> cases, into two equal nodes or into two equal nodes with a smaller one between them. Below it the node stays whole in <b data-value="large.below">...</b>.</p>
+            <p>The sequence resembles a charged liquid drop, which loses its spherical shape once its Coulomb energy exceeds twice its surface energy (Bohr and Wheeler, 1939). If the charge of a drop grows in proportion to its mass, that happens at four times the size of least energy per unit of mass. The nodes are compressible and hollow, so this is a comparison and not a derivation.</p>
           </div>
         </div>
       </section>
 
-      <section class="decision-contract" aria-labelledby="guide-title">
-        <div class="section-heading"><span>05</span><div><p class="overline">Decision contract</p><h2 id="guide-title">How the evidence is read.</h2></div></div>
-        <div class="glossary-grid">
-          <article><span>01</span><strong>Closure</strong><p>Phase-B balance, stationarity and irreducibility admit the resonant triad.</p></article>
-          <article><span>02</span><strong>Non-triviality</strong><p>The integrated field functional Gamma must remain strictly nonzero.</p></article>
-          <article><span>03</span><strong>Localization</strong><p>Gamma and support must remain intrinsic under numerical-domain extension.</p></article>
-          <article><span>04</span><strong>Stability</strong><p>The declared perturbation sectors must contain no negative energy direction.</p></article>
+      <section class="block" id="ensemble" aria-labelledby="ensemble-title">
+        <h2 id="ensemble-title">The open question: what an ensemble is</h2>
+        <div class="columns">
+          <div><h3>What is shown</h3><p>In one shared field without a repulsion, none of the <b data-value="shared.states">...</b> two-node states persists: the nodes merge. With a repulsion each node keeps its preferred charge and the nodes stay distinct, but free nodes move apart. Between walls two nodes do stay as a pair, in <b data-value="walls.one">...</b> cases.</p></div>
+          <div><h3>Two readings</h3><p>An ensemble may be a bound state of nodes. That needs an attraction, and the declared model has none. Or it may be a collective of unbound nodes kept at a finite density, as molecules of water share a wave without being tied to one another. That needs something that keeps the density finite, and an observable of the collective.</p></div>
+          <div><h3>What is not decided</h3><p>Which reading the theory means is a decision of the theory, not of these cases. Neither reading has been computed beyond a pair of nodes. The repulsion is static and added by hand: a field with its own dynamics may behave differently.</p></div>
         </div>
-        <blockquote><span>INTEGRATED RESULT</span>The declared structural candidate is admitted, but neither the original branches nor the preregistered asymmetric extension supplies a CRT-node. Level 0 is not validated within this expanded model.</blockquote>
       </section>
 
-      <section class="evidence" aria-labelledby="evidence-title">
-        <div><p class="overline">Evidence boundary</p><h2 id="evidence-title">A visual explanation, not a new calculation.</h2><p>The page reads frozen repository artifacts. It does not change thresholds, rerun selection in the browser, or turn the result into an empirical claim.</p></div>
-        <dl><div><dt>Integrated v3 analysis hash</dt><dd id="analysis-hash">loading...</dd></div><div><dt>Expanded search hash</dt><dd id="expanded-hash">loading...</dd></div><div><dt>Dynamics analysis hash</dt><dd id="dynamics-hash">loading...</dd></div><div><dt>Source DOI</dt><dd id="source-doi">loading...</dd></div><div><dt>External review</dt><dd>pending</dd></div></dl>
-        <div class="evidence-links"><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/LEVEL_ZERO_VALIDATION_V2.md" target="_blank" rel="noopener noreferrer">Read the integrated report on GitHub <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/PHASE_C_EXPANDED_SEARCH.md" target="_blank" rel="noopener noreferrer">Read the expanded search report on GitHub <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/REVIEW.md" target="_blank" rel="noopener noreferrer">Open reviewer checklist on GitHub <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a></div>
+      <section class="block" id="static" aria-labelledby="static-title">
+        <h2 id="static-title">Earlier result: static candidates do not qualify</h2>
+        <div class="split">
+          <div class="prose">
+            <p>The first cases tested the configuration as the source writes it: three real, static amplitudes. The triad closes, but the free cubic energy has no lower bound, and with a stabilizing term no branch is localized, nonzero and stable at once. The preregistered search with asymmetric parameters and complex perturbations qualifies <b data-value="static.qualified">...</b> scenarios.</p>
+            <p>The declared static model is therefore <b data-value="static.validated">...</b>. The result stands and is the reason the later cases use rotating phases with a conserved charge, which the source does not specify.</p>
+          </div>
+          <ul class="link-list">
+            <li><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/LEVEL_ZERO_VALIDATION_V3.md" target="_blank" rel="noopener noreferrer">Report on the static cases <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a></li>
+            <li><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/PHASE_C_EXPANDED_SEARCH.md" target="_blank" rel="noopener noreferrer">Report on the expanded search <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a></li>
+          </ul>
+        </div>
       </section>
+
+      <section class="boundary" id="boundary" aria-labelledby="boundary-title">
+        <div class="boundary-inner">
+          <h2 id="boundary-title">What this page does and does not show</h2>
+          <div class="columns">
+            <div><h3>Shown</h3><p>Solutions of one declared model, computed on a grid and replayed from stored tables. Every count on this page is read from those tables in the browser; nothing is recomputed here. The scenes are separate runs with the same parameters and add nothing to the tables.</p></div>
+            <div><h3>Not shown</h3><p>No physical system is identified with a node. Nothing here is a measurement. The cases have not been reviewed independently, and no second implementation reproduces the tables with a repulsion or in three dimensions. States without axial symmetry are not computed.</p></div>
+            <div><h3>Related published work</h3><p>Solitons held by a conserved charge are known as Q-balls. For Q-balls with a gauge field, hollow solutions and the loss of the spherical shape are published (Heeck, Rajaraman and Verhaaren 2021; Rajaraman 2025; Kinach and Choptuik 2023, 2024). These cases use a static repulsion instead of a gauge field and claim no priority.</p></div>
+          </div>
+          <ul class="link-list link-list-row">
+            <li><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/CHARGED_COLLECTIVE.md" target="_blank" rel="noopener noreferrer">Charged nodes, one dimension <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a></li>
+            <li><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/FINITE_RANGE.md" target="_blank" rel="noopener noreferrer">A repulsion of finite range <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a></li>
+            <li><a href="https://github.com/DenBraun/Onto2D/blob/main/cases/level-0-oscillator/THREE_DIMENSIONS.md" target="_blank" rel="noopener noreferrer">Three space dimensions <svg class="ui-icon" aria-hidden="true"><use href="../../assets/icons/ui-symbols.svg#external-link"></use></svg></a></li>
+            <li><a href="../model-studio/">Level 0 in Model Studio</a></li>
+          </ul>
+        </div>
+      </section>
+      <div class="chart-tip" id="chart-tip" role="status" hidden></div>
     </main>
 
-    <aside class="project-page-note"><p>Bounded numerical case | negative result | no empirical claim</p></aside>
+    <aside class="project-page-note"><p>Numerical cases in one declared model | no physical instance | no independent review</p></aside>
   <!-- project:footer -->
 <footer class="project-footer"><div class="project-footer-inner">
 <div class="project-footer-about"><a href="../../">Onto2D</a><p>Tools for comparing graph structure,<br>construction histories and geometry.</p></div>

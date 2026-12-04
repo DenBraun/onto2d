@@ -1,6 +1,6 @@
 {
-  "artifactHash": "sha256:90b7488424df6d0ee08001b4381cc145db217e2bb9c8403d5a33e4df8eae2782",
-  "edgeCalculations": 1233,
+  "artifactHash": "sha256:ee32321f513b1513507031640abc9e4c5ba6c24c0f741f24f77fc0864a3c3045",
+  "edgeCalculations": 1299,
   "runs": [
     {
       "artifactHash": "sha256:9af88d552bb3569335e85dc4a9db4d84370edc7959a0cc940a6e474758c6152a",
@@ -653,9 +653,9 @@
       ]
     },
     {
-      "artifactHash": "sha256:0ed4c04de63116bc974c87ad46f4ec1db80ca9969e5869e1a707f047d7784aa8",
-      "boundaryEdgeCount": 40,
-      "edgeCount": 22,
+      "artifactHash": "sha256:c43482c3b12aa96660dc33b99abda634104fab922408b7fb4fb0e09debf45fd0",
+      "boundaryEdgeCount": 41,
+      "edgeCount": 23,
       "file": "artifacts/causal-emergence-level-zero-definitions.json",
       "finalSummary": {
         "curvatureSum": {
@@ -664,23 +664,23 @@
         },
         "lengthSum": {
           "denominator": "1",
-          "numerator": "22"
+          "numerator": "23"
         },
         "maxCurvatureChange": {
           "denominator": "4047410605",
           "numerator": "159575513"
         },
         "maxLengthChange": {
-          "denominator": "988674844668985",
-          "numerator": "64092062280928"
+          "denominator": "1006450520536121",
+          "numerator": "72052342269488"
         },
         "maximumCurvature": {
           "denominator": "1",
           "numerator": "0"
         },
         "maximumLength": {
-          "denominator": "311834345",
-          "numerator": "494589216"
+          "denominator": "314193641",
+          "numerator": "517070544"
         },
         "maximumLengthEdgeIds": [
           "description:sequential-axis-quadratic-action",
@@ -691,20 +691,20 @@
           "numerator": "-2354143"
         },
         "minimumLength": {
-          "denominator": "311834345",
-          "numerator": "51904512"
+          "denominator": "314193641",
+          "numerator": "54263808"
         },
         "signs": {
           "negative": 21,
           "positive": 0,
-          "zero": 1
+          "zero": 2
         },
         "stableStepCount": 0
       },
       "id": "causal-emergence-level-zero-definitions",
-      "nodeCount": 28,
+      "nodeCount": 29,
       "removedEdgeIds": [],
-      "requestHash": "sha256:2152567b9896f4f85e097a20dd760de49c9b042babaa9653c92b8d65eaaa5bc4",
+      "requestHash": "sha256:694ab6be445dc3016783db0c339ff8eb058b192eb9ecfd1dbd4bab8be2be9063",
       "stateCount": 7,
       "termination": {
         "cyclePeriod": null,
@@ -719,6 +719,10 @@
         ],
         [
           "l0:carrier-promotion"
+        ],
+        [
+          "l0:closure-charge",
+          "l0:triadic-closure"
         ],
         [
           "l0:closure-parameter",
@@ -760,70 +764,67 @@
         ],
         [
           "l0:triad-configuration"
-        ],
-        [
-          "l0:triadic-closure"
         ]
       ]
     },
     {
-      "artifactHash": "sha256:2c2c507cd2f1ba6beab52ff1067fbf41b563e85fcba45c3d7b1fe12263d62b41",
+      "artifactHash": "sha256:ed13ff33b88a038bb789e30e1e4f84433f3e8d92e1ca276517217ac54d0d89f6",
       "boundaryEdgeCount": 15,
-      "edgeCount": 47,
+      "edgeCount": 49,
       "file": "artifacts/causal-emergence-level-zero-rules.json",
       "finalSummary": {
         "curvatureSum": {
-          "denominator": "1299956724389010452443568283263778341099824602631034927225115603586548712456791664560755023378292115102366009976331644939175772303983485837253773637944013843527283549834309482730341134071437440",
-          "numerator": "-44731630636986316666478649465616056022312971175007786247157163498664099762061037104556111039855284547570711504367384275359552186211920701515738738501211747733113860723241831725333904526192154033"
+          "denominator": "7488480317298591867728436155825480277769834224961305630833226361029689122009186202598097874103272621942975470317146720480287247364569834413080163757701149690937002002485724450727117787526235530741349987781656451765269151367173254300572400",
+          "numerator": "-270259215405726247225803478402540975416230598160220465960608175964214362668376286083760478531524920372447090645193384752572689999940752250884957489482552134147360875539989673689700426172490195291466877526925324958438114050045049323964623683"
         },
         "lengthSum": {
           "denominator": "1",
-          "numerator": "47"
+          "numerator": "49"
         },
         "maxCurvatureChange": {
-          "denominator": "24318672",
-          "numerator": "2420701"
+          "denominator": "6910670256",
+          "numerator": "491798275"
         },
         "maxLengthChange": {
-          "denominator": "756421647476295676",
-          "numerator": "71853448056948875"
+          "denominator": "102558981007600123",
+          "numerator": "9718757469770706"
         },
         "maximumCurvature": {
-          "denominator": "618672",
-          "numerator": "-285559"
+          "denominator": "18261444",
+          "numerator": "-9097855"
         },
         "maximumLength": {
-          "denominator": "16777916198",
-          "numerator": "23852066895"
+          "denominator": "1843139357",
+          "numerator": "2809900737"
         },
         "maximumLengthEdgeIds": [
-          "l0:triad-configuration->R-object"
+          "l0:ensemble-action->R-ensemble"
         ],
         "minimumCurvature": {
-          "denominator": "54119580",
-          "numerator": "-51043397"
+          "denominator": "25486628",
+          "numerator": "-23779179"
         },
         "minimumLength": {
-          "denominator": "8388958099",
-          "numerator": "3486577500"
+          "denominator": "1843139357",
+          "numerator": "693267876"
         },
         "signs": {
-          "negative": 47,
+          "negative": 49,
           "positive": 0,
           "zero": 0
         },
         "stableStepCount": 0
       },
       "id": "causal-emergence-level-zero-rules",
-      "nodeCount": 34,
+      "nodeCount": 35,
       "removedEdgeIds": [],
-      "requestHash": "sha256:18df69bdb99955cfc7a2f78ec728995c1960c013b11a6f948a1b34686b733630",
-      "stateCount": 5,
+      "requestHash": "sha256:0209840f18d29668ace2e0528ac15c691e52b055a1b26f9a0473e177c3f0861c",
+      "stateCount": 6,
       "termination": {
         "cyclePeriod": null,
         "cycleStart": null,
         "edgeIds": [],
-        "iteration": 4,
+        "iteration": 5,
         "reason": "iteration-limit"
       },
       "weakComponents": [
@@ -835,6 +836,7 @@
           "R-select",
           "R-triad",
           "l0:carrier-promotion",
+          "l0:closure-charge",
           "l0:closure-parameter",
           "l0:cohort-selection",
           "l0:compensation",
@@ -873,7 +875,7 @@
     }
   ],
   "schemaVersion": "1",
-  "stateCount": 66,
+  "stateCount": 67,
   "status": "computational-agreement-only",
   "suiteId": "structural-shadow-flow-reference-v1"
 }

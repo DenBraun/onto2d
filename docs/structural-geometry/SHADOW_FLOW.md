@@ -141,8 +141,8 @@ bounds also apply. Exact rational growth can hit the digit bound before the
 iteration cap, including on a small graph. Such a failure returns an explicit
 error with no partial success artifact, rounding, clamping or silent truncation.
 The two frozen canonical Level-0 examples therefore declare their step counts
-explicitly: six for the definitions and four for the fragment with rules,
-where a fifth step exceeds the digit bound.
+explicitly: six for the definitions and five for the fragment with rules,
+where a sixth step exceeds the digit bound.
 Process startup uses isolated Python, a fixed packaged script and no shell.
 
 ## Published gate and interpretation
@@ -164,9 +164,9 @@ or that the finite run has converged.
 
 A second reference independently rebuilds all 11 trajectories with NetworkX
 3.2.1 Dijkstra paths, integer-scaled network simplex and rational arithmetic.
-All 66 states / 1233 edge calculations, normalization traces, stopping records
+All 67 states / 1299 edge calculations, normalization traces, stopping records
 and cuts agree. Two Level-0 fragments of the canonical Causal Emergence graph,
-run for six and four steps, illustrate relative length changes after this
+run for six and five steps, illustrate relative length changes after this
 computational gate. They are bounded induced graphs with disclosed boundary
 counts, and both stop at their iteration limit.
 

@@ -384,7 +384,8 @@
       "claimIds": [
         "D-triadic-closure",
         "F04",
-        "F05"
+        "F05",
+        "F16"
       ]
     },
     {
@@ -420,7 +421,9 @@
         "D-crt-node",
         "F05",
         "F07",
-        "F08"
+        "F08",
+        "F13",
+        "F19"
       ]
     },
     {
@@ -431,7 +434,9 @@
       "claimIds": [
         "D-nonlinear-action",
         "F07",
-        "C-description-quadratic-action-nonlinear-action"
+        "C-description-quadratic-action-nonlinear-action",
+        "F13",
+        "F19"
       ]
     },
     {
@@ -441,7 +446,12 @@
       "instanceAdmission": "none",
       "claimIds": [
         "D-ensemble",
-        "F09"
+        "F09",
+        "F14",
+        "F15",
+        "F17",
+        "F20",
+        "F21"
       ]
     },
     {
@@ -451,7 +461,11 @@
       "instanceAdmission": "none",
       "claimIds": [
         "D-ensemble-action",
-        "C-description-nonlinear-action-ensemble-action"
+        "C-description-nonlinear-action-ensemble-action",
+        "F14",
+        "F17",
+        "F20",
+        "F21"
       ]
     },
     {
@@ -556,7 +570,9 @@
       "instanceAdmission": "none",
       "claimIds": [
         "D-anisotropy",
-        "F12"
+        "F12",
+        "F18",
+        "F21"
       ]
     },
     {
@@ -566,7 +582,8 @@
       "instanceAdmission": "none",
       "claimIds": [
         "D-deformation",
-        "F12"
+        "F12",
+        "F13"
       ]
     },
     {
@@ -605,6 +622,17 @@
       "instanceAdmission": "none",
       "claimIds": [
         "D-trial-field"
+      ]
+    },
+    {
+      "nodeId": "l0:closure-charge",
+      "role": "quantity-definition",
+      "denotes": "A quantity definition; no measured value, bearer occurrence or unit is inferred from this node.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-closure-charge",
+        "F13",
+        "F19"
       ]
     },
     {
@@ -24150,7 +24178,8 @@
       "claimIds": [
         "F04",
         "F05",
-        "M-minimality"
+        "M-minimality",
+        "F16"
       ]
     },
     {
@@ -24162,7 +24191,9 @@
         "F05",
         "F06",
         "F07",
-        "F08"
+        "F08",
+        "F13",
+        "F19"
       ]
     },
     {
@@ -24171,7 +24202,12 @@
       "denotes": "A specification with jointly required premises and gates; no executed transition or output instance.",
       "instanceAdmission": "none",
       "claimIds": [
-        "F09"
+        "F09",
+        "F14",
+        "F15",
+        "F17",
+        "F20",
+        "F21"
       ]
     },
     {

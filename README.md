@@ -72,7 +72,7 @@ the root `onto2d` package is private and has not been published to npm.
 
 ### Read a canonical construction rule and its premises
 
-`Onto2D.create()` loads the current Causal Emergence graph (`2026.11.08.0`).
+`Onto2D.create()` loads the current Causal Emergence graph (`2026.12.04.0`).
 The graph is being reconstructed; its scope and evidence are documented in the
 [source documentation](references/canonical/README.md).
 
@@ -94,9 +94,9 @@ console.log("Direct parent IDs:", parents.map(parent => parent.id).join(", "));
 Expected output:
 
 ```text
-Causal Emergence — Canonical Reconstruction: 2796 nodes, 4768 connections
+Causal Emergence — Canonical Reconstruction: 2798 nodes, 4774 connections
 Test localized objecthood
-Direct parent IDs: l0:deformation, l0:integrated-density, l0:local-density, l0:nonlinear-action, l0:triad-configuration
+Direct parent IDs: l0:closure-charge, l0:deformation, l0:integrated-density, l0:local-density, l0:nonlinear-action, l0:triad-configuration
 ```
 
 Each premise can be inspected with its claim rationale, citations and limits.

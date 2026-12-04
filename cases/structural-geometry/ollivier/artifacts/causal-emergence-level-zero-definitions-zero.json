@@ -3,12 +3,12 @@
     "id": "structural-ollivier",
     "version": "1"
   },
-  "artifactHash": "sha256:c17e6d291f7eb631a7836244a2630f9b457bb8dcc23a4f41e23c2647ab22a226",
+  "artifactHash": "sha256:eb68ac963cf8216185701bb50fd07f7d86540b41d23ca98c56f1e062b99101d4",
   "model": {
-    "manifestHash": "sha256:9d01d6a40bf2f5df7f3d149d1fbd530cdc2a0381e50dc6ee026958bdc9c7fd01",
+    "manifestHash": "sha256:99a012df5a29c3aa4b3a55b70d5121f9bd82748fe03837a307d19da29bd3ba7f",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:8fdd0d18ffaf176dd9f548653181cfa3b6ad5bd5be6a9d8a79e9834c6d32cf5d",
-    "modelVersion": "2026.11.08.0"
+    "modelRootHash": "sha256:b9a94310c88735053a7535fe820b554900044d11db898e8a15c4a9ad28827b56",
+    "modelVersion": "2026.12.04.0"
   },
   "request": {
     "analysis": {
@@ -148,16 +148,26 @@
           "source": "l0:spatial-axis",
           "sourceRecordHash": "sha256:2e3bca9947419944a65587bceea4ef75cb3f30fe4a3637c4fded0954427cb95d",
           "target": "l0:quadratic-action"
+        },
+        {
+          "id": "description:triadic-closure-closure-charge",
+          "source": "l0:triadic-closure",
+          "sourceRecordHash": "sha256:059ff50783b62b3d468ea362262ceec158c50918d9a427bc520fa98a69c35db7",
+          "target": "l0:closure-charge"
         }
       ],
       "nodes": [
         {
           "id": "l0:anisotropy",
-          "sourceRecordHash": "sha256:07f20096d399cc8c734cbf4c0dbf43194a39c280b42d5b80fb434c3dd1578952"
+          "sourceRecordHash": "sha256:7065bcdec5d864d47b8aef8e84dac55b76a058aa7bbc3effb80274627710c307"
         },
         {
           "id": "l0:carrier-promotion",
           "sourceRecordHash": "sha256:174eb504df1fb148d7454878a63a6f98ef12c98cd44948584871282e4296ecb7"
+        },
+        {
+          "id": "l0:closure-charge",
+          "sourceRecordHash": "sha256:5663f7db782308a7051d0787d42e905d0a0f19ddfea84db8b719e0c92c94d7ec"
         },
         {
           "id": "l0:closure-parameter",
@@ -173,11 +183,11 @@
         },
         {
           "id": "l0:crt-node",
-          "sourceRecordHash": "sha256:9d3cf1b3c2336b0a1fc5856316f8b3cbb02d026e3fb33ea3e4370f71a290ed19"
+          "sourceRecordHash": "sha256:7565f583643624620508ee1c9dc47a88fde805c0d4116f2420e99119941a02d5"
         },
         {
           "id": "l0:deformation",
-          "sourceRecordHash": "sha256:23d9b7ea1afee6e85ee2a228d5f66ef1602996d7f8efc3c95f743bdb120a4abd"
+          "sourceRecordHash": "sha256:fae2aa58585e46ce54a6722e702c447bd4f13b75e030687c0540975a67d4c05e"
         },
         {
           "id": "l0:directional-gradient",
@@ -193,11 +203,11 @@
         },
         {
           "id": "l0:ensemble",
-          "sourceRecordHash": "sha256:6764a59928bcf32e678d3e65da6f9eed213e0a8beb473d5634d7a52c78fac6c6"
+          "sourceRecordHash": "sha256:d7fe72abaefe1af9b91fed50909b517dd8ae7e45dae2871f6ab1676b0d76bb3f"
         },
         {
           "id": "l0:ensemble-action",
-          "sourceRecordHash": "sha256:37ef9c31c0c2afde5ba7ee3d9af042455010fca57e11215ed744675b634377d3"
+          "sourceRecordHash": "sha256:8fecc43f62e25bbdcd4febbbcfde36dbaa011513d22b97d4424f40a430c20602"
         },
         {
           "id": "l0:ensemble-quantum",
@@ -217,7 +227,7 @@
         },
         {
           "id": "l0:nonlinear-action",
-          "sourceRecordHash": "sha256:b5d167b1f6210002e1652f8c0b6e26232928ad25df0047eb50d691ac9a36d021"
+          "sourceRecordHash": "sha256:83532c21446431dea1cc4989713a3ce267c246c0709d1a759bfeaede87dced8d"
         },
         {
           "id": "l0:omega",
@@ -257,7 +267,7 @@
         },
         {
           "id": "l0:triadic-closure",
-          "sourceRecordHash": "sha256:3eb3dcaa3c4b44845b86ded4e90cf4f201a2e0a164d6cb615f82588fc83e34ba"
+          "sourceRecordHash": "sha256:6c1b945c9f5b5f47f98ff525ed1b3c1082ab6d93c2a5cc4edf7889ef037e08c6"
         },
         {
           "id": "l0:trial-field",
@@ -266,10 +276,10 @@
       ]
     },
     "model": {
-      "manifestHash": "sha256:9d01d6a40bf2f5df7f3d149d1fbd530cdc2a0381e50dc6ee026958bdc9c7fd01",
+      "manifestHash": "sha256:99a012df5a29c3aa4b3a55b70d5121f9bd82748fe03837a307d19da29bd3ba7f",
       "modelId": "causal-emergence",
-      "modelRootHash": "sha256:8fdd0d18ffaf176dd9f548653181cfa3b6ad5bd5be6a9d8a79e9834c6d32cf5d",
-      "modelVersion": "2026.11.08.0"
+      "modelRootHash": "sha256:b9a94310c88735053a7535fe820b554900044d11db898e8a15c4a9ad28827b56",
+      "modelVersion": "2026.12.04.0"
     },
     "parameters": {
       "edgeIds": [
@@ -294,7 +304,8 @@
         "description:quadratic-action-closure-parameter",
         "description:quadratic-action-nonlinear-action",
         "description:sequential-axis-quadratic-action",
-        "description:spatial-axis-quadratic-action"
+        "description:spatial-axis-quadratic-action",
+        "description:triadic-closure-closure-charge"
       ],
       "idleness": "zero",
       "scope": {
@@ -302,6 +313,7 @@
         "nodeIds": [
           "l0:anisotropy",
           "l0:carrier-promotion",
+          "l0:closure-charge",
           "l0:closure-parameter",
           "l0:cohort-selection",
           "l0:compensation",
@@ -975,19 +987,44 @@
             "units": 1
           }
         ]
+      },
+      {
+        "costs": [
+          [
+            1
+          ]
+        ],
+        "distance": 1,
+        "edgeId": "description:triadic-closure-closure-charge",
+        "massDenominator": 1,
+        "source": "l0:triadic-closure",
+        "sourceMeasure": [
+          {
+            "nodeId": "l0:triadic-closure",
+            "units": 1
+          }
+        ],
+        "target": "l0:closure-charge",
+        "targetMeasure": [
+          {
+            "nodeId": "l0:closure-charge",
+            "units": 1
+          }
+        ]
       }
     ],
-    "projectionHash": "sha256:c7e3b1d55673bf4685608a8a43ed09594119aa1ee51cae327db109591b58acc8",
-    "requestHash": "sha256:ffc194b8cea1b8b1146acf590197c8f1a17eecdece4182338cb5e49c9dfef96c",
+    "projectionHash": "sha256:2288770d8bb22666bfdfcc3d0aa545eabf64c763fe5b351e027fa621972a484a",
+    "requestHash": "sha256:9b8a1afa3ca82a06d0b13d46c17d1691d882b7575a835b7f92380e2a659178a9",
     "schemaVersion": "1",
     "scope": {
-      "boundaryEdgeCount": 40,
-      "excludedEdgeCount": 3661,
+      "boundaryEdgeCount": 41,
+      "excludedEdgeCount": 3662,
       "excludedNodeCount": 2509,
       "kind": "induced",
       "nodeIds": [
         "l0:anisotropy",
         "l0:carrier-promotion",
+        "l0:closure-charge",
         "l0:closure-parameter",
         "l0:cohort-selection",
         "l0:compensation",
@@ -1021,10 +1058,10 @@
       "method": "integer-successive-shortest-path-primal-dual-v1",
       "version": "1"
     },
-    "sourceProjectionHash": "sha256:df2020da6644baaafebae5da13c4f0d77d49a4bacab40c38446305c8960ccca3"
+    "sourceProjectionHash": "sha256:570229cd006dedb7d8a8613f12bd229b2bca7413d68219e2066dbfd727e6df7e"
   },
   "response": {
-    "requestHash": "sha256:ffc194b8cea1b8b1146acf590197c8f1a17eecdece4182338cb5e49c9dfef96c",
+    "requestHash": "sha256:9b8a1afa3ca82a06d0b13d46c17d1691d882b7575a835b7f92380e2a659178a9",
     "schemaVersion": "1",
     "solutions": [
       {
@@ -1398,6 +1435,21 @@
           0,
           0
         ]
+      },
+      {
+        "costNumerator": 1,
+        "edgeId": "description:triadic-closure-closure-charge",
+        "flow": [
+          [
+            1
+          ]
+        ],
+        "sourcePotentials": [
+          1
+        ],
+        "targetPotentials": [
+          0
+        ]
       }
     ],
     "solver": {
@@ -1715,18 +1767,32 @@
           "denominator": "1",
           "numerator": "3"
         }
+      },
+      {
+        "curvature": {
+          "denominator": "1",
+          "numerator": "0"
+        },
+        "id": "description:triadic-closure-closure-charge",
+        "sign": "zero",
+        "source": "l0:triadic-closure",
+        "target": "l0:closure-charge",
+        "wasserstein": {
+          "denominator": "1",
+          "numerator": "1"
+        }
       }
     ],
     "summary": {
-      "count": 22,
+      "count": 23,
       "mean": {
-        "denominator": "44",
+        "denominator": "46",
         "numerator": "-57"
       },
       "signs": {
         "negative": 20,
         "positive": 0,
-        "zero": 2
+        "zero": 3
       },
       "sum": {
         "denominator": "2",

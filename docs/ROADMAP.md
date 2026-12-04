@@ -62,7 +62,7 @@ prediction and failure criterion before reading new source outcomes.
 [CETCH issue #32](https://github.com/DenBraun/onto2d/issues/32) covers deeper main/supplement
 failure analysis and a later evidence-backed case page.
 
-The current graph contains 259 arisings and 1085 causes in its outer layer, 441 of the causes supported by primary studies. Its technical layer holds 2537 records and 3683 connections. Overall the graph holds 3355 claims and 865 sources.
+The current graph contains 260 arisings and 1089 causes in its outer layer, 441 of the causes supported by primary studies and 15 Level-0 causes inside a declared model. Its technical layer holds 2538 records and 3685 connections. Overall the graph holds 3373 claims and 876 sources.
 The Level-4 cellular scope has 70 study contexts from 44 publications.
 Model-inferred flux, measured response,
 cell-fate interpretation and cross-system mechanism transfer remain distinct.
@@ -489,7 +489,7 @@ independent domains.
 |---|---|
 | History Matters | Independently review FD001 preparation, then join held-out outcomes under its frozen protocol; resolve LTEE aggregate-count or unit-level eligibility before scoring. [Benchmark](history/BENCHMARK.md) |
 | Source data | Complete current claim validation. [Source policy](architecture/SOURCE_POLICY.md) |
-| Level 0 | Independent numerical comparison and wider justified parameter coverage; collective Phase D and empirical evidence remain open. Current bounded searches retain their negative results. [Case](../cases/level-0-oscillator/README.md) |
+| Level 0 | A stable charged node exists in the declared model in one and in three space dimensions. In one shared field nodes merge; with an added repulsion between densities they keep a preferred size and stay separate, but do not bind. Open: what an ensemble is (a bound state of nodes, which needs an attraction the declared model lacks, or a collective of unbound nodes at a finite density), a repulsion with its own dynamics, independent review and empirical evidence. [Case](../cases/level-0-oscillator/README.md), [charged nodes](../cases/level-0-oscillator/CHARGED_COLLECTIVE.md), [finite range](../cases/level-0-oscillator/FINITE_RANGE.md), [three dimensions](../cases/level-0-oscillator/THREE_DIMENSIONS.md) |
 | Model Pack format | Review manifest-bound lineage and other v2 requirements before changing the format; no v2 runtime is claimed. [Proposal](model-pack-v2/README.md) |
 | Other history cases | Planned SLSA, Software Heritage and lithic studies; Seshat full dependency experiment. These are backlog, not current parallel priorities. [Portfolio](history/PORTFOLIO.md) |
 | Integration | Remote run-store persistence and external evaluators need explicit contracts when selected; local stores and benchmark replay already work |

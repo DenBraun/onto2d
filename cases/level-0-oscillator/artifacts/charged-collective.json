@@ -1,0 +1,907 @@
+{
+  "summary": {
+    "declaredNodeCount": 6,
+    "qualifiedNodeIds": ["stiffer-quartic", "weaker-coupling", "asymmetric-frequencies", "equal-effective-mass", "phase-b-mass-ratios"],
+    "twoNodeStateCount": 14,
+    "persistentTwoNodeStates": [],
+    "evaluatedLargerNodePairCount": 7,
+    "collectives": [],
+    "ownFieldPairCount": 5,
+    "persistentOwnFieldPairs": ["stiffer-quartic", "weaker-coupling", "asymmetric-frequencies", "equal-effective-mass", "phase-b-mass-ratios"]
+  },
+  "nodes": [
+    {
+      "id": "inspected-stable-branch",
+      "control": true,
+      "massSquared": [1, 1, 1],
+      "lambda": 2,
+      "quarticCoefficient": 1.3,
+      "frequencies": [0.4, 0.4, -0.8],
+      "status": "qualified",
+      "failedGates": [],
+      "failedNumericalChecks": [],
+      "energy": 0.593529726,
+      "charge1": 0.594332344,
+      "charge2": 0.594332344,
+      "gamma": 3.650081853,
+      "peakDensity": 0.31416975,
+      "supportRadius90": 2.625,
+      "freeQuantaEnergyRatio": 0.816036407,
+      "negativeDirections": 1,
+      "chargeResponse": [[-0.657769373, -1.080805525], [-1.080805525, -0.657769373]],
+      "chargeResponsePositiveCount": 1,
+      "concavity": 0.575183733039,
+      "departedProbes": 0,
+      "worstExcursion": 1.187151735,
+      "departures": {}
+    },
+    {
+      "id": "inspected-unstable-branch",
+      "control": true,
+      "massSquared": [1, 1, 1],
+      "lambda": 2,
+      "quarticCoefficient": 1.3,
+      "frequencies": [0.49, 0.49, -0.98],
+      "status": "rejected",
+      "failedGates": ["charge-constrained-stability", "unperturbed-persistence", "dynamic-bank"],
+      "failedNumericalChecks": [],
+      "energy": 0.546365262,
+      "charge1": 0.535209589,
+      "charge2": 0.535209589,
+      "gamma": 1.554303164,
+      "peakDensity": 0.100897243,
+      "supportRadius90": 4.375,
+      "freeQuantaEnergyRatio": 0.953690697,
+      "negativeDirections": 1,
+      "chargeResponse": [[2.824630705, 2.707185807], [2.707185807, 2.824630705]],
+      "chargeResponsePositiveCount": 0,
+      "concavity": null,
+      "departedProbes": 7,
+      "worstExcursion": 2.015309027,
+      "departures": {
+        "unperturbed-control": 104,
+        "real-amplitude-up": 24.6,
+        "real-amplitude-down": 24,
+        "complex-common-phase": 46.8,
+        "complex-relative-phase": 91.2,
+        "real-off-center": 48.4,
+        "complex-dipole-packet": 55
+      }
+    },
+    {
+      "id": "stiffer-quartic",
+      "control": false,
+      "massSquared": [1, 1, 1],
+      "lambda": 2,
+      "quarticCoefficient": 1.6,
+      "frequencies": [0.4, 0.4, -0.8],
+      "status": "qualified",
+      "failedGates": [],
+      "failedNumericalChecks": [],
+      "energy": 0.847810311,
+      "charge1": 0.876547754,
+      "charge2": 0.876547754,
+      "gamma": 5.557671769,
+      "peakDensity": 0.419857845,
+      "supportRadius90": 2.875,
+      "freeQuantaEnergyRatio": 0.780858644,
+      "negativeDirections": 1,
+      "chargeResponse": [[-3.446135672, -4.094369355], [-4.094369355, -3.446135672]],
+      "chargeResponsePositiveCount": 1,
+      "concavity": 0.132617112039,
+      "departedProbes": 0,
+      "worstExcursion": 1.072786899,
+      "departures": {}
+    },
+    {
+      "id": "weaker-coupling",
+      "control": false,
+      "massSquared": [1, 1, 1],
+      "lambda": 1.8,
+      "quarticCoefficient": 1.1,
+      "frequencies": [0.42, 0.42, -0.84],
+      "status": "qualified",
+      "failedGates": [],
+      "failedNumericalChecks": [],
+      "energy": 0.729447164,
+      "charge1": 0.724475386,
+      "charge2": 0.724475386,
+      "gamma": 4.049932003,
+      "peakDensity": 0.337030689,
+      "supportRadius90": 2.75,
+      "freeQuantaEnergyRatio": 0.836007464,
+      "negativeDirections": 1,
+      "chargeResponse": [[-0.967091505, -1.42920427], [-1.42920427, -0.967091505]],
+      "chargeResponsePositiveCount": 1,
+      "concavity": 0.417310755389,
+      "departedProbes": 0,
+      "worstExcursion": 1.205614704,
+      "departures": {}
+    },
+    {
+      "id": "asymmetric-frequencies",
+      "control": false,
+      "massSquared": [1, 1, 1],
+      "lambda": 2,
+      "quarticCoefficient": 1.3,
+      "frequencies": [0.34, 0.46, -0.8],
+      "status": "qualified",
+      "failedGates": [],
+      "failedNumericalChecks": [],
+      "energy": 0.590043824,
+      "charge1": 0.562919233,
+      "charge2": 0.613269855,
+      "gamma": 3.61030474,
+      "peakDensity": 0.310518788,
+      "supportRadius90": 2.625,
+      "freeQuantaEnergyRatio": 0.818761371,
+      "negativeDirections": 1,
+      "chargeResponse": [[-0.447686483, -1.06729421], [-1.06728586, -0.861381124]],
+      "chargeResponsePositiveCount": 1,
+      "concavity": 0.574157225642,
+      "departedProbes": 0,
+      "worstExcursion": 1.181559146,
+      "departures": {}
+    },
+    {
+      "id": "equal-effective-mass",
+      "control": false,
+      "massSquared": [1, 1, 1.48],
+      "lambda": 2,
+      "quarticCoefficient": 1.3,
+      "frequencies": [0.4, 0.4, -0.8],
+      "status": "qualified",
+      "failedGates": [],
+      "failedNumericalChecks": [],
+      "energy": 1.216570403,
+      "charge1": 1.15686315,
+      "charge2": 1.15686315,
+      "gamma": 8.676473627,
+      "peakDensity": 0.726463995,
+      "supportRadius90": 2.625,
+      "freeQuantaEnergyRatio": 0.711653344,
+      "negativeDirections": 1,
+      "chargeResponse": [[-3.954123949, -5.125554551], [-5.125554551, -3.954123949]],
+      "chargeResponsePositiveCount": 1,
+      "concavity": 0.110136058232,
+      "departedProbes": 0,
+      "worstExcursion": 1.059615144,
+      "departures": {}
+    },
+    {
+      "id": "phase-b-mass-ratios",
+      "control": false,
+      "massSquared": [1, 0.6, 3.2],
+      "lambda": 2,
+      "quarticCoefficient": 2.5,
+      "frequencies": [0.9, 0.65, -1.55],
+      "status": "qualified",
+      "failedGates": [],
+      "failedNumericalChecks": [],
+      "energy": 0.444635823,
+      "charge1": 0.292742105,
+      "charge2": 0.248094535,
+      "gamma": 1.370908334,
+      "peakDensity": 0.080564702,
+      "supportRadius90": 4,
+      "freeQuantaEnergyRatio": 0.913897588,
+      "negativeDirections": 1,
+      "chargeResponse": [[-3.048953626, -3.567272334], [-3.567600989, -2.200547329]],
+      "chargeResponsePositiveCount": 1,
+      "concavity": 0.160841016715,
+      "departedProbes": 0,
+      "worstExcursion": 1.047875877,
+      "departures": {}
+    },
+    {
+      "id": "near-threshold",
+      "control": false,
+      "massSquared": [1, 1, 1],
+      "lambda": 2,
+      "quarticCoefficient": 1.6,
+      "frequencies": [0.48, 0.48, -0.96],
+      "status": "rejected",
+      "failedGates": ["dynamic-bank"],
+      "failedNumericalChecks": [],
+      "energy": 0.588009278,
+      "charge1": 0.573893521,
+      "charge2": 0.573893521,
+      "gamma": 2.084656561,
+      "peakDensity": 0.14268941,
+      "supportRadius90": 3.75,
+      "freeQuantaEnergyRatio": 0.922309878,
+      "negativeDirections": 1,
+      "chargeResponse": [[0.033966581, -0.160540169], [-0.160540169, 0.033966581]],
+      "chargeResponsePositiveCount": 1,
+      "concavity": 7.90054241016,
+      "departedProbes": 3,
+      "worstExcursion": 2.00916888,
+      "departures": { "real-amplitude-down": 32.8, "complex-common-phase": 130.2, "complex-dipole-packet": 179 }
+    }
+  ],
+  "pairs": [
+    {
+      "node": "inspected-stable-branch",
+      "control": true,
+      "failedNumericalChecks": [],
+      "interaction": [
+        { "configuration": "in_phase", "predictedDisplacement": -0.764734076, "measuredDisplacement": -1.072517135, "ratio": 1.40247070015, "agrees": true },
+        { "configuration": "mixed", "predictedDisplacement": -0.011386657, "measuredDisplacement": -0.078923562, "ratio": null, "agrees": null },
+        { "configuration": "locked_one", "predictedDisplacement": 0.443903467, "measuredDisplacement": 0.44843173, "ratio": 1.01020100841, "agrees": true },
+        { "configuration": "locked_two", "predictedDisplacement": 0.443903467, "measuredDisplacement": 0.44843173, "ratio": 1.01020100841, "agrees": true }
+      ],
+      "states": [
+        {
+          "slot": "free_mixed",
+          "status": "departs",
+          "separation": 9.805455463,
+          "departureCount": 5,
+          "earliestDepartureTime": 19,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        { "slot": "free_locked_one", "status": "no-stationary-state" },
+        { "slot": "free_locked_two", "status": "no-stationary-state" },
+        {
+          "slot": "boxed_locked_one",
+          "status": "departs",
+          "separation": 13.826209713,
+          "departureCount": 1,
+          "earliestDepartureTime": 73,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        {
+          "slot": "boxed_locked_two",
+          "status": "departs",
+          "separation": 13.826209713,
+          "departureCount": 1,
+          "earliestDepartureTime": 73,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        }
+      ]
+    },
+    {
+      "node": "stiffer-quartic",
+      "control": false,
+      "failedNumericalChecks": [],
+      "interaction": [
+        { "configuration": "in_phase", "predictedDisplacement": -0.623725444, "measuredDisplacement": -0.90259226, "ratio": 1.44709866927, "agrees": true },
+        { "configuration": "mixed", "predictedDisplacement": 0.021924041, "measuredDisplacement": -0.05931112, "ratio": null, "agrees": null },
+        { "configuration": "locked_one", "predictedDisplacement": 0.364967871, "measuredDisplacement": 0.372024099, "ratio": 1.01933383336, "agrees": true },
+        { "configuration": "locked_two", "predictedDisplacement": 0.364967871, "measuredDisplacement": 0.372024099, "ratio": 1.01933383336, "agrees": true }
+      ],
+      "states": [
+        {
+          "slot": "free_mixed",
+          "status": "departs",
+          "separation": 11.122756258,
+          "departureCount": 3,
+          "earliestDepartureTime": 36.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        { "slot": "free_locked_one", "status": "no-stationary-state" },
+        { "slot": "free_locked_two", "status": "no-stationary-state" },
+        {
+          "slot": "boxed_locked_one",
+          "status": "departs",
+          "separation": 15.848597852,
+          "departureCount": 1,
+          "earliestDepartureTime": 157.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        {
+          "slot": "boxed_locked_two",
+          "status": "departs",
+          "separation": 15.848597852,
+          "departureCount": 1,
+          "earliestDepartureTime": 157.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        }
+      ]
+    },
+    {
+      "node": "weaker-coupling",
+      "control": false,
+      "failedNumericalChecks": [],
+      "interaction": [
+        { "configuration": "in_phase", "predictedDisplacement": -0.584461816, "measuredDisplacement": -0.784378414, "ratio": 1.34205245326, "agrees": true },
+        { "configuration": "mixed", "predictedDisplacement": -0.058335865, "measuredDisplacement": -0.136840184, "ratio": null, "agrees": null },
+        { "configuration": "locked_one", "predictedDisplacement": 0.378256253, "measuredDisplacement": 0.39344095, "ratio": 1.04014394178, "agrees": true },
+        { "configuration": "locked_two", "predictedDisplacement": 0.378256253, "measuredDisplacement": 0.39344095, "ratio": 1.04014394178, "agrees": true }
+      ],
+      "states": [
+        {
+          "slot": "free_mixed",
+          "status": "departs",
+          "separation": 9.592865825,
+          "departureCount": 5,
+          "earliestDepartureTime": 17.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        { "slot": "free_locked_one", "status": "no-stationary-state" },
+        { "slot": "free_locked_two", "status": "no-stationary-state" },
+        {
+          "slot": "boxed_locked_one",
+          "status": "departs",
+          "separation": 13.85134495,
+          "departureCount": 1,
+          "earliestDepartureTime": 59,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        {
+          "slot": "boxed_locked_two",
+          "status": "departs",
+          "separation": 13.85134495,
+          "departureCount": 1,
+          "earliestDepartureTime": 59,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        }
+      ]
+    },
+    {
+      "node": "asymmetric-frequencies",
+      "control": false,
+      "failedNumericalChecks": [],
+      "interaction": [
+        { "configuration": "in_phase", "predictedDisplacement": -0.764937845, "measuredDisplacement": -1.071710568, "ratio": 1.40104267949, "agrees": true },
+        { "configuration": "mixed", "predictedDisplacement": -0.008009967, "measuredDisplacement": -0.074343356, "ratio": null, "agrees": null },
+        { "configuration": "locked_one", "predictedDisplacement": 0.423050377, "measuredDisplacement": 0.42046228, "ratio": 0.993882295961, "agrees": true },
+        { "configuration": "locked_two", "predictedDisplacement": 0.460405221, "measuredDisplacement": 0.474933143, "ratio": 1.03155464217, "agrees": true }
+      ],
+      "states": [
+        {
+          "slot": "free_mixed",
+          "status": "departs",
+          "separation": 9.841256387,
+          "departureCount": 5,
+          "earliestDepartureTime": 18.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        { "slot": "free_locked_one", "status": "no-stationary-state" },
+        { "slot": "free_locked_two", "status": "no-stationary-state" },
+        {
+          "slot": "boxed_locked_one",
+          "status": "departs",
+          "separation": 13.78884213,
+          "departureCount": 1,
+          "earliestDepartureTime": 75.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        {
+          "slot": "boxed_locked_two",
+          "status": "departs",
+          "separation": 13.853141293,
+          "departureCount": 1,
+          "earliestDepartureTime": 73,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        }
+      ]
+    },
+    {
+      "node": "equal-effective-mass",
+      "control": false,
+      "failedNumericalChecks": [],
+      "interaction": [
+        { "configuration": "in_phase", "predictedDisplacement": -0.745771356, "measuredDisplacement": -1.078968246, "ratio": 1.44678156022, "agrees": true },
+        { "configuration": "mixed", "predictedDisplacement": 0.266841098, "measuredDisplacement": 0.219552346, "ratio": 0.822783100675, "agrees": true },
+        { "configuration": "locked_one", "predictedDisplacement": 0.266841098, "measuredDisplacement": 0.236750743, "ratio": 0.887234930355, "agrees": true },
+        { "configuration": "locked_two", "predictedDisplacement": 0.266841098, "measuredDisplacement": 0.236750743, "ratio": 0.887234930355, "agrees": true }
+      ],
+      "states": [
+        { "slot": "free_mixed", "status": "no-stationary-state" },
+        { "slot": "free_locked_one", "status": "no-stationary-state" },
+        { "slot": "free_locked_two", "status": "no-stationary-state" },
+        {
+          "slot": "boxed_locked_one",
+          "status": "departs",
+          "separation": 13.430077471,
+          "departureCount": 1,
+          "earliestDepartureTime": 144.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        {
+          "slot": "boxed_locked_two",
+          "status": "departs",
+          "separation": 13.430077471,
+          "departureCount": 1,
+          "earliestDepartureTime": 144.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        }
+      ]
+    },
+    {
+      "node": "phase-b-mass-ratios",
+      "control": false,
+      "failedNumericalChecks": [],
+      "interaction": [
+        { "configuration": "in_phase", "predictedDisplacement": -0.106692311, "measuredDisplacement": -0.096886199, "ratio": 0.908089796649, "agrees": true },
+        { "configuration": "mixed", "predictedDisplacement": 0.086863475, "measuredDisplacement": 0.066702686, "ratio": null, "agrees": null },
+        { "configuration": "locked_one", "predictedDisplacement": 0.015377846, "measuredDisplacement": 0.028909589, "ratio": null, "agrees": null },
+        { "configuration": "locked_two", "predictedDisplacement": 0.021778146, "measuredDisplacement": 0.012195067, "ratio": null, "agrees": null }
+      ],
+      "states": [
+        { "slot": "free_mixed", "status": "no-stationary-state" },
+        {
+          "slot": "free_locked_one",
+          "status": "departs",
+          "separation": 19.626390804,
+          "departureCount": 1,
+          "earliestDepartureTime": 294.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        { "slot": "free_locked_two", "status": "no-stationary-state" },
+        {
+          "slot": "boxed_locked_one",
+          "status": "departs",
+          "separation": 18.151821661,
+          "departureCount": 3,
+          "earliestDepartureTime": 200.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        {
+          "slot": "boxed_locked_two",
+          "status": "departs",
+          "separation": 19.515669712,
+          "departureCount": 1,
+          "earliestDepartureTime": 253,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        }
+      ]
+    }
+  ],
+  "fusion": [
+    {
+      "node": "inspected-stable-branch",
+      "control": true,
+      "failedNumericalChecks": [],
+      "largeNode": "qualified",
+      "chargedSolverAgreement": "agrees",
+      "largeFrequency": 0.226773845,
+      "releaseFraction": 0.21372991,
+      "mergeTime": 19,
+      "minimumLumpShare": 0.895606051,
+      "refinedMinimumLumpShare": 0.893050693,
+      "concavity": { "node": 0.575183733039, "large": 0.0686844682463, "ratio": 0.119413092376 },
+      "freeQuantaEnergyRatio": { "node": 0.816036407, "large": 0.597284355 },
+      "boundModes": { "node": 0, "large": 3 },
+      "mixedPairPhaseDeparture": { "node": 39, "large": -1 }
+    },
+    {
+      "node": "stiffer-quartic",
+      "control": false,
+      "failedNumericalChecks": [],
+      "largeNode": "qualified",
+      "chargedSolverAgreement": "agrees",
+      "largeFrequency": 0.358969242,
+      "releaseFraction": 0.115843303,
+      "mergeTime": 22,
+      "minimumLumpShare": 0.765350939,
+      "refinedMinimumLumpShare": 0.766154231,
+      "concavity": { "node": 0.132617112039, "large": 0.0102888999872, "ratio": 0.0775835020761 },
+      "freeQuantaEnergyRatio": { "node": 0.780858644, "large": 0.669020132 },
+      "boundModes": { "node": 1, "large": 2 },
+      "mixedPairPhaseDeparture": { "node": 63.5, "large": 170 }
+    },
+    {
+      "node": "weaker-coupling",
+      "control": false,
+      "failedNumericalChecks": [],
+      "largeNode": "qualified",
+      "chargedSolverAgreement": "agrees",
+      "largeFrequency": 0.273286376,
+      "releaseFraction": 0.176886751,
+      "mergeTime": 23,
+      "minimumLumpShare": 0.870853209,
+      "refinedMinimumLumpShare": 0.871166089,
+      "concavity": { "node": 0.417310755389, "large": 0.062158205153, "ratio": 0.14894944439 },
+      "freeQuantaEnergyRatio": { "node": 0.836007464, "large": 0.635836784 },
+      "boundModes": { "node": 0, "large": 3 },
+      "mixedPairPhaseDeparture": { "node": 33.5, "large": 585.5 }
+    },
+    {
+      "node": "equal-effective-mass",
+      "control": false,
+      "failedNumericalChecks": [],
+      "largeNode": "qualified",
+      "chargedSolverAgreement": "agrees",
+      "largeFrequency": 0.35596769,
+      "releaseFraction": 0.148903329,
+      "mergeTime": 19,
+      "minimumLumpShare": 0.786635096,
+      "refinedMinimumLumpShare": 0.782747575,
+      "concavity": { "node": 0.110136058232, "large": 0.00776087856172, "ratio": 0.0704662822177 },
+      "freeQuantaEnergyRatio": { "node": 0.711653344, "large": 0.602125982 },
+      "boundModes": { "node": 3, "large": 5 },
+      "mixedPairPhaseDeparture": { "node": null, "large": null }
+    }
+  ],
+  "ladder": [
+    {
+      "node": "inspected-stable-branch",
+      "control": true,
+      "largestQualifiedMultiple": 4,
+      "concavityRatios": { "fourOverTwo": 0.014068113835, "sixOverThree": 0.00301434164422 },
+      "steps": [
+        {
+          "multiple": 2,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 1, "phase": 2 },
+          "failedNumericalChecks": [],
+          "frequency": 0.226773845118,
+          "energy": 0.933349343,
+          "releaseFraction": 0.213729909,
+          "concavity": 0.0688165738232,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.575251935,
+          "pair": "persists-unbound",
+          "pairSeparation": 18.497198764,
+          "bindingFraction": -3.88068837e-7,
+          "earliestDepartureTime": -1,
+          "earliestDepartureProbe": null
+        },
+        {
+          "multiple": 3,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 1, "phase": 4 },
+          "failedNumericalChecks": [],
+          "frequency": 0.211393762638,
+          "energy": 1.190520363,
+          "releaseFraction": 0.331389644,
+          "concavity": 0.00702098664813,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.356735026,
+          "pair": "persists-unbound",
+          "pairSeparation": 22.059215781,
+          "bindingFraction": -6.815908e-8,
+          "earliestDepartureTime": -1,
+          "earliestDepartureProbe": null
+        },
+        {
+          "multiple": 4,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 1, "phase": 6 },
+          "failedNumericalChecks": [],
+          "frequency": 0.209596149311,
+          "energy": 1.440395851,
+          "releaseFraction": 0.393292455,
+          "concavity": 0.00096811939428,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.265158708,
+          "pair": "persists-unbound",
+          "pairSeparation": 24.273800953,
+          "bindingFraction": -4.6344819e-8,
+          "earliestDepartureTime": -1,
+          "earliestDepartureProbe": null
+        },
+        {
+          "multiple": 6,
+          "node": "marginal",
+          "failedGates": ["charge-constrained-stability"],
+          "boundModes": { "real": 0, "phase": 8 },
+          "failedNumericalChecks": [],
+          "frequency": 0.209302859277,
+          "energy": 1.938144394,
+          "releaseFraction": 0.455757561,
+          "concavity": 0.000021163652437,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.176464711,
+          "pair": "not-evaluated",
+          "pairSeparation": null,
+          "bindingFraction": null,
+          "earliestDepartureTime": null,
+          "earliestDepartureProbe": null
+        }
+      ]
+    },
+    {
+      "node": "stiffer-quartic",
+      "control": false,
+      "largestQualifiedMultiple": 3,
+      "concavityRatios": { "fourOverTwo": 0.0120122248184, "sixOverThree": 0.00145419713597 },
+      "steps": [
+        {
+          "multiple": 2,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 0, "phase": 2 },
+          "failedNumericalChecks": [],
+          "frequency": 0.358969242175,
+          "energy": 1.499194331,
+          "releaseFraction": 0.115843302,
+          "concavity": 0.0106331373971,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.64073658,
+          "pair": "departs",
+          "pairSeparation": 14.546621175,
+          "bindingFraction": -0.000144715734057,
+          "earliestDepartureTime": 169.5,
+          "earliestDepartureProbe": "relative_phase_one"
+        },
+        {
+          "multiple": 3,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 0, "phase": 4 },
+          "failedNumericalChecks": [],
+          "frequency": 0.355297676704,
+          "energy": 2.12416662,
+          "releaseFraction": 0.164842028,
+          "concavity": 0.00112617581172,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.418856282,
+          "pair": "departs",
+          "pairSeparation": 17.204332578,
+          "bindingFraction": -0.0000923437661,
+          "earliestDepartureTime": 228,
+          "earliestDepartureProbe": "relative_phase_one"
+        },
+        {
+          "multiple": 4,
+          "node": "marginal",
+          "failedGates": ["charge-constrained-stability"],
+          "boundModes": { "real": 0, "phase": 4 },
+          "failedNumericalChecks": [],
+          "frequency": 0.354896326641,
+          "energy": 2.746566983,
+          "releaseFraction": 0.190099794,
+          "concavity": 0.000127727636939,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.312620586,
+          "pair": "not-evaluated",
+          "pairSeparation": null,
+          "bindingFraction": null,
+          "earliestDepartureTime": null,
+          "earliestDepartureProbe": null
+        },
+        {
+          "multiple": 6,
+          "node": "unavailable",
+          "failedGates": [],
+          "boundModes": null,
+          "failedNumericalChecks": [],
+          "frequency": 0.35484524777,
+          "energy": 3.990761199,
+          "releaseFraction": 0.21547679,
+          "concavity": 0.00000163768164,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.207646603,
+          "pair": "not-evaluated",
+          "pairSeparation": null,
+          "bindingFraction": null,
+          "earliestDepartureTime": null,
+          "earliestDepartureProbe": null
+        }
+      ]
+    },
+    {
+      "node": "weaker-coupling",
+      "control": false,
+      "largestQualifiedMultiple": 4,
+      "concavityRatios": { "fourOverTwo": 0.0238284855501, "sixOverThree": 0.00609793787508 },
+      "steps": [
+        {
+          "multiple": 2,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 1, "phase": 2 },
+          "failedNumericalChecks": [],
+          "frequency": 0.27328637582,
+          "energy": 1.20083525,
+          "releaseFraction": 0.176886752,
+          "concavity": 0.0622277570784,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.573086021,
+          "pair": "departs",
+          "pairSeparation": 15.358519967,
+          "bindingFraction": -0.000008952784591,
+          "earliestDepartureTime": 516.5,
+          "earliestDepartureProbe": "antisymmetric_amplitude"
+        },
+        {
+          "multiple": 3,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 1, "phase": 4 },
+          "failedNumericalChecks": [],
+          "frequency": 0.254268130869,
+          "energy": 1.578710772,
+          "releaseFraction": 0.278581164,
+          "concavity": 0.00854573059049,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.353499308,
+          "pair": "departs",
+          "pairSeparation": 18.284314896,
+          "bindingFraction": -0.000002235293741,
+          "earliestDepartureTime": 1162.5,
+          "earliestDepartureProbe": "relative_phase_one"
+        },
+        {
+          "multiple": 4,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 0, "phase": 4 },
+          "failedNumericalChecks": [],
+          "frequency": 0.251375241322,
+          "energy": 1.944452923,
+          "releaseFraction": 0.333586784,
+          "concavity": 0.00148279321036,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.26178742,
+          "pair": "departs",
+          "pairSeparation": 20.278143708,
+          "bindingFraction": -0.00000150184601,
+          "earliestDepartureTime": 1449,
+          "earliestDepartureProbe": "relative_phase_one"
+        },
+        {
+          "multiple": 6,
+          "node": "marginal",
+          "failedGates": ["charge-constrained-stability"],
+          "boundModes": { "real": 0, "phase": 6 },
+          "failedNumericalChecks": [],
+          "frequency": 0.250759677428,
+          "energy": 2.671597126,
+          "releaseFraction": 0.389584044,
+          "concavity": 0.000052111334238,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.173940477,
+          "pair": "not-evaluated",
+          "pairSeparation": null,
+          "bindingFraction": null,
+          "earliestDepartureTime": null,
+          "earliestDepartureProbe": null
+        }
+      ]
+    },
+    {
+      "node": "equal-effective-mass",
+      "control": false,
+      "largestQualifiedMultiple": 3,
+      "concavityRatios": { "fourOverTwo": 0.00980857478822, "sixOverThree": null },
+      "steps": [
+        {
+          "multiple": 2,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 1, "phase": 4 },
+          "failedNumericalChecks": [],
+          "frequency": 0.355967690394,
+          "energy": 2.07083804,
+          "releaseFraction": 0.148903329,
+          "concavity": 0.00804650372792,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.395149066,
+          "pair": "no-stationary-state",
+          "pairSeparation": null,
+          "bindingFraction": null,
+          "earliestDepartureTime": null,
+          "earliestDepartureProbe": null
+        },
+        {
+          "multiple": 3,
+          "node": "qualified",
+          "failedGates": [],
+          "boundModes": { "real": 1, "phase": 5 },
+          "failedNumericalChecks": [],
+          "frequency": 0.352418787674,
+          "energy": 2.888865475,
+          "releaseFraction": 0.20846738,
+          "concavity": 0.000770557865506,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.264400543,
+          "pair": "no-stationary-state",
+          "pairSeparation": null,
+          "bindingFraction": null,
+          "earliestDepartureTime": null,
+          "earliestDepartureProbe": null
+        },
+        {
+          "multiple": 4,
+          "node": "marginal",
+          "failedGates": ["charge-constrained-stability"],
+          "boundModes": { "real": 2, "phase": 6 },
+          "failedNumericalChecks": [],
+          "frequency": 0.352068224296,
+          "energy": 3.70371836,
+          "releaseFraction": 0.238901762,
+          "concavity": 0.000078924733599,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.199467665,
+          "pair": "not-evaluated",
+          "pairSeparation": null,
+          "bindingFraction": null,
+          "earliestDepartureTime": null,
+          "earliestDepartureProbe": null
+        },
+        {
+          "multiple": 6,
+          "node": "unavailable",
+          "failedGates": [],
+          "boundModes": { "real": 2, "phase": 8 },
+          "failedNumericalChecks": ["solver-agreement"],
+          "frequency": 0.352028366218,
+          "energy": 5.332751622,
+          "releaseFraction": 0.269428276,
+          "concavity": 8.1668835e-7,
+          "concavityResolution": "resolved",
+          "positiveResponseEigenvalue": 0.133884933,
+          "pair": "not-evaluated",
+          "pairSeparation": null,
+          "bindingFraction": null,
+          "earliestDepartureTime": null,
+          "earliestDepartureProbe": null
+        }
+      ]
+    }
+  ],
+  "ownField": [
+    {
+      "node": "inspected-stable-branch",
+      "control": true,
+      "sharedFieldBoxed": [
+        { "slot": "boxed_locked_one", "status": "departs", "separation": 13.826209713, "earliestDepartureTime": 73 },
+        { "slot": "boxed_locked_two", "status": "departs", "separation": 13.826209713, "earliestDepartureTime": 73 }
+      ],
+      "status": "persistent",
+      "separation": 10.799752071,
+      "largestChargeTransfer": 0.005440494
+    },
+    {
+      "node": "stiffer-quartic",
+      "control": false,
+      "sharedFieldBoxed": [
+        { "slot": "boxed_locked_one", "status": "departs", "separation": 15.848597852, "earliestDepartureTime": 157.5 },
+        { "slot": "boxed_locked_two", "status": "departs", "separation": 15.848597852, "earliestDepartureTime": 157.5 }
+      ],
+      "status": "persistent",
+      "separation": 12.696767462,
+      "largestChargeTransfer": 0.000365889
+    },
+    {
+      "node": "weaker-coupling",
+      "control": false,
+      "sharedFieldBoxed": [
+        { "slot": "boxed_locked_one", "status": "departs", "separation": 13.85134495, "earliestDepartureTime": 59 },
+        { "slot": "boxed_locked_two", "status": "departs", "separation": 13.85134495, "earliestDepartureTime": 59 }
+      ],
+      "status": "persistent",
+      "separation": 10.809970828,
+      "largestChargeTransfer": 0.008007774
+    },
+    {
+      "node": "asymmetric-frequencies",
+      "control": false,
+      "sharedFieldBoxed": [
+        { "slot": "boxed_locked_one", "status": "departs", "separation": 13.78884213, "earliestDepartureTime": 75.5 },
+        { "slot": "boxed_locked_two", "status": "departs", "separation": 13.853141293, "earliestDepartureTime": 73 }
+      ],
+      "status": "persistent",
+      "separation": 10.795786453,
+      "largestChargeTransfer": 0.005174869
+    },
+    {
+      "node": "equal-effective-mass",
+      "control": false,
+      "sharedFieldBoxed": [
+        { "slot": "boxed_locked_one", "status": "departs", "separation": 13.430077471, "earliestDepartureTime": 144.5 },
+        { "slot": "boxed_locked_two", "status": "departs", "separation": 13.430077471, "earliestDepartureTime": 144.5 }
+      ],
+      "status": "persistent",
+      "separation": 11.194587265,
+      "largestChargeTransfer": 0.000347797
+    },
+    {
+      "node": "phase-b-mass-ratios",
+      "control": false,
+      "sharedFieldBoxed": [
+        { "slot": "boxed_locked_one", "status": "departs", "separation": 18.151821661, "earliestDepartureTime": 200.5 },
+        { "slot": "boxed_locked_two", "status": "departs", "separation": 19.515669712, "earliestDepartureTime": 253 }
+      ],
+      "status": "persistent",
+      "separation": 17.027990036,
+      "largestChargeTransfer": 0.000186266
+    }
+  ]
+}

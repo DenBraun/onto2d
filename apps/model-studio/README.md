@@ -38,7 +38,7 @@ does not branch on a model ID. Version comparison remains distinct from model
 selection and requires reviewed lineage.
 
 With no model in the URL, or one that is not published here, the Studio selects
-`causal-emergence@2026.11.08.0`, the current canonical model, and nothing else
+`causal-emergence@2026.12.04.0`, the current canonical model, and nothing else
 in the address carries over. A link that named another model says so above the
 view. A release whose
 presentation metadata declares an arising table opens as an ontology of the

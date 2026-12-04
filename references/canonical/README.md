@@ -10,18 +10,19 @@ A mathematical definition, an observation, an intervention and a hypothesis
 have separate roles. Published results are not independent reproductions.
 
 The outer layer is the [arising model](../../docs/architecture/ARISING_MODEL.md): the
-259 arisings of the author's catalogue, on levels 0-7, joined by 1085 causes. 441
-causes are supported by primary studies of the cause evidence ledger; the others
-remain author hypotheses until evidence supports them. The
+260 arisings of the author's catalogue, on levels 0-7, joined by 1089 causes. 441
+causes are supported by primary studies of the cause evidence ledger, and 15
+Level-0 causes hold inside a declared model; the others remain author hypotheses
+until evidence supports them. The
 [vocabulary](arising-vocabulary.json) and the [catalogue](arising-catalogue.json)
 are bound author sources. Every technical record below belongs to the subgraph of
 exactly one arising on its own level.
 
-The technical layer contains 2537 records and 3683 connections. The graph holds
-3355 claims, 441 of them cause evidence, and 865 sources. Of the connections, 194
+The technical layer contains 2538 records and 3685 connections. The graph holds
+3385 claims, 461 of them cause evidence, and 885 sources. Of the connections, 194
 are [reviewed bridges](BRIDGES.md) that join evidence
 islands inside a level and across levels, including Level 0 and Level 1. With them the
-graph forms two weakly connected components: one with 2531 records on all eight levels
+graph forms two weakly connected components: one with 2532 records on all eight levels
 and a six-record redox-reporter island for which no supported bridge was found.
 Bridges state shared definitions, measurement principles, interpretation boundaries
 and topic scopes; they establish no construction, causation or level order.

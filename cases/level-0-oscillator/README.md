@@ -30,6 +30,21 @@ npm run case:level-0:expanded
 
 The non-mutating verification command is the normal review path.
 
+The charged-node and collective study recomputes in a few minutes and is
+compared within a tolerance, not byte for byte:
+
+```sh
+npm run case:level-0:charged-collective:verify
+npm run case:level-0:finite-range:verify
+npm run case:level-0:three-dimensions:verify
+```
+
+The first is [`CHARGED_COLLECTIVE.md`](CHARGED_COLLECTIVE.md); the second adds a
+repulsion of finite range to the same nodes,
+[`FINITE_RANGE.md`](FINITE_RANGE.md); the third repeats both in three space
+dimensions, [`THREE_DIMENSIONS.md`](THREE_DIMENSIONS.md), and records the
+scenes that the site plays (`npm run case:level-0:three-dimensions:animation`).
+
 The default `case:level-0` command runs the integrated gated pipeline. Its
 human-readable conclusion is in
 [`LEVEL_ZERO_VALIDATION_V3.md`](LEVEL_ZERO_VALIDATION_V3.md). Frozen v1 and v2
@@ -38,8 +53,8 @@ pipelines remain available as `npm run case:level-0:v1:verify` and
 [`LEVEL_ZERO_VALIDATION.md`](LEVEL_ZERO_VALIDATION.md) and
 [`LEVEL_ZERO_VALIDATION_V2.md`](LEVEL_ZERO_VALIDATION_V2.md).
 
-For the interactive evidence view, open
-[`Level-0 Numerical Validation`](../../apps/level-zero-validation).
+The site presents the cases on one page,
+[`Level 0: numerical cases`](../../apps/level-zero-validation).
 
 The external handoff and independent derivations are listed in
 [`REVIEW.md`](REVIEW.md). Review remains pending and is not implied by passing
@@ -126,6 +141,13 @@ four-direction complex perturbation bank. All eligible branches are localized
 and non-trivial, but none passes the real-amplitude or complex-phase Hessian
 gate. The integrated v3 disposition therefore remains negative inside the
 portable expanded declared model.
+
+The follow-up in [`CHARGED_COLLECTIVE.md`](CHARGED_COLLECTIVE.md) replaces the
+static envelopes with rotating-phase nodes that carry two conserved charges.
+Five of six declared nodes are stable. No two-node state persists in one
+shared field: the concave node energy drives charge from the smaller node to
+the larger one, and two nodes merge. With one field triplet per node the
+pairs persist. Level 0 is not completed by this study.
 
 ## Interpretation boundary
 

@@ -2351,10 +2351,21 @@
             "denominator": "1",
             "numerator": "3"
           }
+        },
+        {
+          "curvature": {
+            "denominator": "1",
+            "numerator": "0"
+          },
+          "id": "description:triadic-closure-closure-charge",
+          "wasserstein": {
+            "denominator": "1",
+            "numerator": "1"
+          }
         }
       ],
       "id": "causal-emergence-level-zero-definitions-zero",
-      "requestHash": "sha256:ffc194b8cea1b8b1146acf590197c8f1a17eecdece4182338cb5e49c9dfef96c"
+      "requestHash": "sha256:9b8a1afa3ca82a06d0b13d46c17d1691d882b7575a835b7f92380e2a659178a9"
     },
     {
       "edges": [
@@ -2599,10 +2610,21 @@
             "denominator": "1",
             "numerator": "2"
           }
+        },
+        {
+          "curvature": {
+            "denominator": "1",
+            "numerator": "0"
+          },
+          "id": "description:triadic-closure-closure-charge",
+          "wasserstein": {
+            "denominator": "1",
+            "numerator": "1"
+          }
         }
       ],
       "id": "causal-emergence-level-zero-definitions-half",
-      "requestHash": "sha256:fba61ddeeeed4744e3cc83b499fe5b26544056a062a5a3cf281c2bc7bb1c2b18"
+      "requestHash": "sha256:de73605929714a6f5129fe32a7bde6aebb197010381fd6e59371d1c062b260e3"
     },
     {
       "edges": [
@@ -2641,13 +2663,13 @@
         },
         {
           "curvature": {
-            "denominator": "5",
-            "numerator": "-9"
+            "denominator": "6",
+            "numerator": "-11"
           },
           "id": "R-object->l0:crt-node",
           "wasserstein": {
-            "denominator": "5",
-            "numerator": "14"
+            "denominator": "6",
+            "numerator": "17"
           }
         },
         {
@@ -2663,13 +2685,13 @@
         },
         {
           "curvature": {
-            "denominator": "1",
-            "numerator": "-2"
+            "denominator": "2",
+            "numerator": "-3"
           },
           "id": "R-triad->l0:triad-configuration",
           "wasserstein": {
-            "denominator": "1",
-            "numerator": "3"
+            "denominator": "2",
+            "numerator": "5"
           }
         },
         {
@@ -2681,6 +2703,17 @@
           "wasserstein": {
             "denominator": "1",
             "numerator": "2"
+          }
+        },
+        {
+          "curvature": {
+            "denominator": "1",
+            "numerator": "-2"
+          },
+          "id": "l0:closure-charge->R-object",
+          "wasserstein": {
+            "denominator": "1",
+            "numerator": "3"
           }
         },
         {
@@ -2883,7 +2916,7 @@
         }
       ],
       "id": "causal-emergence-level-zero-rules-zero",
-      "requestHash": "sha256:efccbb7ea2d9a2e217f98f6796e3b6fd7145ab1318ff96294b1d339173fb342e"
+      "requestHash": "sha256:6f80bdc3b4890c8a5b37059130e43b0c8ff42fb73e7d2b4328a9e90b873f5d6d"
     },
     {
       "edges": [
@@ -2922,13 +2955,13 @@
         },
         {
           "curvature": {
-            "denominator": "10",
-            "numerator": "-9"
+            "denominator": "12",
+            "numerator": "-11"
           },
           "id": "R-object->l0:crt-node",
           "wasserstein": {
-            "denominator": "10",
-            "numerator": "19"
+            "denominator": "12",
+            "numerator": "23"
           }
         },
         {
@@ -2944,13 +2977,13 @@
         },
         {
           "curvature": {
-            "denominator": "1",
-            "numerator": "-1"
+            "denominator": "4",
+            "numerator": "-3"
           },
           "id": "R-triad->l0:triad-configuration",
           "wasserstein": {
-            "denominator": "1",
-            "numerator": "2"
+            "denominator": "4",
+            "numerator": "7"
           }
         },
         {
@@ -2962,6 +2995,17 @@
           "wasserstein": {
             "denominator": "2",
             "numerator": "3"
+          }
+        },
+        {
+          "curvature": {
+            "denominator": "1",
+            "numerator": "-1"
+          },
+          "id": "l0:closure-charge->R-object",
+          "wasserstein": {
+            "denominator": "1",
+            "numerator": "2"
           }
         },
         {
@@ -3164,7 +3208,7 @@
         }
       ],
       "id": "causal-emergence-level-zero-rules-half",
-      "requestHash": "sha256:7c802c1972c7e0ceca76034f5848bc16402281cf4b20246306c0bbd52f893401"
+      "requestHash": "sha256:17e5ba6d12af065b7c9a9f65d4a098f5743d495c51263ca5747aa1a42737ed47"
     }
   ],
   "reference": {
