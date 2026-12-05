@@ -14,7 +14,7 @@ function svgNode(tag, attributes = {}, text) { const value = document.createElem
 function shortIdentity(value) { return `${value.slice(0, 18)}...${value.slice(-8)}`; }
 async function digest(bytes) { const hash = await crypto.subtle.digest("SHA-256", bytes); return [...new Uint8Array(hash)].map((value) => value.toString(16).padStart(2, "0")).join(""); }
 async function fetchArtifact() {
-  const response = await fetch(ARTIFACT_URL, { cache: "no-store", credentials: "same-origin", redirect: "error" });
+  const response = await fetch(ARTIFACT_URL, { cache: "no-cache", credentials: "same-origin", redirect: "error" });
   if (!response.ok || response.url !== ARTIFACT_URL.href) throw new Error("The exact Manuscript Stemmatics artifact could not be loaded.");
   if (response.headers.get("content-type")?.split(";", 1)[0].trim().toLowerCase() !== "application/json") throw new Error("The artifact has an unexpected media type.");
   const declared = Number(response.headers.get("content-length"));

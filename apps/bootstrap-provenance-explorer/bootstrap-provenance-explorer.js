@@ -1,6 +1,6 @@
 import { createModelView, layoutNeighborhood, wrapGraphNodeLabel } from "@onto2d/view";
-import { createBootstrapProvenanceModel } from "./bootstrap-provenance-model.js?v=20260817.2";
-import { formatHistoricalLoadCost, presentHistoricalLoad } from "./historical-load-presentation.js?v=20260817.2";
+import { createBootstrapProvenanceModel } from "./bootstrap-provenance-model.js?v=20261205.1";
+import { formatHistoricalLoadCost, presentHistoricalLoad } from "./historical-load-presentation.js?v=20261205.1";
 
 const MAX_ARTIFACT_BYTES = 16 * 1024 * 1024;
 const GRAPH_LIMITS = Object.freeze({ maxNodes: 42, maxEdges: 90 });
@@ -65,7 +65,7 @@ function scalar(value, fallback = "not declared") {
 async function loadJson(url) {
   const response = await fetch(url.href, {
     method: "GET",
-    cache: "no-store",
+    cache: "no-cache",
     credentials: "omit",
     redirect: "error",
     referrerPolicy: "no-referrer",

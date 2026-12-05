@@ -41,7 +41,7 @@ pre-merge check.
 
 The `ollivier-reference` status name is retained for compatibility with the live
 ruleset. Its current job runs source, schema and stored-artifact checks once;
-it no longer runs Ollivier, NetworkX or any scientific replay. The six `verify`
+it runs no Ollivier, NetworkX or other scientific replay. The six `verify`
 jobs run the ordinary software suite once per environment. Neither status is
 evidence of fresh scientific reproduction.
 

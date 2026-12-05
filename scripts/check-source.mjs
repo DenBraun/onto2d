@@ -1,9 +1,14 @@
+import { execFile } from "node:child_process";
+import { existsSync } from "node:fs";
 import { readdir, readFile } from "node:fs/promises";
-import { spawnSync } from "node:child_process";
+import { availableParallelism } from "node:os";
 import path from "node:path";
 import process from "node:process";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { promisify } from "node:util";
 import ts from "typescript";
+
+const execFileAsync = promisify(execFile);
 
 const REPOSITORY_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const IGNORED_DIRECTORIES = new Set([".git", "coverage", "dist", "node_modules", "runs"]);
@@ -20,6 +25,35 @@ async function collectFiles(directory, predicate) {
   }
 
   return result;
+}
+
+// The files of the repository: tracked and new ones, without what git ignores
+// (local research caches, articles). Outside a git checkout, every file.
+async function repositoryFiles() {
+  try {
+    const { stdout } = await execFileAsync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard"], { cwd: REPOSITORY_ROOT, maxBuffer: 64 * 1024 * 1024 });
+    return stdout.split("\0").filter(Boolean).map((file) => path.join(REPOSITORY_ROOT, file)).filter((file) => existsSync(file));
+  } catch {
+    return collectFiles(REPOSITORY_ROOT, () => true);
+  }
+}
+
+// Runs `node --check` on the files, several at a time.
+async function syntaxFailures(files) {
+  const failures = [];
+  let next = 0;
+  async function work() {
+    while (next < files.length) {
+      const file = files[next++];
+      try {
+        await execFileAsync(process.execPath, ["--check", file], { cwd: REPOSITORY_ROOT });
+      } catch (error) {
+        failures.push(`${path.relative(REPOSITORY_ROOT, file)}\n${error.stderr || error.stdout || error.message}`);
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: availableParallelism() }, work));
+  return failures.sort();
 }
 
 function isImportMetaUrl(node, sourceFile) {
@@ -106,25 +140,13 @@ export function findUnsafeFileUrlPathnames(source, fileName = "source.js") {
 }
 
 export async function run() {
-  const sourceFiles = await collectFiles(
-    REPOSITORY_ROOT,
-    (file) => /\.(?:cjs|js|mjs)$/.test(file)
-  );
-  const jsonFiles = await collectFiles(
-    REPOSITORY_ROOT,
-    (file) => file.endsWith(".json")
-  );
-  const failures = [];
+  const files = await repositoryFiles();
+  const sourceFiles = files.filter((file) => /\.(?:cjs|js|mjs)$/.test(file)).sort();
+  const jsonFiles = files.filter((file) => file.endsWith(".json")).sort();
+  const failures = await syntaxFailures(sourceFiles);
 
-  for (const file of sourceFiles.sort()) {
+  for (const file of sourceFiles) {
     const source = await readFile(file, "utf8");
-    const result = spawnSync(process.execPath, ["--check", file], {
-      cwd: REPOSITORY_ROOT,
-      encoding: "utf8"
-    });
-    if (result.status !== 0) {
-      failures.push(`${path.relative(REPOSITORY_ROOT, file)}\n${result.stderr || result.stdout}`);
-    }
     for (const finding of findUnsafeFileUrlPathnames(source, file)) {
       failures.push(
         `${path.relative(REPOSITORY_ROOT, file)}:${finding.line}:${finding.column}\n`
@@ -133,7 +155,7 @@ export async function run() {
     }
   }
 
-  for (const file of jsonFiles.sort()) {
+  for (const file of jsonFiles) {
     try {
       JSON.parse(await readFile(file, "utf8"));
     } catch (error) {
@@ -148,7 +170,7 @@ export async function run() {
   console.log(`Source check passed: ${sourceFiles.length} JavaScript files and ${jsonFiles.length} JSON files.`);
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   run().catch((error) => {
     console.error(error.message);
     process.exitCode = 1;

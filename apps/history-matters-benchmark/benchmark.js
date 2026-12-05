@@ -40,12 +40,12 @@ function card(row) {
   const heading = node("header");
   const family = row.claimClass === "synthetic" ? "Synthetic control" : `${row.claimClass} / ${row.designClass}`;
   heading.append(node("span", family, "family"), node("h3", row.title), node("span", row.verdict.replaceAll("-", " "), `verdict ${row.verdict}`));
-  article.append(heading, node("p", `${row.historyMode} history · ${row.effect.replaceAll("-", " ")} · ${row.status}`, "metadata"));
+  article.append(heading, node("p", `${row.historyMode} history \u00b7 ${row.effect.replaceAll("-", " ")} \u00b7 ${row.status}`, "metadata"));
   if (!row.result) {
     article.append(node("p", row.reason));
     if (row.readiness) {
       const ready = row.readiness;
-      article.append(node("p", `${ready.counts.trainingUnits} training engines · ${ready.counts.trainingSamples} observed prefixes · ${ready.counts.testUnits} test engines`, "null-result"));
+      article.append(node("p", `${ready.counts.trainingUnits} training engines \u00b7 ${ready.counts.trainingSamples} observed prefixes \u00b7 ${ready.counts.testUnits} test engines`, "null-result"));
       article.append(node("p", `Four frozen views compare current sensors, current sensors + history, and both alternatives with observed age. Each prediction uses ${row.contract.evaluator.neighbors} different training engines. Normalization uses training data only.`));
       article.append(node("p", "Predictions are ready for independent protocol review. Test error, history gain and predictive advantage have not been evaluated.", "boundary"));
       const links = node("p", undefined, "artifact-links");
@@ -61,7 +61,7 @@ function card(row) {
 }
 function appendExperimentalProtocols(container, row) {
   const table = node("table", undefined, "protocol-census");
-  table.append(node("caption", "Published observations · each protocol counted separately"));
+  table.append(node("caption", "Published observations \u00b7 each protocol counted separately"));
   const head = node("thead"); const headings = node("tr");
   for (const label of ["Replay", "Units", "Cit+ mutants"]) {
     const th = node("th", label); th.scope = "col"; headings.append(th);
@@ -80,7 +80,7 @@ function appendExperimentalProtocols(container, row) {
   evidence.append(node("summary", "Inspect the three protocols"));
   for (const protocol of row.contract.protocols) {
     const details = node("details", undefined, "experimental-protocol");
-    details.append(node("summary", `${protocol.protocolId.replace("replay-", "Replay ")} · ${protocol.mode}`));
+    details.append(node("summary", `${protocol.protocolId.replace("replay-", "Replay ")} \u00b7 ${protocol.mode}`));
     details.append(node("p", protocol.cutoff.endpoint));
     details.append(node("p", `${protocol.cohort.generations.length} reported generation groups; ${protocol.cohort.notRunGenerations.length} not-run cells. Repeated-clone links remain unresolved.`));
     const definitions = node("dl", undefined, "definitions");
@@ -129,7 +129,7 @@ function controlCard(row) {
   const metric = node("p", undefined, "check-metric");
   const shortScore = (score) => score === null || score.value === null ? "N/A" : `${score.errors} / ${score.pairs}`;
   const primary = row.result.primary;
-  metric.append(node("span", "Errors: present → with history"), node("strong", `${shortScore(primary?.presentOnly ?? null)} → ${shortScore(primary?.presentPlusHistory ?? null)}`));
+  metric.append(node("span", "Errors: present \u2192 with history"), node("strong", `${shortScore(primary?.presentOnly ?? null)} \u2192 ${shortScore(primary?.presentPlusHistory ?? null)}`));
   article.append(metric, node("span", `Observed: ${row.verdict.replaceAll("-", " ")}`, `verdict ${row.verdict}`));
   const details = node("details", undefined, "check-details");
   details.append(node("summary", "How this check works"), node("p", "Each pair is checked against the target: should these two items count as the same or different? Fewer wrong answers means lower error."));
@@ -145,7 +145,7 @@ function render() {
   document.getElementById("empty-examples").hidden = visible.length !== 0;
 }
 async function initialize() {
-  const response = await fetch(new URL("./pilot.json", import.meta.url), { cache: "no-store", redirect: "error", credentials: "same-origin", signal: AbortSignal.timeout(15000) });
+  const response = await fetch(new URL("./pilot.json", import.meta.url), { cache: "no-cache", redirect: "error", credentials: "same-origin", signal: AbortSignal.timeout(15000) });
   const bytes = await readPilotBytes(response);
   const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
   const hash = `sha256:${Array.from(digest, (byte) => byte.toString(16).padStart(2, "0")).join("")}`;
@@ -156,7 +156,7 @@ async function initialize() {
   examples = rows.filter((row) => row.claimClass !== "synthetic");
   const controls = rows.filter((row) => row.claimClass === "synthetic");
   document.getElementById("controls").replaceChildren(...controls.map(controlCard));
-  document.getElementById("checks-count").textContent = `${controls.length} checks · Same pairs, with and without history · Fewer errors is better`;
+  document.getElementById("checks-count").textContent = `${controls.length} checks \u00b7 Same pairs, with and without history \u00b7 Fewer errors is better`;
   for (const field of filterFields) {
     const select = document.getElementById(field);
     for (const value of [...new Set(examples.map((row) => row[field]))].sort()) {

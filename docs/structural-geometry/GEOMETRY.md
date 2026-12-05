@@ -410,8 +410,8 @@ The [evidence](EVIDENCE.md) and research plan track acceptance.
 
 ### Public boundary
 
-Add `@onto2d/structural-geometry/providers` inside the existing package. Keep
-the root, experiments, Ollivier and flow exports and all closed v1 artifacts.
+`@onto2d/structural-geometry/providers` lives inside the existing package. The
+root, experiments, Ollivier and flow exports and all closed v1 artifacts stay.
 No external provider plugins, response-derived lengths, regimes or UI are part
 of this contract. A provider supplies positive edge costs or discrete views;
 these are not inter-structure distances or scientific confidence values.

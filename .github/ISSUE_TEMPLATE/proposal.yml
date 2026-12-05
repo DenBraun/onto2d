@@ -26,7 +26,7 @@ body:
     id: evidence
     attributes:
       label: Sources, alternatives and limitations
-      description: For source reviews, identify the card or claim, primary sources, exact locations and uncertainties.
+      description: For source reviews, identify the arising, cause, record or claim, primary sources, exact locations and uncertainties.
   - type: dropdown
     id: participation
     attributes:

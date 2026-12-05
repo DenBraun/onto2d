@@ -74,7 +74,7 @@ export function frameAt(flow, iteration) {
   return { state: state ?? flow.states.at(-1), held: !state, termination: flow.termination };
 }
 export async function fetchPinned(path, pin, fetcher = fetch, cryptography = globalThis.crypto) {
-  const response = await fetcher(path, { cache: "no-store" });
+  const response = await fetcher(path, { cache: "no-cache" });
   if (!response.ok) throw new Error(`Evidence request failed (${response.status}).`);
   const bytes = await response.arrayBuffer();
   if (bytes.byteLength !== pin.bytes) throw new Error("Evidence byte length does not match this release.");

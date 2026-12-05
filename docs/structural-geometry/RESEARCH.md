@@ -389,7 +389,7 @@ experiment or provides independent validation. Cross-domain demos, persistence
 and higher-order panels are not mandatory placeholders before this page can ship.
 
 
-The implemented homepage places Distinguishability in a foundation strip above
+The Principles page places Distinguishability in a foundation strip above
 Canonical Identity, Network Motifs and Historical Load, with a shared Structural
 Geometry entry beneath them. It expresses a methodological relation, not a new
 physical law. The lab keeps a selected graph pair and edge focus across its four

@@ -6,7 +6,7 @@
 // Three passes: density and phase into a texture that can be read at any
 // coarseness, the smooth relief of the bodies, then the window.
 
-import { BODY_HEIGHT, TILT } from "./camera.js?v=20261205.1";
+import { BODY_HEIGHT, TILT } from "./camera.js?v=20261205.3";
 
 const VERTEX = `#version 300 es
 void main() {

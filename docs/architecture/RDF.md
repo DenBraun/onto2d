@@ -1,4 +1,4 @@
-# Rdf
+# RDF
 
 Current contracts. Public APIs and schemas are checked by the repository verification suite.
 
@@ -10,7 +10,7 @@ Current contracts. Public APIs and schemas are checked by the repository verific
 
 ## Narrow RDF 1.1 import profile
 
-Add a separate publishable `@onto2d/rdf-import` package. Its first profile is
+`@onto2d/rdf-import` is a separate publishable package. Its first profile is
 `rdf11-n-triples-safe-v1`, a bounded subset of RDF 1.1 N-Triples with:
 
 - absolute IRI subjects and predicates;
@@ -44,7 +44,7 @@ domain, kernel operation, or frozen identity.
 
 ## Closed SHACL validation profile
 
-Add a separate browser-safe `@onto2d/shacl-validation` package with profile
+`@onto2d/shacl-validation` is a separate browser-safe package with profile
 `shacl10-core-structural-v1`. Both the data graph and shapes graph must already
 be verified `RdfImportArtifact` values. The package compiles the exact shapes
 artifact into a versioned immutable plan, then produces a versioned immutable
@@ -84,7 +84,7 @@ Schema match alone is not trusted.
 
 ## Explicit RDF-to-Model-Pack mapping
 
-Add a browser-safe `@onto2d/rdf-mapping` package with profile
+`@onto2d/rdf-mapping` is a browser-safe package with profile
 `rdf-to-model-pack-explicit-v1`. It accepts two verified RDF imports, an exact
 replayable SHACL report with `conforms: true`, and a canonical mapping policy
 bound to the data and shapes source IDs, their import hashes, and the report
@@ -113,8 +113,8 @@ hashes, places `mappingHash` in `source.auditHash`, and embeds the complete
 policy and mapping audit in dictionaries. Verification replays the mapping and
 normal Model Pack construction.
 
-Add `cases/rdf-mapping-reference` as a derived, conforming teaching fixture
-from the W3C example. Record the stable Recommendation URL, license, changes,
+`cases/rdf-mapping-reference` is a derived, conforming teaching fixture from
+the W3C example. It records the stable Recommendation URL, license, changes,
 and non-endorsement notice. SSN statements are explicitly omitted from the
 structural pack and remain in the audit. Level 0 means only a flat source layer;
 it is not kernel Level 0, Historical Load zero, or a formation claim.

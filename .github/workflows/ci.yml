@@ -12,12 +12,13 @@ permissions:
 
 concurrency:
   group: ci-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  # A newer push to a pull request replaces its running checks; runs on main finish.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   ollivier-reference:
-    # Keep the existing required status name so open PRs remain mergeable.
-    # This job now validates source and stored files; research replay is local only.
+    # The main branch ruleset (.github/rulesets/main-integrity.json) requires this status name.
+    # The job validates source and stored files; research replay is local only.
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

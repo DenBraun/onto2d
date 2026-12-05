@@ -442,12 +442,12 @@ lineage record is supplied.
 
 ## Deterministic View Boundary and Initial Studio
 
-- Add dependency-free `@onto2d/view`. It validates explicit JSON node and edge
+- `@onto2d/view` is dependency-free. It validates explicit JSON node and edge
   arrays and produces deterministic catalogue, bounded neighborhood, and
   SVG-ready layout projections.
-- Keep the package free of DOM, filesystem, engine, and hashing dependencies.
+- The package is free of DOM, filesystem, engine, and hashing dependencies.
   Coordinates and routes are derived output and never affect model identity.
-- Add a static Model Studio that reads the transparent Causal Emergence release,
+- A static Model Studio reads the transparent Causal Emergence release,
   checks its declared identity and counts, and exposes search, filters, local
   graph navigation, and exact source-record inspection.
 - Version comparison requires two exact model releases and explicit reviewed
@@ -466,8 +466,8 @@ model, source lock, Oracle request construction, validation, and frozen result.
 The solver rejects invalid, mismatched, unsupported, and resource-exceeding
 requests with distinct structured error codes. Grid, mode, quantity, and
 evidence counts are bounded before numerical work begins. The existing
-request, response, and analysis identities remain unchanged because moving an
-implementation does not change its declared algorithm.
+request, response, and analysis identities do not depend on where the
+implementation lives, only on its declared algorithm.
 
 <a id="read-only-engine-cli-composition"></a>
 
@@ -731,7 +731,7 @@ bytes, `rootHash`, `manifestHash`, kernel behavior, or analysis artifacts.
 
 ## Lazy presentation over verified Model Packs
 
-Add `@onto2d/view/lazy` as a browser-safe, dependency-free presentation
+`@onto2d/view/lazy` is a browser-safe, dependency-free presentation
 session. A session is created from explicit node and edge arrays plus the exact
 model ID, version, root hash, and manifest hash. It exposes four bounded,
 read-only operations:

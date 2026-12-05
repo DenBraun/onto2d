@@ -2,11 +2,11 @@
 // tracker reads from them, the wall around them, and the wells and the pour
 // of the hands.
 
-import { createGpuField } from "./field/gpu.js?v=20261205.1";
-import { createDropTracker } from "./field/tracker.js?v=20261205.1";
-import { createPace } from "./pace.js?v=20261205.1";
-import { fitView, planeShape } from "./view/camera.js?v=20261205.1";
-import { createRenderer } from "./view/renderer.js?v=20261205.1";
+import { createGpuField } from "./field/gpu.js?v=20261205.3";
+import { createDropTracker } from "./field/tracker.js?v=20261205.3";
+import { createPace } from "./pace.js?v=20261205.3";
+import { fitView, planeShape } from "./view/camera.js?v=20261205.3";
+import { createRenderer } from "./view/renderer.js?v=20261205.3";
 
 /** Length of the grid kept outside the window on every side: room for an open wall and the rim behind it that damps waves. */
 export const RIM = 10;

@@ -4,13 +4,14 @@ import test from "node:test";
 import { createLazyModelPresentation } from "@onto2d/view/lazy";
 import { usedDisciplines } from "../../apps/model-studio/arising-facts.js";
 import { recordCatalogEntry, recordDisplayName } from "../../apps/model-studio/plain-text.js";
+import { releaseVersion } from "./model-studio-source.mjs";
 
 const root = new URL("../../", import.meta.url);
 const [source, html, readme, graph] = await Promise.all([
   readFile(new URL("apps/model-studio/model-studio.js", root), "utf8"),
   readFile(new URL("apps/model-studio/index.html", root), "utf8"),
   readFile(new URL("apps/model-studio/README.md", root), "utf8"),
-  readFile(new URL("apps/model-studio/data/causal-emergence/2026.12.04.0/graph.json", root), "utf8").then(JSON.parse)
+  readFile(new URL(`apps/model-studio/data/causal-emergence/${releaseVersion}/graph.json`, root), "utf8").then(JSON.parse)
 ]);
 
 function declaration(name) {

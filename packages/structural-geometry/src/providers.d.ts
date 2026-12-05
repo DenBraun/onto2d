@@ -156,3 +156,4 @@ export interface StructuralProviderAnalysisDefinition {
 }
 export function createStructuralMetricProviderAnalysis(): StructuralMetricProviderAnalysisDefinition;
 export function createStructuralProviderAnalysis(): StructuralProviderAnalysisDefinition;
+export {};

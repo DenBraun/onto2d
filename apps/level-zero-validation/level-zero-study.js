@@ -177,7 +177,7 @@ function fill(summary) {
 
 async function loadEvidence() {
   const entries = await Promise.all(Object.entries(TABLES).map(async ([key, file]) => {
-    const response = await fetch(ARTIFACTS + file, { cache: "no-store" });
+    const response = await fetch(ARTIFACTS + file, { cache: "no-cache" });
     if (!response.ok) throw new Error(`${file}: ${response.status}`);
     return [key, await response.json()];
   }));

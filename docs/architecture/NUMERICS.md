@@ -1165,7 +1165,7 @@ at the local-predicate support boundary. The changed local artifacts use
 
 ## Formation-functional profile invariants
 
-Add the opt-in `profileDefinition.kind = "residual-slots-v2"`. It retains the
+The opt-in `profileDefinition.kind = "residual-slots-v2"` retains the
 v1 base profile, residual-slot, derived-type-tag, and claim semantics and adds
 a canonical `derivedInvariants` list. Each entry binds:
 

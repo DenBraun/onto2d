@@ -80,7 +80,7 @@ function renderNavigation(cases, selected) {
   const navigation = document.getElementById("case-sequence");
   navigation.replaceChildren(...HISTORY_MODES.map((mode) => {
     const group = element("section", "sequence-group");
-    const heading = element("h3", "", mode.label);
+    const heading = element("h2", "", mode.label);
     const links = element("div", "sequence-links");
     links.replaceChildren(...cases
       .filter((entry) => entry.primaryHistoryMode === mode.id)

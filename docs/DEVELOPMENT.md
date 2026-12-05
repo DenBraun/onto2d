@@ -56,7 +56,7 @@ the separately pinned reference environment. Set `PYTHONUTF8=1` and
 | `npm run check:schemas` | Schema compilation and export coverage |
 | `npm run check:workspace` | Package and dependency boundaries |
 | `npm run check:closure` | Kernel capability and closure evidence |
-| `npm run check:goldens` | Independent canonicalization and skeleton fixtures |
+| `npm run check:goldens` | Independent canonicalization and skeleton fixtures (Python 3) |
 | `npm run check:registry` | Model Pack registry and Studio pin |
 | `npm run model-studio:data:verify` | Exact browser projection, detail chunks, review files and their pinned index |
 | `npm run check:public-revisions` | Coherent public module revisions |
@@ -135,7 +135,7 @@ they are not a software changelog.
 
 ## Browser and publication checks
 
-The main page (`index.html`, the Drops field) and Model Studio have layouts of
+The main page (`index.html`, Onto2D over the live Drops field) and Model Studio have layouts of
 their own. All other public pages share a static header and footer generated
 by `scripts/site-shell.mjs`. Edit that template and `assets/css/project-shell.css`,
 then run `npm run site:shell:build`. Page subtitles live in `data-project-subtitle`;
@@ -160,6 +160,6 @@ fields alone do not authorize or establish publication.
 The Structural Geometry page is generated from committed, validated research
 reports. Use `npm run structural-geometry:site:build` after changing its projection
 or worker, and `npm run structural-geometry:site:check` to require exact release
-bytes. The latter is included in the repository build. Follow the
+bytes. The latter is included in `npm run check:research`. Follow the
 [lab review guide](../apps/structural-geometry-lab/README.md) for browser checks;
 page generation does not retrain the biological studies.

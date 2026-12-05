@@ -76,7 +76,7 @@ async function sha256Hex(bytes) {
 }
 
 async function fetchArtifact() {
-  const response = await fetch(ARTIFACT_URL, { cache: "no-store", credentials: "same-origin", redirect: "error" });
+  const response = await fetch(ARTIFACT_URL, { cache: "no-cache", credentials: "same-origin", redirect: "error" });
   if (!response.ok || response.url !== ARTIFACT_URL.href) throw new Error("The exact Nix case artifact could not be loaded.");
   const mediaType = response.headers.get("content-type")?.split(";", 1)[0].trim().toLowerCase();
   if (mediaType !== "application/json") throw new Error("The Nix case artifact has an unexpected media type.");

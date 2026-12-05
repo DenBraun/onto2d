@@ -2,9 +2,10 @@ import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import test from "node:test";
 import { arisingFactsFromNodes, carrierReading, factDisciplineIds, termDefinition, termDefinitions, typeRoleDefinition, usedDisciplines, vocabularyProjection } from "../../apps/model-studio/arising-facts.js";
+import { releaseVersion } from "./model-studio-source.mjs";
 
 const root = new URL("../../", import.meta.url);
-const directory = new URL("apps/model-studio/data/causal-emergence/2026.12.04.0/", root);
+const directory = new URL(`apps/model-studio/data/causal-emergence/${releaseVersion}/`, root);
 const graph = JSON.parse(await readFile(new URL("graph.json", directory), "utf8"));
 const vocabulary = JSON.parse(await readFile(new URL("references/canonical/arising-vocabulary.json", root), "utf8"));
 const files = await readdir(directory);

@@ -21,7 +21,7 @@ async function sha256(bytes) {
 }
 
 async function loadArtifact() {
-  const response = await fetch(ARTIFACT_URL, { cache: "no-store", credentials: "same-origin", redirect: "error" });
+  const response = await fetch(ARTIFACT_URL, { cache: "no-cache", credentials: "same-origin", redirect: "error" });
   if (!response.ok) throw new Error(`Artifact request failed with HTTP ${response.status}.`);
   if (response.redirected || response.url !== ARTIFACT_URL.href) throw new Error("Artifact redirects or response URL changes are not accepted.");
   const declaredLength = response.headers.get("content-length");
