@@ -1,0 +1,58 @@
+{
+  "description": "Charged nodes of the triad energy in two space dimensions with a repulsion of finite range between densities: does a node exist in the plane, does the energy per charge get a minimum at a finite charge, do two nodes in one shared field merge or part, and does a node that is too large divide? Parameters and thresholds of run-two-dimensions.mjs. The dynamics are stepped by the field kernel of the site's opening page (apps/drops/field/kernel.js), once with the numerics of this study and once with the numerics of the page.",
+  "energy": "E=integral(0.5*sum_i(abs(dt(psi_i))^2+abs(grad(psi_i))^2+m2_i*abs(psi_i)^2)-2*lambda*Re(psi_1*psi_2*psi_3)+0.25*g*n^2+0.25*h*n*Phi)d2x, n=sum_i(abs(psi_i)^2), (-laplace+mu^2)Phi=s*n",
+  "potentials": {
+    "source": "charged-collective.json",
+    "nodes": [
+      "inspected-stable-branch",
+      "stiffer-quartic",
+      "weaker-coupling",
+      "asymmetric-frequencies",
+      "equal-effective-mass",
+      "phase-b-mass-ratios"
+    ]
+  },
+  "settings": [
+    { "id": "no-repulsion", "control": true, "repulsionStrength": 0, "rangeInverse": 0.1, "sourceStrength": 1 },
+    { "id": "range-10", "repulsionStrength": 0.01, "rangeInverse": 0.1, "sourceStrength": 1 }
+  ],
+  "dynamicsPotential": "inspected-stable-branch",
+  "numerics": {
+    "radialSpacing": 0.125,
+    "radialExtent": 60,
+    "switchOnStages": 40,
+    "chargeStep": 1.06,
+    "minimumChargeStep": 0.001,
+    "minimumMultiple": 0.05,
+    "maximumMultiple": 400,
+    "domainFraction": 0.6,
+    "thresholdFrequencyFraction": 0.9995,
+    "optimumTolerance": 1e-7,
+    "ringRatio": 0.05,
+    "gridCells": 256,
+    "gridSpacing": 0.5,
+    "timeStep": 0.1,
+    "sampleInterval": 10,
+    "lumpFraction": 0.2,
+    "probeAmplitude": 1.02,
+    "probeDuration": 400,
+    "pairSeparationFactors": [2.5, 3, 4],
+    "pairDuration": 500,
+    "mergeHoldTime": 100,
+    "fissionMultiples": [1.5, 2, 3, 4, 6],
+    "fissionStretch": 0.02,
+    "fissionDuration": 1200,
+    "fragmentHoldTime": 100,
+    "variants": [
+      { "id": "study", "precision": 64, "divide": 1 },
+      { "id": "page", "precision": 32, "divide": 4 }
+    ]
+  },
+  "thresholds": {
+    "identityDefectMaximum": 0.000001,
+    "separatedFactor": 2,
+    "lumpChargeShareMinimum": 0.05,
+    "energyRelativeDriftMaximum": 0.001,
+    "chargeRelativeDriftMaximum": { "study": 1e-9, "page": 0.00001 }
+  }
+}

@@ -75,8 +75,9 @@ scale control preserves geometry and predictions exactly. D6.5 also verifies
 all 1,440 scope selections and parent-degree coverage: Dataset7 has no eligible
 low-degree pairs. Its matched incoming-scope comparison changes signs with the
 population and baseline, while outgoing/two-hop comparisons remain unavailable.
-D7 is implemented locally: the homepage presents the connected research map,
-and the [Structural Geometry Lab](../../apps/structural-geometry-lab/index.html)
+D7 is implemented locally: the
+[Principles page](../../apps/principles/index.html) presents the connected
+research map, and the [Structural Geometry Lab](../../apps/structural-geometry-lab/index.html)
 separates compact instrument controls, four interactive views and the frozen
 biological evidence. Regime selection changes observations and response probes;
 geometric metric parameters remain explicit and fixed. Browser replay verifies

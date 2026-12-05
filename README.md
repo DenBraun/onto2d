@@ -61,8 +61,10 @@ low-degree coverage. The matched scope study shows population and baseline
 dependence; Dataset7 has no eligible low-degree pairs. Mixed and unavailable
 outcomes remain explicit. The [Structural Geometry Lab](apps/structural-geometry-lab/README.md)
 presents the verified evidence alongside interactive graph, geometry, flow and
-signature views. The homepage organizes the research directions around an
-explicit distinguishability foundation.
+signature views. The [Principles page](apps/principles/index.html) organizes
+the research directions around an explicit distinguishability foundation. The
+main page of the site is [Drops](apps/drops/README.md), a live field of the
+Level-0 model in a plane.
 
 ## Try the engine
 

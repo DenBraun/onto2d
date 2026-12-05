@@ -9,8 +9,10 @@ const assertReadableInterfaceText = (styles, label) => {
   assert.doesNotMatch(styles, /font-size:\s*(?:[1-9]|1[01])px/, `${label} contains text below 12px`);
   assert.doesNotMatch(styles, /font\s*:[^;{}]*\b(?:[1-9]|1[01])px(?:\/|\s|;)/, `${label} contains shorthand text below 12px`);
 };
-const landing = read("index.html");
-const landingStyles = read("assets/css/project-home.css");
+const home = read("index.html");
+const homeStyles = read("assets/css/drops.css");
+const principles = read("apps/principles/index.html");
+const principlesStyles = read("assets/css/project-home.css");
 const iconStyles = read("assets/css/ui-icons.css");
 const motifMarkup = read("apps/three-node-motif-explorer/index.html");
 const motifApp = read("apps/three-node-motif-explorer/network-motif-study.js");
@@ -142,7 +144,11 @@ const siteServer = read("apps/historical-load-explorer/serve.mjs");
 const documentLifecycle = read("assets/js/document-state-reset.js");
 const navigationScript = read("assets/js/project-navigation.js");
 const iconSprite = read("assets/icons/ui-symbols.svg");
+const dropsDirectories = ["apps/drops", ...readdirSync(new URL("../../apps/drops/", import.meta.url), { withFileTypes: true })
+  .filter((entry) => entry.isDirectory()).map((entry) => `apps/drops/${entry.name}`)];
 const publicDirectories = [
+  ...dropsDirectories,
+  "apps/principles",
   "apps/structural-geometry-lab",
   "apps/historical-load-explorer",
   "apps/three-node-motif-explorer",
@@ -177,6 +183,7 @@ const publicDirectories = [
 const publicFiles = [
   "index.html",
   "assets/css/ui-icons.css",
+  "assets/css/drops.css",
   "assets/css/project-home.css",
   "assets/css/study-historical-load.css",
   "assets/css/study-network-motifs.css",
@@ -246,28 +253,63 @@ function assertScriptIdsExist(script, markup) {
   }
 }
 
-test("the root connects the distinguishability foundation, three directions and geometry lab", () => {
-  assert.doesNotMatch(landing, /http-equiv="refresh"/i);
-  assert.doesNotMatch(landingStyles, /(?:html|body)\s*\{[^}]*overflow:hidden/s);
-  assert.match(landing, /class="foundation" href=".\/apps\/structural-geometry-lab\/#distinctions"/);
-  assert.match(landing, /class="geometry-entry" href=".\/apps\/structural-geometry-lab\/"/);
-  const studyLinks = [...landing.matchAll(/class="study-card[^"']*" href="([^"]+)"/g)]
+// Pages with the shared header and footer: every public page except the main
+// page and Model Studio, which have layouts of their own.
+const shellPages = publicFiles.filter((file) => file.endsWith(".html") && file !== "index.html" && !file.includes("model-studio/"));
+
+test("the main page is the Drops field with three links to the other main pages", () => {
+  assert.doesNotMatch(home, /http-equiv="refresh"/i);
+  assert.doesNotMatch(home, /project-(?:header|footer|shell|nav)|<!-- \/?project:/);
+  assert.equal([...home.matchAll(/<canvas id="drops-field"/g)].length, 1);
+  assert.match(home, /<link rel="stylesheet" href="\.\/assets\/css\/drops\.css\?v=\d{8}\.\d+">/);
+  const entry = home.match(/<script type="module" src="\.\/(apps\/drops\/[a-z-]+\.js)\?v=\d{8}\.\d+"><\/script>/)?.[1];
+  assert.ok(entry, "the main page loads its module with a cache revision");
+  assert.ok(read(entry).length > 0);
+  assert.match(home, /assets\/js\/document-state-reset\.js/);
+  assert.match(home, /<h1>[^<]+<\/h1>/);
+  const navigation = [...home.matchAll(/<nav class="drops-links"[^>]*>([\s\S]*?)<\/nav>/g)];
+  assert.equal(navigation.length, 1);
+  const links = [...navigation[0][1].matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)];
+  assert.deepEqual(links.map((match) => match[1]), [
+    "./apps/principles/",
+    "./apps/history-atlas/",
+    "./apps/model-studio/"
+  ]);
+  assert.deepEqual(links.map((match) => match[2]), ["Principles", "Cases", "Model Studio"]);
+  assert.equal([...navigation[0][1].matchAll(/<a\b/g)].length, 3);
+  for (const [, href, label] of links) {
+    assert.ok(label.trim().length > 0);
+    assert.ok(read(`${href.slice(2)}index.html`).length > 0, `${href} has no page`);
+  }
+  assert.equal(home.match(/[^\x00-\x7f]/), null);
+  assertReadableInterfaceText(homeStyles, "Drops");
+});
+
+test("the principles page connects the distinguishability foundation, three directions and geometry lab", () => {
+  assert.doesNotMatch(principles, /http-equiv="refresh"/i);
+  assert.doesNotMatch(principlesStyles, /(?:html|body)\s*\{[^}]*overflow:hidden/s);
+  assert.match(principles, /class="foundation" href="\.\.\/\.\.\/apps\/structural-geometry-lab\/#distinctions"/);
+  assert.match(principles, /class="geometry-entry" href="\.\.\/\.\.\/apps\/structural-geometry-lab\/"/);
+  const studyLinks = [...principles.matchAll(/class="study-card[^"']*" href="([^"]+)"/g)]
     .map((match) => match[1].split("?")[0]);
   assert.deepEqual(studyLinks, [
-    "./apps/canonical-identity-lab/",
-    "./apps/three-node-motif-explorer/",
-    "./apps/historical-load-explorer/"
+    "../../apps/canonical-identity-lab/",
+    "../../apps/three-node-motif-explorer/",
+    "../../apps/historical-load-explorer/"
   ]);
-  assert.match(landing, /href="\.\/apps\/level-zero-validation\/(?:\?v=[^"]+)?"/);
-  assert.match(landing, /href="\.\/apps\/model-studio\/(?:\?v=[^"]+)?"/);
-  assert.match(landing, /class="project-nav" aria-label="Main navigation"/);
-  assert.match(landing, /project-navigation\.js\?v=\d{8}\.\d+/);
-  assert.match(landing, /href="\.\/apps\/history-atlas\/"/);
-  assert.match(landing, /data-case-filter/);
-  assert.equal([...landing.matchAll(/data-case-search=/g)].length, historyCaseRegistry.cases.length);
-  assert.match(landing, /<h1 id="landing-title">Research map<\/h1>/);
-  assert.match(landing, /Choose what counts/);
-  assert.match(landing, /Test the added value/);
+  assert.match(principles, /href="\.\.\/\.\.\/apps\/level-zero-validation\/(?:\?v=[^"]+)?"/);
+  assert.match(principles, /href="\.\.\/\.\.\/apps\/model-studio\/(?:\?v=[^"]+)?"/);
+  assert.match(principles, /class="project-brand" href="\.\.\/\.\.\/" aria-label="Onto2D home"/);
+  assert.match(principles, /<a href="\.\.\/\.\.\/apps\/principles\/" aria-current="page"><strong>Principles<\/strong>/);
+  assert.match(principles, /class="project-nav" aria-label="Main navigation"/);
+  assert.match(principles, /project-navigation\.js\?v=\d{8}\.\d+/);
+  assert.match(principles, /href="\.\.\/\.\.\/apps\/history-atlas\/"/);
+  assert.match(principles, /data-case-filter/);
+  assert.equal([...principles.matchAll(/data-case-search=/g)].length, historyCaseRegistry.cases.length);
+  assert.match(principles, /<title>Onto2D &#8212; Principles<\/title>/);
+  assert.match(principles, /<h1 id="landing-title">Principles<\/h1>/);
+  assert.match(principles, /Choose what counts/);
+  assert.match(principles, /Test the added value/);
   assert.match(navigationScript, /!menu\.contains\(event\.target\)/);
   assert.match(navigationScript, /event\.key !== "Escape"/);
 });
@@ -301,8 +343,7 @@ test("the History Atlas exposes the validated 3 x 3 portfolio and honest availab
 });
 
 test("public research and case pages share accessible static navigation and a resource footer", () => {
-  const pages = publicFiles.filter(file => file.endsWith(".html") && !file.includes("model-studio/"));
-  for (const file of pages) {
+  for (const file of shellPages) {
     const markup = read(file);
     assert.equal([...markup.matchAll(/<header class="project-header">/g)].length, 1, file);
     assert.equal([...markup.matchAll(/<footer class="project-footer">/g)].length, 1, file);
@@ -320,11 +361,12 @@ test("public research and case pages share accessible static navigation and a re
     }
   }
   assert.doesNotMatch(studioMarkup, /project-(?:header|footer|shell)/);
+  assert.doesNotMatch(home, /project-(?:header|footer|shell)/);
   assertReadableInterfaceText(projectShellStyles, "Shared site layout");
 });
 
 test("shared navigation resolves at a nested deployment path and retains valid section targets", () => {
-  const pages = [...publicFiles.filter(file => file.endsWith(".html") && !file.includes("model-studio/")), "apps/history-matters-benchmark/index.html"];
+  const pages = [...shellPages, "apps/history-matters-benchmark/index.html"];
   for (const file of pages) {
     const markup = read(file);
     const regions = [...markup.matchAll(/<!-- project:(?:header|footer|assets) -->[\s\S]*?<!-- \/project:(?:header|footer|assets) -->/g)];
@@ -1149,7 +1191,8 @@ test("the local site server resolves directory URLs to their index pages", () =>
 
 test("document navigation has one canonical URL and rejects stale bfcache restores", () => {
   const pages = [
-    landing,
+    home,
+    principles,
     motifMarkup,
     identityMarkup,
     levelZeroMarkup,

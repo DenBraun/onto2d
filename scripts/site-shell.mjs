@@ -11,7 +11,7 @@ const escape = value => String(value).replaceAll("&", "&amp;").replaceAll('"', "
 const chevron = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>';
 const mark = '<svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="7" cy="17" r="3"/><circle cx="27" cy="8" r="3"/><circle cx="27" cy="26" r="3"/><path d="M10 17h7m2-3 5-4m-5 10 5 4"/></svg>';
 const research = [
-  ["", "Research map", "All directions and their connections"],
+  ["apps/principles/", "Principles", "The foundation and the research directions"],
   ["apps/structural-geometry-lab/#distinctions", "Distinguishability", "Declare which differences count"],
   ["apps/canonical-identity-lab/", "Canonical Identity", "Compare structure independently of names"],
   ["apps/three-node-motif-explorer/", "Network Motifs", "Compare recurring patterns with null graphs"],
@@ -20,6 +20,8 @@ const research = [
   ["apps/level-zero-validation/", "Level 0: the node", "Follow the first object through numerical cases"]
 ];
 
+// Pages that carry the shared layout. The main page (a field that fills the
+// window) and Model Studio have their own.
 export async function publicPages(directory = "apps") {
   const pages = [];
   for (const entry of await readdir(path.join(root, directory), { withFileTypes: true })) {
@@ -28,11 +30,11 @@ export async function publicPages(directory = "apps") {
     if (entry.isDirectory()) pages.push(...await publicPages(name));
     else if (entry.name.endsWith(".html")) pages.push(name);
   }
-  return directory === "apps" ? ["index.html", ...pages.sort()] : pages;
+  return directory === "apps" ? pages.sort() : pages;
 }
 
 export function renderShell(page, subtitle, cases) {
-  const prefix = page === "index.html" ? "./" : "../".repeat(page.split("/").length - 1);
+  const prefix = "../".repeat(page.split("/").length - 1);
   const current = page.replace(/index\.html$/, "");
   const link = (target, label, detail = "", className = "") => {
     const external = target.startsWith("https://");
@@ -75,7 +77,7 @@ export async function run({ write = false } = {}) {
     if (write) await writeFile(file, updated);
     else assert.equal(original, updated, `${page}: shared layout is stale; run npm run site:shell:build`);
   }
-  console.log(`Shared site layout ${write ? "generated" : "verified"}: ${pages.length} pages; Model Studio excluded.`);
+  console.log(`Shared site layout ${write ? "generated" : "verified"}: ${pages.length} pages; the main page and Model Studio excluded.`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {

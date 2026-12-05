@@ -472,8 +472,8 @@ The [research plan](structural-geometry/RESEARCH.md) owns the detailed gates.
    profiles must be specified before their own comparative runs.
 7. D7 is implemented locally: the [Structural Geometry Lab](../apps/structural-geometry-lab/README.md)
    combines declared regimes, Graph / Geometry / Flow / Signature views, compact
-   instrument controls and the verified biological evidence. The homepage is a
-   connected research map with distinguishability as its foundation. Original
+   instrument controls and the verified biological evidence. The Principles page
+   is a connected research map with distinguishability as its foundation. Original
    ablations, expanded baselines, all metric/scope outcomes, coverage gaps and
    unavailable comparisons remain visible. Local browser verification and site
    generation are distinct from deployment, external review and a first release.
@@ -489,7 +489,7 @@ independent domains.
 |---|---|
 | History Matters | Independently review FD001 preparation, then join held-out outcomes under its frozen protocol; resolve LTEE aggregate-count or unit-level eligibility before scoring. [Benchmark](history/BENCHMARK.md) |
 | Source data | Complete current claim validation. [Source policy](architecture/SOURCE_POLICY.md) |
-| Level 0 | A stable charged node exists in the declared model in one and in three space dimensions. In one shared field nodes merge; with an added repulsion between densities they keep a preferred size and stay separate, but do not bind. Open: what an ensemble is (a bound state of nodes, which needs an attraction the declared model lacks, or a collective of unbound nodes at a finite density), a repulsion with its own dynamics, independent review and empirical evidence. [Case](../cases/level-0-oscillator/README.md), [charged nodes](../cases/level-0-oscillator/CHARGED_COLLECTIVE.md), [finite range](../cases/level-0-oscillator/FINITE_RANGE.md), [three dimensions](../cases/level-0-oscillator/THREE_DIMENSIONS.md) |
+| Level 0 | A stable charged node exists in the declared model in one and in three space dimensions. In one shared field nodes merge; with an added repulsion between densities they keep a preferred size and stay separate, but do not bind. Open: what an ensemble is (a bound state of nodes, which needs an attraction the declared model lacks, or a collective of unbound nodes at a finite density), a repulsion with its own dynamics, independent review and empirical evidence. [Case](../cases/level-0-oscillator/README.md), [charged nodes](../cases/level-0-oscillator/CHARGED_COLLECTIVE.md), [finite range](../cases/level-0-oscillator/FINITE_RANGE.md), [three dimensions](../cases/level-0-oscillator/THREE_DIMENSIONS.md), [the plane](../cases/level-0-oscillator/TWO_DIMENSIONS.md) |
 | Model Pack format | Review manifest-bound lineage and other v2 requirements before changing the format; no v2 runtime is claimed. [Proposal](model-pack-v2/README.md) |
 | Other history cases | Planned SLSA, Software Heritage and lithic studies; Seshat full dependency experiment. These are backlog, not current parallel priorities. [Portfolio](history/PORTFOLIO.md) |
 | Integration | Remote run-store persistence and external evaluators need explicit contracts when selected; local stores and benchmark replay already work |
