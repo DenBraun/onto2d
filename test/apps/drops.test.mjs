@@ -392,7 +392,8 @@ test("the page offers every element that its script asks for", () => {
   // Every module of the page asks for the others at the revision of the page, and they exist.
   const revision = page.match(/apps\/drops\/drops\.js\?v=(\d{8}\.\d+)/)[1];
   const root = new URL("../../apps/drops/", import.meta.url);
-  const modules = readdirSync(root, { recursive: true }).map(String).filter((file) => file.endsWith(".js")).sort();
+  // Paths with forward slashes on every system: Windows lists them with back slashes.
+  const modules = readdirSync(root, { recursive: true }).map((file) => String(file).replaceAll("\\", "/")).filter((file) => file.endsWith(".js")).sort();
   assert.ok(modules.includes("drops.js") && modules.includes("cell.js") && modules.includes("view/camera.js"));
   for (const file of modules) {
     for (const [, target, used] of read(`apps/drops/${file}`).matchAll(/["'](\.{1,2}\/[\w./-]+\.js(?:on)?)(?:\?v=(\d{8}\.\d+))?["']/g)) {
