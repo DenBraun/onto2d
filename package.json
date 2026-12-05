@@ -111,7 +111,6 @@
     "case:rdf-mapping": "node cases/rdf-mapping-reference/run.mjs",
     "case:rdf-mapping:verify": "node cases/rdf-mapping-reference/run.mjs --verify",
     "dev:site": "node apps/historical-load-explorer/serve.mjs",
-    "dev:explorer": "node apps/historical-load-explorer/serve.mjs",
     "model:causal-emergence": "node models/causal-emergence/canonical/build.mjs",
     "model:causal-emergence:verify": "node models/causal-emergence/canonical/build.mjs --verify",
     "model:live-bootstrap": "node models/live-bootstrap-provenance/build.mjs",

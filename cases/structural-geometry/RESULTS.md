@@ -37,7 +37,7 @@ It includes:
 
 No edge was sampled or filtered out.
 
-Of the 1089 causes, 441 are supported by primary studies and 9 inside a declared
+Of the 1089 causes, 441 are supported by primary studies and 15 inside a declared
 model, and the rest remain author hypotheses. The census weighs every cause alike. It therefore describes the
 shape of the proposed causal structure, not its support.
 

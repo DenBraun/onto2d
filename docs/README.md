@@ -21,6 +21,9 @@ describe current contracts, evidence and planned work.
 | Integrate Model Packs, engine, loaders, cache or Studio | [Engine](architecture/ENGINE.md) |
 | Import and map RDF with the closed SHACL profile | [RDF](architecture/RDF.md) |
 | Understand the foundational paper and its limits | [Foundations](architecture/FOUNDATIONS.md) |
+| Understand arisings, causes and the map of what is known | [Arising model](architecture/ARISING_MODEL.md), [graph data](../references/canonical/README.md), [bridges](../references/canonical/BRIDGES.md) |
+| Browse the map in Model Studio | [Model Studio](../apps/model-studio/README.md) |
+| Follow the Level-0 model and its studies | [Level-0 case](../cases/level-0-oscillator/README.md), [Drops](../apps/drops/README.md) |
 | Explore the history model and examples | [History](history/README.md), [portfolio](history/PORTFOLIO.md) |
 | Understand the History Matters benchmark | [Benchmark](history/BENCHMARK.md) |
 | Explore the Structural Geometry page and reproduce its data | [Lab guide](../apps/structural-geometry-lab/README.md) |
@@ -29,6 +32,7 @@ describe current contracts, evidence and planned work.
 | Review the supplied Formal Core proposal and current graph boundary | [Original proposal](ONTO2D_FORMAL_CORE.md), [source readiness](../references/canonical/SOURCE_READINESS.md) |
 | Review the optical source reconstruction and its evidence limits | [Material optics](../references/canonical/OPTICAL_REVIEW.md), [complete ledger](../references/canonical/optical-review.json) |
 | Review visual relay, cortical organization and feedback | [Visual pathways](../references/canonical/VISUAL_REVIEW.md), [complete ledger](../references/canonical/visual-review.json) |
+| Review retinal, routing and neural sources | [Retinal](../references/canonical/RETINAL_REVIEW.md), [routing](../references/canonical/ROUTING_REVIEW.md), [neural](../references/canonical/NEURAL_REVIEW.md), [next neural topics](../references/canonical/NEURAL_NEXT_REVIEW.md) |
 
 ## Documentation ownership
 

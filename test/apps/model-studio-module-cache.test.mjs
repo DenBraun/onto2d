@@ -21,7 +21,7 @@ function effectiveUrl(specifier, referrer) {
 }
 
 test("bare and relative Model Pack imports share the current cache revision", async () => {
-  const helpers = ["index.js", "browser.js", "transport-layout.js", "json-value-table.js", "model-pack-error.js"];
+  const helpers = ["index.js", "browser.js", "transport-layout.js", "json-value-table.js", "model-pack-error.js", "canonical-options.js"];
   const expected = new Map(helpers.map((name) => {
     const unversioned = new URL(`../../packages/model-pack/src/${name}`, documentUrl);
     const versioned = new URL(unversioned);

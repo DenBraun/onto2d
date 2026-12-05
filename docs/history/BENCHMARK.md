@@ -318,8 +318,8 @@ occupied, use `npm run dev:site -- 8087` and the corresponding URL.
    disclosure controls. Expanding one desktop control must not expand the others.
 7. Open History Atlas and follow a History Matters badge, including Operational
    Aging. It should navigate to the corresponding benchmark card. Test
-   a synthetic control's direct card anchor as well. Check that the root Case
-   Studies menu and existing case pages still load.
+   a synthetic control's direct card anchor as well. Check that the Case Studies
+   menu of the shared header and existing case pages still load.
 8. In browser developer tools, block `*/pilot.json` and reload. Results must be
    unavailable, both groups' cards and counts absent, no no-matches message and
    selectors disabled. Remove the block and reload to recover. Automated

@@ -13,7 +13,7 @@ function short(value, length = 22) { return value.length > length ? `${value.sli
 async function sha256Hex(bytes) { const digest = await crypto.subtle.digest("SHA-256", bytes); return [...new Uint8Array(digest)].map((value) => value.toString(16).padStart(2, "0")).join(""); }
 
 async function fetchArtifact() {
-  const response = await fetch(ARTIFACT_URL, { cache: "no-store", credentials: "same-origin", redirect: "error" });
+  const response = await fetch(ARTIFACT_URL, { cache: "no-cache", credentials: "same-origin", redirect: "error" });
   if (!response.ok || response.url !== ARTIFACT_URL.href) throw new Error("The exact in-toto case artifact could not be loaded.");
   const mediaType = response.headers.get("content-type")?.split(";", 1)[0].trim().toLowerCase();
   if (mediaType !== "application/json") throw new Error("The in-toto case artifact has an unexpected media type.");

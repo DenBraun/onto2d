@@ -63,13 +63,14 @@ outcomes remain explicit. The [Structural Geometry Lab](apps/structural-geometry
 presents the verified evidence alongside interactive graph, geometry, flow and
 signature views. The [Principles page](apps/principles/index.html) organizes
 the research directions around an explicit distinguishability foundation. The
-main page of the site is [Drops](apps/drops/README.md), a live field of the
-Level-0 model in a plane.
+main page of the site presents Onto2D over [Drops](apps/drops/README.md), a
+live field of the Level-0 model in a plane, as its background.
 
 ## Try the engine
 
-After `npm ci`, save either example as `example.mjs` in the repository root and
-run `node example.mjs` with Node.js 22+. These examples use the local workspace;
+After `npm ci`, save an example as `example.mjs` in the repository root and
+run `node example.mjs` with Node.js 22+. The arising example continues the
+first one. These examples use the local workspace;
 the root `onto2d` package is private and has not been published to npm.
 
 ### Read a canonical construction rule and its premises

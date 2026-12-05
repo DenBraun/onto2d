@@ -5,7 +5,7 @@ Dependency-free interface for the illustrative finite-path quantity
 
 The disclosed examples are evaluated in the browser. They are not kernel run
 artifacts, solver outputs, or empirical results. The pure toy model is in
-`model.js`; `app.js` renders it.
+`historical-load-model.js`; `historical-load-study.js` renders it.
 
 From the repository root:
 

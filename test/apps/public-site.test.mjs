@@ -177,6 +177,7 @@ const publicDirectories = [
   "apps/cell-lineage-identity-lab",
   "apps/seshat-evidence-dependency-lab",
   "apps/history-atlas",
+  "apps/history-matters-benchmark",
   "apps/external-cases",
   ...historyCaseRegistry.cases.map((entry) => entry.casePagePath.replace(/\/$/, ""))
 ];
@@ -218,7 +219,6 @@ const publicFiles = [
   "assets/js/project-navigation.js",
   "assets/js/model-pack-worker.js",
   "assets/icons/ui-symbols.svg",
-  "assets/icons/onto2d-mark.svg",
   "models/registry.json",
   "cases/history-case-registry.json",
   "cases/history-case-registry.schema.json",
@@ -259,7 +259,7 @@ const shellPages = publicFiles.filter((file) => file.endsWith(".html") && file !
 
 test("the main page is the Drops field with three links to the other main pages", () => {
   assert.doesNotMatch(home, /http-equiv="refresh"/i);
-  assert.doesNotMatch(home, /project-(?:header|footer|shell|nav)|<!-- \/?project:/);
+  assert.doesNotMatch(home, /project-(?:header|footer|shell|nav)|<!-- \/?project:(?:assets|header|footer)/);
   assert.equal([...home.matchAll(/<canvas id="drops-field"/g)].length, 1);
   assert.match(home, /<link rel="stylesheet" href="\.\/assets\/css\/drops\.css\?v=\d{8}\.\d+">/);
   const entry = home.match(/<script type="module" src="\.\/(apps\/drops\/[a-z-]+\.js)\?v=\d{8}\.\d+"><\/script>/)?.[1];
@@ -306,7 +306,7 @@ test("the principles page connects the distinguishability foundation, three dire
   assert.match(principles, /href="\.\.\/\.\.\/apps\/history-atlas\/"/);
   assert.match(principles, /data-case-filter/);
   assert.equal([...principles.matchAll(/data-case-search=/g)].length, historyCaseRegistry.cases.length);
-  assert.match(principles, /<title>Onto2D &#8212; Principles<\/title>/);
+  assert.match(principles, /<title>Principles - Onto2D<\/title>/);
   assert.match(principles, /<h1 id="landing-title">Principles<\/h1>/);
   assert.match(principles, /Choose what counts/);
   assert.match(principles, /Test the added value/);
@@ -329,7 +329,7 @@ test("the History Atlas exposes the validated 3 x 3 portfolio and honest availab
   assert.match(historyAtlasApp, /HISTORY_EFFECTS/);
   assert.match(historyAtlasApp, /entry\.modelPackPath !== null/);
   assert.match(historyAtlasApp, /Explicit research gap/);
-  assert.match(externalCasesMarkup, /rel="canonical" href="\.\.\/history-atlas\/"/);
+  assert.match(externalCasesMarkup, /rel="canonical" href="https:\/\/denbraun\.github\.io\/onto2d\/apps\/history-atlas\/"/);
   assert.match(externalCasesApp, /loadHistoryRegistry\(\)/);
   assert.match(externalCasesApp, /This page describes a bounded research design/);
   assert.match(externalCasesCatalog, /MAX_REGISTRY_BYTES/);
@@ -446,7 +446,7 @@ test("Nix Derivation Identity Lab preserves content, construction, and evidence 
   assert.match(nixApp, /cases\/nix-derivation-identity\/artifacts\/nix-derivation-identity\.json/);
   assert.match(nixApp, /createNixDerivationModel/);
   assert.match(nixApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(nixApp, /cache: "no-store"/);
+  assert.match(nixApp, /cache: "no-cache"/);
   assert.match(nixApp, /redirect: "error"/);
   assert.match(nixApp, /MAX_ARTIFACT_BYTES/);
   assert.match(nixModel, /direct graph contains a non-native/);
@@ -480,7 +480,7 @@ test("OCI Layer History Lab preserves ancestry behind flattened equality", () =>
   assert.match(ociApp, /cases\/oci-layer-history\/artifacts\/oci-layer-history\.json/);
   assert.match(ociApp, /createOciLayerHistoryModel/);
   assert.match(ociApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(ociApp, /cache: "no-store"/);
+  assert.match(ociApp, /cache: "no-cache"/);
   assert.match(ociApp, /redirect: "error"/);
   assert.match(ociModel, /native histories do not converge to one rootfs/);
   assert.match(ociModel, /native history identities were collapsed/);
@@ -514,7 +514,7 @@ test("in-toto Admissibility Explorer separates native verdicts, optional policy,
   assert.match(inTotoApp, /cases\/in-toto-admissibility\/artifacts\/in-toto-admissibility\.json/);
   assert.match(inTotoApp, /createInTotoAdmissibilityModel/);
   assert.match(inTotoApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(inTotoApp, /cache: "no-store"/);
+  assert.match(inTotoApp, /cache: "no-cache"/);
   assert.match(inTotoApp, /redirect: "error"/);
   assert.match(inTotoModel, /commandMismatchSemantics !== "warning-only"/);
   assert.match(inTotoModel, /counterfactual && route\.actual/);
@@ -535,7 +535,7 @@ test("Chemical Synthesis History separates target identity, route identity, and 
   assert.match(chemicalApp, /cases\/chemical-synthesis-history\/artifacts\/chemical-synthesis-history\.json/);
   assert.match(chemicalApp, /createChemicalSynthesisModel/);
   assert.match(chemicalApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(chemicalApp, /cache: "no-store"/);
+  assert.match(chemicalApp, /cache: "no-cache"/);
   assert.match(chemicalApp, /redirect: "error"/);
   assert.match(chemicalModel, /exact product identifier/);
   assert.match(chemicalModel, /native cascade continuity is missing/);
@@ -556,7 +556,7 @@ test("History Equivalence Lab keeps execution identity separate from regime verd
   assert.match(buildEquivalenceApp, /cases\/reproducible-build-equivalence\/artifacts\/reproducible-build-equivalence\.json/);
   assert.match(buildEquivalenceApp, /createHistoryEquivalenceModel/);
   assert.match(buildEquivalenceApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(buildEquivalenceApp, /cache: "no-store"/);
+  assert.match(buildEquivalenceApp, /cache: "no-cache"/);
   assert.match(buildEquivalenceApp, /redirect: "error"/);
   assert.match(buildEquivalenceModel, /distinct histories collapsed/);
   assert.match(buildEquivalenceModel, /Historical Load boundary differs/);
@@ -575,7 +575,7 @@ test("Artwork Provenance Identity Lab keeps source relations, gaps, and identity
   assert.match(artworkApp, /cases\/getty-artwork-provenance\/artifacts\/getty-artwork-provenance\.json/);
   assert.match(artworkApp, /createArtworkProvenanceModel/);
   assert.match(artworkApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(artworkApp, /cache: "no-store"/);
+  assert.match(artworkApp, /cache: "no-cache"/);
   assert.match(artworkApp, /redirect: "error"/);
   assert.match(artworkApp, /const ARTIFACT_URL = new URL\(/);
   assert.doesNotMatch(artworkApp, /const URL = new URL\(/);
@@ -599,7 +599,7 @@ test("Language Lineage & Borrowing Lab keeps genealogy, borrowing, similarity, a
   assert.match(languageApp, /cases\/historical-linguistics\/artifacts\/historical-linguistics\.json/);
   assert.match(languageApp, /createLanguageTransmissionModel/);
   assert.match(languageApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(languageApp, /cache: "no-store"/);
+  assert.match(languageApp, /cache: "no-cache"/);
   assert.match(languageApp, /redirect: "error"/);
   assert.match(languageApp, /marker-end.*borrowing-arrow/);
   assert.match(languageModel, /borrowing boundary differs/);
@@ -620,7 +620,7 @@ test("Textual Transmission Lab preserves readings, attributed reconstruction, an
   assert.match(manuscriptApp, /cases\/manuscript-stemmatics\/artifacts\/manuscript-stemmatics\.json/);
   assert.match(manuscriptApp, /createManuscriptTransmissionModel/);
   assert.match(manuscriptApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(manuscriptApp, /cache: "no-store"/);
+  assert.match(manuscriptApp, /cache: "no-cache"/);
   assert.match(manuscriptApp, /redirect: "error"/);
   assert.match(manuscriptApp, /marker-end.*contamination-arrow/);
   assert.match(manuscriptModel, /contamination boundary differs/);
@@ -642,7 +642,7 @@ test("Operational Aging Lab separates snapshot, history, latent state, and outco
   assert.match(operationalApp, /cases\/operational-aging\/artifacts\/operational-aging\.json/);
   assert.match(operationalApp, /createOperationalAgingModel/);
   assert.match(operationalApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(operationalApp, /cache: "no-store"/);
+  assert.match(operationalApp, /cache: "no-cache"/);
   assert.match(operationalApp, /redirect: "error"/);
   assert.doesNotMatch(operationalApp, /const URL = new URL\(/);
   assert.match(operationalModel, /input boundary differs/);
@@ -664,7 +664,7 @@ test("Ecological Memory Lab separates projected state, event context, and causal
   assert.match(ecologicalApp, /cases\/ecological-memory\/artifacts\/ecological-memory\.json/);
   assert.match(ecologicalApp, /createEcologicalMemoryModel/);
   assert.match(ecologicalApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(ecologicalApp, /cache: "no-store"/);
+  assert.match(ecologicalApp, /cache: "no-cache"/);
   assert.match(ecologicalApp, /redirect: "error"/);
   assert.doesNotMatch(ecologicalApp, /const URL = new URL\(/);
   assert.match(ecologicalModel, /event boundary differs/);
@@ -686,7 +686,7 @@ test("Legal Precedent History Lab separates citation, attributed treatment, and 
   assert.match(legalApp, /cases\/legal-precedent-history\/artifacts\/legal-precedent-history\.json/);
   assert.match(legalApp, /createLegalPrecedentModel/);
   assert.match(legalApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(legalApp, /cache: "no-store"/);
+  assert.match(legalApp, /cache: "no-cache"/);
   assert.match(legalApp, /redirect: "error"/);
   assert.doesNotMatch(legalApp, /const URL = new URL\(/);
   assert.match(legalStyles, /marker-end:url\(#citation-arrow\)/);
@@ -710,7 +710,7 @@ test("Clinical Trajectory Lab separates bounded frames, recorded history, and cl
   assert.match(clinicalApp, /cases\/clinical-trajectories\/artifacts\/clinical-trajectories\.json/);
   assert.match(clinicalApp, /createClinicalTrajectoryModel/);
   assert.match(clinicalApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(clinicalApp, /cache: "no-store"/);
+  assert.match(clinicalApp, /cache: "no-cache"/);
   assert.match(clinicalApp, /redirect: "error"/);
   assert.match(clinicalApp, /MAX_ARTIFACT_BYTES/);
   assert.doesNotMatch(clinicalApp, /const URL = new URL\(/);
@@ -734,7 +734,7 @@ test("Galactic Archaeology Lab separates observation, derivation, classification
   assert.match(galacticApp, /cases\/galactic-archaeology\/artifacts\/galactic-archaeology\.json/);
   assert.match(galacticApp, /createGalacticArchaeologyModel/);
   assert.match(galacticApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(galacticApp, /cache: "no-store"/);
+  assert.match(galacticApp, /cache: "no-cache"/);
   assert.match(galacticApp, /redirect: "error"/);
   assert.match(galacticApp, /MAX_ARTIFACT_BYTES/);
   assert.doesNotMatch(galacticApp, /const URL = new URL\(/);
@@ -760,7 +760,7 @@ test("Historical Evidence Dependency Lab preserves native codes, exact support i
   assert.match(seshatApp, /cases\/seshat-epistemic-provenance\/artifacts\/seshat-epistemic-provenance\.json/);
   assert.match(seshatApp, /createSeshatEvidenceModel/);
   assert.match(seshatApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(seshatApp, /cache: "no-store"/);
+  assert.match(seshatApp, /cache: "no-cache"/);
   assert.match(seshatApp, /redirect: "error"/);
   assert.match(seshatApp, /MAX_ARTIFACT_BYTES/);
   assert.doesNotMatch(seshatApp, /const URL = new URL\(/);
@@ -789,7 +789,7 @@ test("Material Process History Lab separates nominal recipe, native identity, me
   assert.match(materialApp, /cases\/material-process-history\/artifacts\/material-process-history\.json/);
   assert.match(materialApp, /createMaterialProcessHistoryModel/);
   assert.match(materialApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(materialApp, /cache: "no-store"/);
+  assert.match(materialApp, /cache: "no-cache"/);
   assert.match(materialApp, /redirect: "error"/);
   assert.match(materialApp, /MAX_ARTIFACT_BYTES/);
   assert.doesNotMatch(materialApp, /const URL = new URL\(/);
@@ -816,7 +816,7 @@ test("Evolutionary Contingency Lab preserves protocol-conditioned accessibility 
   assert.match(lteeApp, /cases\/ltee-evolutionary-contingency\/artifacts\/ltee-evolutionary-contingency\.json/);
   assert.match(lteeApp, /createEvolutionaryContingencyModel/);
   assert.match(lteeApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(lteeApp, /cache: "no-store"/);
+  assert.match(lteeApp, /cache: "no-cache"/);
   assert.match(lteeApp, /redirect: "error"/);
   assert.match(lteeApp, /MAX_ARTIFACT_BYTES/);
   assert.doesNotMatch(lteeApp, /const URL = new URL\(/);
@@ -843,7 +843,7 @@ test("Airflow Constraint Resolution Lab keeps the finite path cost separate from
   assert.match(airflowApp, /cases\/airflow-dependency-constraints\/artifacts\/airflow-dependency-constraints\.json/);
   assert.match(airflowApp, /createAirflowConstraintModel/);
   assert.match(airflowApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(airflowApp, /cache: "no-store"/);
+  assert.match(airflowApp, /cache: "no-cache"/);
   assert.match(airflowApp, /redirect: "error"/);
   assert.match(airflowApp, /MAX_ARTIFACT_BYTES/);
   assert.doesNotMatch(airflowApp, /const URL = new URL\(/);
@@ -869,7 +869,7 @@ test("Mineral Formation History Explorer preserves source records, interpretatio
   assert.match(mineralApp, /cases\/mineral-formation-history\/artifacts\/mineral-formation-history\.json/);
   assert.match(mineralApp, /createMineralFormationModel/);
   assert.match(mineralApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(mineralApp, /cache: "no-store"/);
+  assert.match(mineralApp, /cache: "no-cache"/);
   assert.match(mineralApp, /redirect: "error"/);
   assert.match(mineralApp, /MAXIMUM_ARTIFACT_BYTES/);
   assert.doesNotMatch(mineralApp, /const URL = new URL\(/);
@@ -890,7 +890,7 @@ test("Cell Lineage Identity Lab preserves observation, grouping, reconstruction,
   assert.match(cellLineageApp, /cases\/cell-lineage-identity\/artifacts\/cell-lineage-identity\.json/);
   assert.match(cellLineageApp, /createCellLineageModel/);
   assert.match(cellLineageApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(cellLineageApp, /cache: "no-store"/);
+  assert.match(cellLineageApp, /cache: "no-cache"/);
   assert.match(cellLineageApp, /redirect: "error"/);
   assert.match(cellLineageApp, /MAXIMUM_ARTIFACT_BYTES/);
   assert.doesNotMatch(cellLineageApp, /const URL = new URL\(/);
@@ -914,7 +914,7 @@ test("Git History Identity Lab verifies one immutable artifact across four regim
   assert.match(gitHistoryApp, /cases\/git-history-identity\/artifacts\/history-identity\.json/);
   assert.match(gitHistoryApp, /createGitHistoryModel/);
   assert.match(gitHistoryApp, /crypto\.subtle\.digest\("SHA-256"/);
-  assert.match(gitHistoryApp, /cache: "no-store"/);
+  assert.match(gitHistoryApp, /cache: "no-cache"/);
   assert.match(gitHistoryApp, /redirect: "error"/);
   assert.match(gitHistoryApp, /MAX_ARTIFACT_BYTES/);
   assert.match(gitHistoryModel, /Object\.freeze/);
@@ -1377,4 +1377,29 @@ test("graph sidebars keep machine fields on bounded single lines", () => {
   assert.match(bootstrapStyles, /\.trace-item code\s*\{[^}]*overflow:hidden[^}]*text-overflow:ellipsis[^}]*white-space:nowrap/s);
   assert.match(read("assets/css/study-historical-load.css"), /\.constraint-copy small\s*\{[^}]*overflow:\s*hidden[^}]*text-overflow:\s*ellipsis[^}]*white-space:\s*nowrap/s);
   assert.match(motifStyles, /\.edge-list code,\.identity code\s*\{[^}]*overflow:hidden[^}]*text-overflow:ellipsis[^}]*white-space:nowrap/s);
+});
+
+test("every page names its published address once and the sitemap lists the pages that are their own address", async () => {
+  const { SITE, pageAddress, sitePages } = await import("../../scripts/site-shell.mjs");
+  const pages = await sitePages();
+  assert.ok(pages.includes("index.html") && pages.includes("apps/model-studio/index.html"));
+  const sitemap = read("sitemap.xml");
+  for (const page of pages) {
+    const markup = read(page);
+    const canonical = [...markup.matchAll(/<link rel="canonical" href="([^"]+)">/g)].map((match) => match[1]);
+    assert.deepEqual(canonical, [pageAddress(page)], page);
+    assert.ok(canonical[0].startsWith(SITE), page);
+    assert.equal(markup.match(/property="og:description" content="([^"]*)"/)?.[1], markup.match(/name="description" content="([^"]*)"/)?.[1], page);
+    assert.equal(sitemap.includes(`<loc>${pageAddress(page)}</loc>`), true, page);
+  }
+  assert.equal([...sitemap.matchAll(/<loc>/g)].length, new Set(pages.map(pageAddress)).size);
+});
+
+test("every page links the favicon and the icon styles under one revision", async () => {
+  const { sitePages } = await import("../../scripts/site-shell.mjs");
+  const revisions = new Set();
+  for (const page of await sitePages()) {
+    for (const match of read(page).matchAll(/assets\/(?:icons\/favicon\.ico|css\/ui-icons\.css)\?v=([^"]+)/g)) revisions.add(match[1]);
+  }
+  assert.equal(revisions.size, 1, [...revisions].join(", "));
 });

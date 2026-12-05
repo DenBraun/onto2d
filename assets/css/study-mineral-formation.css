@@ -168,7 +168,6 @@ h2 { margin: 0; font: 500 clamp(24px,calc(19px + .64vw),28px)/1.2 var(--serif); 
 .source-links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
 .source-links a { padding: 11px 14px; border: 1px solid var(--line); text-decoration: none; font: 700 12px/1 var(--mono); }
 .source-links a:hover, .source-links a:focus-visible { border-color: var(--ore); color: var(--ore-dark); }
-.study-footer { padding: 28px clamp(24px, 5vw, 80px); border-top: 1px solid var(--line-strong); color: var(--muted); background: #e8e2d7; font: 12px/1.5 var(--mono); text-align: center; }
 
 @media (max-width: 1180px) {
   .metric-grid { grid-template-columns: repeat(3, 1fr); }

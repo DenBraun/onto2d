@@ -4,9 +4,10 @@ import test from "node:test";
 import { createLazyModelPresentation } from "@onto2d/view/lazy";
 import { plainFailure, plainLocator, plainProse, plainSlug, readingExtent, recordCatalogEntry, recordDisplayName, slugWords } from "../../apps/model-studio/plain-text.js";
 import { resolveRecordEvidence } from "../../apps/model-studio/record-evidence.js";
+import { releaseVersion } from "./model-studio-source.mjs";
 
 const root = new URL("../../", import.meta.url);
-const directory = new URL("apps/model-studio/data/causal-emergence/2026.12.04.0/", root);
+const directory = new URL(`apps/model-studio/data/causal-emergence/${releaseVersion}/`, root);
 const graph = JSON.parse(await readFile(new URL("graph.json", directory), "utf8"));
 const names = new Map(graph.nodes.map((node) => [node.id, recordDisplayName(node.name)]));
 const nameOf = (id) => names.get(id);

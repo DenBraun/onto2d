@@ -4,14 +4,14 @@
 // at the drop that the player points at, and the invitation in the middle of
 // an empty field.
 
-import { createCell, SMALLEST } from "./cell.js?v=20261205.1";
-import { supportsField } from "./field/gpu.js?v=20261205.1";
-import { createHands } from "./hands.js?v=20261205.1";
-import { createSound } from "./sound/synth.js?v=20261205.1";
-import { BODY_HEIGHT, windowOf } from "./view/camera.js?v=20261205.1";
-import { createWorld } from "./world.js?v=20261205.1";
+import { createCell, SMALLEST } from "./cell.js?v=20261205.3";
+import { supportsField } from "./field/gpu.js?v=20261205.3";
+import { createHands } from "./hands.js?v=20261205.3";
+import { createSound } from "./sound/synth.js?v=20261205.3";
+import { BODY_HEIGHT, windowOf } from "./view/camera.js?v=20261205.3";
+import { createWorld } from "./world.js?v=20261205.3";
 
-const DATA = new URL("./data/field.json?v=20261205.1", import.meta.url);
+const DATA = new URL("./data/field.json?v=20261205.3", import.meta.url);
 const SHARPEST = 2; // most canvas pixels per CSS pixel
 const MOST_PIXELS = 3.7e6; // of the canvas; a larger window is drawn coarser
 const TAG = { gap: 10, edge: 8, follow: 0.4 }; // pixels between a drop and its tag, pixels kept from the edges, share of the way moved in a frame

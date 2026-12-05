@@ -21,7 +21,8 @@ const contentTypes = Object.freeze({
   ".md": "text/markdown; charset=utf-8",
   ".mjs": "text/javascript; charset=utf-8",
   ".svg": "image/svg+xml",
-  ".txt": "text/plain; charset=utf-8"
+  ".txt": "text/plain; charset=utf-8",
+  ".xml": "application/xml; charset=utf-8"
 });
 
 const server = createServer(async (request, response) => {
@@ -46,6 +47,11 @@ const server = createServer(async (request, response) => {
     }
 
     const fileStat = await stat(absolutePath);
+    if (fileStat.isDirectory() && !pathname.endsWith("/")) {
+      // A folder without its closing slash, as GitHub Pages answers it.
+      response.writeHead(301, { "Cache-Control": "no-store, max-age=0", "Location": `${requestUrl.pathname}/${requestUrl.search}` }).end();
+      return;
+    }
     if (!fileStat.isFile()) throw new Error("Not a file");
 
     response.writeHead(200, {

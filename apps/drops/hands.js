@@ -13,8 +13,8 @@
 // drop of the charge it prefers. A hand held still on a drop fills it after a
 // moment. Once a hand moves, it only carries until it is lifted.
 
-import { GRIP_HEIGHT, planeAt } from "./view/camera.js?v=20261205.1";
-import { beyondWall } from "./world.js?v=20261205.1";
+import { GRIP_HEIGHT, planeAt } from "./view/camera.js?v=20261205.3";
+import { beyondWall } from "./world.js?v=20261205.3";
 
 const WELL = { depth: 0.16, radius: 5 }; // in the potential of the fields
 const GRIP = 0.15; // seconds of play in which a well closes on a drop and lets it go

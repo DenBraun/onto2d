@@ -1,7 +1,7 @@
 # Structural Geometry Lab
 
 The [laboratory](index.html) is the D7 presentation of the verified Structural
-Geometry tools and biological studies. The [homepage](../../index.html) connects
+Geometry tools and biological studies. The [Principles page](../principles/index.html) connects
 a distinguishability foundation to canonical identity, network motifs and
 historical load, followed by the geometry laboratory.
 
@@ -16,7 +16,7 @@ npm run dev:site
 
 Open `http://127.0.0.1:8080/` and
 `http://127.0.0.1:8080/apps/structural-geometry-lab/`.
-The site check also runs in `npm run build`. Run `npm test` and `npm run build`
+The site check also runs in `npm run check:research`. Run `npm test` and `npm run build`
 for repository validation. Site generation needs the committed reports and
 installed workspace dependencies; it does not need ignored native-data caches,
 new downloads, Python training or a full biological replay.

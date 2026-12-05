@@ -3,8 +3,9 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { createModelView, layoutNeighborhood } from "@onto2d/view";
 import { decodeJsonValueTable, isJsonValueTable } from "../../packages/model-pack/src/json-value-table.js";
+import { releaseVersion } from "./model-studio-source.mjs";
 
-const releaseRoot = new URL("../../models/causal-emergence/releases/2026.12.04.0/", import.meta.url);
+const releaseRoot = new URL(`../../models/causal-emergence/releases/${releaseVersion}/`, import.meta.url);
 const loaded = new Map();
 
 function json(path) {

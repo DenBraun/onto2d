@@ -1,7 +1,7 @@
 # Drops
 
-The main page of the site (`index.html` in the repository root): a live field
-of the Level-0 model in a plane. Every drop is a node of three coupled fields.
+The live background of the site's main page (`index.html` in the repository
+root): a field of the Level-0 model in a plane. Every drop is a node of three coupled fields.
 The page steps the equations of the model on the graphics card. It opens
 empty, and the visitor creates nodes, fills them, carries them, squeezes them
 together, shakes them and listens to them.

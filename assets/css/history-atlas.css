@@ -1,7 +1,7 @@
 .atlas-hero { border-bottom:1px solid var(--line); background:radial-gradient(circle at 78% 15%,rgb(53 100 122 / 13%),transparent 27rem),linear-gradient(135deg,rgb(251 250 245 / 88%),rgb(242 239 230 / 68%)); }
 .atlas-hero-inner,.atlas-content { width:min(1500px,calc(100% - 40px)); margin:0 auto; }
 .atlas-hero-inner { min-height:0; display:grid; grid-template-columns:minmax(0,1.35fr) minmax(320px,.65fr); align-items:end; gap:76px; padding:64px 0 57px; }
-.atlas-hero h1 { max-width:900px; margin:14px 0 20px; font-family:var(--serif); font-size:clamp(26px,calc(19px + .98vw),33px); font-weight:400; line-height:1.2; letter-spacing:-.01em; }
+.atlas-hero h1 { max-width:900px; margin:14px 0 20px; font-family:var(--serif); font-size:clamp(26px,calc(19px + .98vw),32px); font-weight:400; line-height:1.2; letter-spacing:-.01em; }
 .atlas-hero h1 em { color:var(--accent); font-style:normal; }
 .atlas-facts { margin:0; display:grid; border:1px solid var(--line); background:rgb(251 250 245 / 82%); }
 .atlas-facts div { min-width:0; display:grid; grid-template-columns:116px minmax(0,1fr); gap:12px; padding:14px 16px; border-bottom:1px solid var(--line); }

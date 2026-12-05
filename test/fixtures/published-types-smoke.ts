@@ -11,6 +11,7 @@ import { defineScientificAdapter } from "@onto2d/scientific-adapter";
 import { writePackageRunArtifactBundle } from "@onto2d/run-store";
 import { runCli, type RunCliOptions } from "@onto2d/cli";
 import { buildModelPack, type ModelPack } from "@onto2d/model-pack";
+import { LEVEL_ZERO_SOLVER_STATUS, LevelZeroSolverError, levelZeroReferenceSolver, type LevelZeroSolverErrorCode } from "@onto2d/level-zero-solver";
 import {
   prepareOllivierRequest, acceptOllivierResponse, verifyOllivierArtifact,
   createOllivierAnalyzer, createOllivierAnalysis, type OllivierArtifact, type OllivierInput
@@ -773,3 +774,8 @@ GEOMETRIC_SIGNATURE_POLICY.limits.maxFrames = 26;
 // @ts-expect-error Feature values and coverage are readonly.
 geometricSignature.features[0].coverage.numerator = 1;
 void geometricEngine;
+const levelZeroStatus: "phase-b-reference-ready" = LEVEL_ZERO_SOLVER_STATUS;
+const levelZeroCode: LevelZeroSolverErrorCode = new LevelZeroSolverError("LEVEL_ZERO_REQUEST_INVALID", "Invalid request").code;
+// @ts-expect-error Error codes are a closed list.
+new LevelZeroSolverError("LEVEL_ZERO_UNKNOWN", "Unknown");
+void [levelZeroStatus, levelZeroCode, levelZeroReferenceSolver];

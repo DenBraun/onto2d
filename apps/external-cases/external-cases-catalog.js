@@ -500,7 +500,7 @@ export function historyCaseById(cases, caseId) {
 
 export async function loadHistoryRegistry(fetchImpl = fetch) {
   const response = await fetchImpl(HISTORY_REGISTRY_URL, {
-    cache: "no-store",
+    cache: "no-cache",
     credentials: "same-origin",
     redirect: "error"
   });
