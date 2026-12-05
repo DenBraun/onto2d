@@ -135,7 +135,8 @@ they are not a software changelog.
 
 ## Browser and publication checks
 
-All public pages except Model Studio share a static header and footer generated
+The main page (`index.html`, the Drops field) and Model Studio have layouts of
+their own. All other public pages share a static header and footer generated
 by `scripts/site-shell.mjs`. Edit that template and `assets/css/project-shell.css`,
 then run `npm run site:shell:build`. Page subtitles live in `data-project-subtitle`;
 case links come from the validated history registry. `npm run check:site-shell`

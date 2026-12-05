@@ -37,13 +37,18 @@ compared within a tolerance, not byte for byte:
 npm run case:level-0:charged-collective:verify
 npm run case:level-0:finite-range:verify
 npm run case:level-0:three-dimensions:verify
+npm run case:level-0:two-dimensions:verify
 ```
 
 The first is [`CHARGED_COLLECTIVE.md`](CHARGED_COLLECTIVE.md); the second adds a
 repulsion of finite range to the same nodes,
 [`FINITE_RANGE.md`](FINITE_RANGE.md); the third repeats both in three space
 dimensions, [`THREE_DIMENSIONS.md`](THREE_DIMENSIONS.md), and records the
-scenes that the site plays (`npm run case:level-0:three-dimensions:animation`).
+scenes that the site plays (`npm run case:level-0:three-dimensions:animation`);
+the fourth repeats the third in the plane,
+[`TWO_DIMENSIONS.md`](TWO_DIMENSIONS.md), with the reference kernel of the
+field that the main page of the site shows live, and writes the data of that
+page (`npm run case:level-0:two-dimensions:drops`).
 
 The default `case:level-0` command runs the integrated gated pipeline. Its
 human-readable conclusion is in
