@@ -4,6 +4,8 @@ import test from "node:test";
 import { BEYOND, createCell, SMALLEST, TIGHTEST } from "../../apps/drops/cell.js";
 import { createDropTracker, findLumps } from "../../apps/drops/field/tracker.js";
 import { createPace } from "../../apps/drops/pace.js";
+import { reportAddress, TEMPLATE } from "../../apps/drops/report.js";
+import { valueAt } from "../../apps/drops/slider.js";
 import { BODY_HEIGHT, fitView, GRIP_HEIGHT, planeAt, planeShape, TILT, windowOf } from "../../apps/drops/view/camera.js";
 import { RIM, beyondWall } from "../../apps/drops/world.js";
 
@@ -241,6 +243,7 @@ test("squeezing brings the wall into the window, and shaking swings it", () => {
 
   world.drops = [{ size: 1 }, { size: 2.2 }, { size: 0.5 * SMALLEST }];
   assert.deepEqual(cell.drops().map((drop) => drop.size), [1, 2.2]);
+  assert.ok(SMALLEST < 0.1, "the smallest drop that a click creates counts as a drop");
 
   // A window that shrinks at once is followed no faster than drops can move: well under the speed of the waves.
   const sudden = worldOf();
@@ -379,6 +382,41 @@ test("the data of the page are those of the plane study", () => {
   }
 });
 
+test("a slider takes its value from the place of the pointer and snaps to the value it opened at", () => {
+  const bond = { min: 0.5, max: 1.5, step: 0.01, home: 1 };
+  assert.equal(valueAt(0, bond), 0.5);
+  assert.equal(valueAt(1, bond), 1.5);
+  assert.equal(valueAt(-3, bond), 0.5, "a pointer beyond the pill stays at its end");
+  assert.equal(valueAt(7, bond), 1.5);
+  assert.equal(valueAt(0.82, bond), 1.32);
+  assert.equal(valueAt(0.333, bond), 0.83, "the value keeps to the steps of the slider");
+  // Near the opening value the slider returns to it exactly.
+  assert.equal(valueAt(0.515, bond), 1);
+  assert.equal(valueAt(0.48, bond), 1);
+  assert.notEqual(valueAt(0.55, bond), 1);
+  const repulsion = { min: 0, max: 4, step: 0.05, home: 1 };
+  assert.equal(valueAt(0.262, repulsion), 1);
+  assert.equal(valueAt(0.6, repulsion), 2.4);
+  // A slider that opened at an end snaps to that end.
+  assert.equal(valueAt(0.02, { min: -1, max: 1, step: 0.02, home: -1 }), -1);
+  assert.equal(valueAt(0.98, { min: 0.1, max: 1, step: 0.05, home: 1 }), 1);
+  assert.equal(valueAt(0.7, { min: 0, max: 3, step: 1, home: 0 }), 2);
+});
+
+test("the bug report opens the bug form of the repository with what the page knows", () => {
+  const lines = ["Page: https://example.org/", "Field: 2 drops (1.00x, 0.52x)", "Settings: Bond 1.2x & more"];
+  const address = new URL(reportAddress("Main page: ", lines));
+  assert.equal(address.origin + address.pathname, "https://github.com/DenBraun/Onto2D/issues/new");
+  assert.equal(address.searchParams.get("title"), "[Bug]: Main page: ");
+  assert.equal(address.searchParams.get(TEMPLATE.field), lines.join("\n"), "the lines arrive as they were written");
+  // The form exists, has that field and starts its titles the same way.
+  const form = read(`.github/ISSUE_TEMPLATE/${address.searchParams.get("template")}`);
+  assert.match(form, new RegExp(`^    id: ${TEMPLATE.field}$`, "m"));
+  assert.match(form, /^title: "\[Bug\]: "$/m);
+  // Without the script the link still opens the form.
+  assert.ok(read("index.html").includes(`id="drops-report" href="https://github.com/DenBraun/Onto2D/issues/new?template=${TEMPLATE.file}" target="_blank" rel="noopener noreferrer"`));
+});
+
 test("the page offers every element that its script asks for", () => {
   const page = read("index.html");
   const script = read("apps/drops/drops.js");
@@ -387,7 +425,24 @@ test("the page offers every element that its script asks for", () => {
   for (const id of ids) assert.equal(page.split(`id="${id}"`).length, 2, `#${id} must be on the page once`);
   for (const [, id] of page.matchAll(/id="(drops-[a-z-]+)"/g)) assert.ok(ids.has(id), `#${id} is on the page but the script does not use it`);
   for (const selector of [".drops-controls", ".drops-play"]) assert.ok(page.includes(`class="${selector.slice(1)}"`), selector);
-  assert.match(page, /<input type="range" id="drops-squeeze" min="0" max="1" step="0\.01" value="0">/);
+  // Every slider is a pill with its name, its value and a range input, and opens at the value that the page shows.
+  const sliders = [...page.matchAll(/<label class="drops-slider"><span>([^<]+)<\/span><span class="drops-value" id="(drops-[a-z]+)-value" aria-hidden="true">([^<]+)<\/span><input type="range" id="(drops-[a-z]+)" min="([-\d.]+)" max="([-\d.]+)" step="([\d.]+)" value="([-\d.]+)"><\/label>/g)]
+    .map(([, name, valueOf, shown, id, min, max, step, value]) => ({ name, valueOf, shown, id, min: Number(min), max: Number(max), step: Number(step), value: Number(value) }));
+  assert.deepEqual(sliders.map((slider) => slider.name), ["New drop", "Twist", "Repulsion", "Bond", "Squeeze", "Tilt", "Time"]);
+  assert.equal(page.split('class="drops-slider"').length - 1, sliders.length, "every slider is written the same way");
+  const slider = Object.fromEntries(sliders.map((entry) => [entry.id.slice(6), entry]));
+  for (const entry of sliders) {
+    assert.equal(entry.valueOf, entry.id, `${entry.name} shows its own value`);
+    assert.ok(entry.min < entry.max && entry.value >= entry.min && entry.value <= entry.max, entry.name);
+  }
+  // The charge of a new drop runs over the powers of ten, from a tenth of the preferred charge to ten of them, and starts at a tenth.
+  assert.deepEqual([slider.seed.min, slider.seed.max, slider.seed.value, slider.seed.shown], [-1, 1, -1, "0.1&times;"]);
+  assert.match(script, /10 \*\* value/);
+  // The field opens as the model of the study: its own repulsion and closure, a level plane, an open frame, full pace, no twist.
+  for (const name of ["repulsion", "bond", "tempo"]) assert.deepEqual([slider[name].value, slider[name].shown], [1, "1&times;"], name);
+  for (const name of ["tilt", "twist", "squeeze"]) assert.equal(slider[name].value, 0, name);
+  assert.ok(slider.tilt.min === -slider.tilt.max && slider.tempo.max === 1 && slider.tempo.min > 0);
+  assert.ok(Number.isInteger(slider.twist.max) && slider.twist.step === 1);
 
   // Every module of the page asks for the others at the revision of the page, and they exist.
   const revision = page.match(/apps\/drops\/drops\.js\?v=(\d{8}\.\d+)/)[1];

@@ -1,21 +1,25 @@
 // The Drops page: a live field of the Level-0 model in a plane. This file
 // joins the parts: the world (fields, drops, wall), the cell that squeezes
-// and shakes them, the hands of the player, the sound, the controls, the tag
-// at the drop that the player points at, and the invitation in the middle of
-// an empty field.
+// and shakes them, the hands of the player, the sound, the controls and the
+// settings, the tag at the drop that the player points at, the invitation in
+// the middle of an empty field, and the bug report.
 
-import { createCell, SMALLEST } from "./cell.js?v=20261205.3";
-import { supportsField } from "./field/gpu.js?v=20261205.3";
-import { createHands } from "./hands.js?v=20261205.3";
-import { createSound } from "./sound/synth.js?v=20261205.3";
-import { BODY_HEIGHT, windowOf } from "./view/camera.js?v=20261205.3";
-import { createWorld } from "./world.js?v=20261205.3";
+import { createCell, SMALLEST } from "./cell.js?v=20261205.6";
+import { supportsField } from "./field/gpu.js?v=20261205.6";
+import { createHands } from "./hands.js?v=20261205.6";
+import { reportAddress } from "./report.js?v=20261205.6";
+import { bindSliders } from "./slider.js?v=20261205.6";
+import { createSound } from "./sound/synth.js?v=20261205.6";
+import { BODY_HEIGHT, windowOf } from "./view/camera.js?v=20261205.6";
+import { createWorld } from "./world.js?v=20261205.6";
 
-const DATA = new URL("./data/field.json?v=20261205.3", import.meta.url);
+const DATA = new URL("./data/field.json?v=20261205.6", import.meta.url);
 const SHARPEST = 2; // most canvas pixels per CSS pixel
 const MOST_PIXELS = 3.7e6; // of the canvas; a larger window is drawn coarser
 const TAG = { gap: 10, edge: 8, follow: 0.4 }; // pixels between a drop and its tag, pixels kept from the edges, share of the way moved in a frame
-const WORDS = { unit: " the charge it prefers", full: " the charge it prefers; the field is full" }; // after the number of the tag
+// After the number of the tag. A field whose repulsion or closure was changed prefers another charge than the one that the number counts in.
+const WORDS = { unit: " the charge it prefers", changed: " the charge it prefers in the unchanged model", full: "; the field is full" };
+const REVISION = new URL(import.meta.url).searchParams.get("v") ?? "unknown"; // of the page, as it asked for this file
 const $ = (selector) => document.querySelector(selector);
 
 function show(element, text) {
@@ -48,9 +52,15 @@ function tagPlaces(view, drop) {
 
 async function main() {
   const canvas = $("#drops-field");
-  const squeeze = $("#drops-squeeze"), soundButton = $("#drops-sound"), pauseButton = $("#drops-pause");
+  const squeeze = $("#drops-squeeze"), tilt = $("#drops-tilt"), tempo = $("#drops-tempo"), repulsion = $("#drops-repulsion"), bond = $("#drops-bond");
+  const seed = $("#drops-seed"), twist = $("#drops-twist"), together = $("#drops-together");
+  const soundButton = $("#drops-sound"), pauseButton = $("#drops-pause"), report = $("#drops-report");
   const status = $("#drops-status"), tag = $("#drops-tag"), invite = $("#drops-invite");
+  const knobs = $("#drops-knobs");
+  const paint = bindSliders(knobs); // draws the sliders again after the page set their values
+  const pressed = (button) => button.getAttribute("aria-pressed") === "true";
   let running = true;
+  let world = null; // the field, once it started
 
   // Shows the note in the middle of the page in place of the field; without a reason, the note as the page wrote it.
   function fail(title, reason) {
@@ -65,6 +75,29 @@ async function main() {
   }
 
   const gl = canvas.getContext("webgl2", { antialias: false, alpha: false, depth: false, stencil: false, powerPreference: "high-performance" });
+
+  // What a bug report says about the page: its address and revision, the
+  // field and its settings, the window, the graphics card and the browser.
+  function environment() {
+    const drops = world ? world.drops.filter((drop) => drop.size >= SMALLEST) : [];
+    const sizes = drops.length ? ` (${drops.map((drop) => `${drop.size.toFixed(2)}x`).join(", ")})` : "";
+    const settings = [["New drop", `${Number((10 ** Number(seed.value)).toPrecision(2))}x`], ["Twist", twist.value], ["In step", pressed(together) ? "on" : "off"],
+      ["Repulsion", `${repulsion.value}x`], ["Bond", `${bond.value}x`], ["Squeeze", squeeze.value], ["Tilt", tilt.value], ["Time", `${tempo.value}x`],
+      ["Pause", pressed(pauseButton) ? "on" : "off"], ["Sound", pressed(soundButton) ? "on" : "off"]];
+    const named = gl?.getExtension("WEBGL_debug_renderer_info");
+    return [
+      `Page: ${window.location.href}`,
+      `Version: main page, revision ${REVISION}`,
+      `Field: ${running && world ? `${drops.length} ${drops.length === 1 ? "drop" : "drops"}${sizes}` : `not running (${$("#drops-message").querySelector("h2").textContent})`}`,
+      `Settings: ${settings.map(([name, value]) => `${name} ${value}`).join(", ")}`,
+      `Window: ${window.innerWidth} x ${window.innerHeight}, pixel ratio ${window.devicePixelRatio}`,
+      `Graphics: ${gl ? gl.getParameter(named ? named.UNMASKED_RENDERER_WEBGL : gl.RENDERER) : "no WebGL 2"}`,
+      `Browser: ${window.navigator.userAgent}`
+    ];
+  }
+  // The report is written when the link is about to be used, also by a key or into a new tab.
+  for (const type of ["pointerdown", "keydown", "click"]) report.addEventListener(type, () => report.setAttribute("href", reportAddress("Main page: ", environment())));
+
   if (!supportsField(gl)) return fail();
   let data, refresh;
   try {
@@ -87,7 +120,7 @@ async function main() {
       return null;
     }
   }
-  let world = worldFor(canvas.clientWidth / Math.max(1, canvas.clientHeight));
+  world = worldFor(canvas.clientWidth / Math.max(1, canvas.clientHeight));
   if (!world) return;
   let cell = createCell(world);
   const hands = createHands(canvas);
@@ -96,18 +129,45 @@ async function main() {
   let shown = false; // whether the picture of a field that stands still is already on the screen
   let clear = 0; // pixels at the top of the window that the logo, the menu and the buttons take
 
-  function report(count) {
-    show(status, `${count} ${count === 1 ? "drop" : "drops"}`);
-    canvas.dataset.drops = String(count);
-    invite.classList.toggle("is-gone", count > 0);
+  function count(drops) {
+    show(status, `${drops} ${drops === 1 ? "drop" : "drops"}`);
+    canvas.dataset.drops = String(drops);
+    invite.classList.toggle("is-gone", world.drops.length > 0); // also lumps too small to count: the field is not empty
+  }
+
+  // How the value of every slider reads in its pill.
+  const times = (value) => `${value}\u00d7`;
+  const sizeOf = (value) => Number((10 ** value).toPrecision(2)); // the charge of a new drop runs evenly over the powers of ten
+  const READS = [[seed, $("#drops-seed-value"), (value) => times(sizeOf(value))], [twist, $("#drops-twist-value"), String],
+    [repulsion, $("#drops-repulsion-value"), times], [bond, $("#drops-bond-value"), times],
+    [squeeze, $("#drops-squeeze-value"), (value) => `${Math.round(100 * value)}%`], [tilt, $("#drops-tilt-value"), String], [tempo, $("#drops-tempo-value"), times]];
+
+  // Everything that the sliders and In step choose. The nodes that a click
+  // creates: their charge in preferred charges, the turns of their phase
+  // around them, and whether they start in step with each other. The frame:
+  // how far it is squeezed. The field: its pace, the strengths of the
+  // repulsion and of the closure as multiples of those of the model, and the
+  // tilt of the plane, which lowers the side that the slider is moved to.
+  function apply() {
+    hands.sow({ size: sizeOf(Number(seed.value)), twist: Number(twist.value), together: pressed(together) });
+    cell.squeezeTo(Number(squeeze.value));
+    Object.assign(world, { tempo: Number(tempo.value), repulsion: Number(repulsion.value), bond: Number(bond.value), tilt: -Number(tilt.value) });
+    for (const [knob, place, words] of READS) {
+      const text = words(Number(knob.value));
+      show(place, text);
+      knob.setAttribute("aria-valuetext", text);
+    }
+    shown = false;
   }
 
   function start() {
     hands.release();
     world.clear();
     squeeze.value = "0";
+    paint();
     cell.start();
-    report(0); // the field starts empty
+    apply(); // the other settings stay as they are, also in a new world
+    count(0); // the field starts empty
     shown = false;
   }
 
@@ -153,7 +213,7 @@ async function main() {
       return;
     }
     if (fresh || !tagged) show(tag.firstElementChild, `${drop.size.toFixed(2)}\u00d7`);
-    const words = full ? WORDS.full : WORDS.unit;
+    const words = (world.repulsion === 1 && world.bond === 1 ? WORDS.unit : WORDS.changed) + (full ? WORDS.full : "");
     if (tag.lastChild.textContent !== words) tag.lastChild.textContent = words;
     const { u, over, under } = tagPlaces(world.view, drop);
     const width = canvas.clientWidth, height = canvas.clientHeight;
@@ -167,7 +227,11 @@ async function main() {
     tag.style.transform = `translate(${tagged.x.toFixed(1)}px, ${tagged.y.toFixed(1)}px)`;
   }
 
-  squeeze.addEventListener("input", () => cell.squeezeTo(Number(squeeze.value)));
+  knobs.addEventListener("input", apply);
+  together.addEventListener("click", () => {
+    together.setAttribute("aria-pressed", String(!pressed(together)));
+    apply();
+  });
   $("#drops-shake").addEventListener("click", () => cell.shake());
   soundButton.addEventListener("click", toggleSound);
   pauseButton.addEventListener("click", togglePause);
@@ -208,7 +272,7 @@ async function main() {
     // A new node is read at once: it is pointed at, heard, and drawn also in a field that stands still.
     const met = created ? world.look() : [];
     if (created) {
-      report(cell.drops().length);
+      count(cell.drops().length);
       shown = false;
     }
     cell.frame(played);
@@ -221,7 +285,7 @@ async function main() {
       if (event.drop.size >= SMALLEST) sound.play(event, halfWidth);
     }
     if (frames % 3 === 0) sound.update(world.paused ? [] : drops, halfWidth);
-    if (frames % 10 === 0) report(drops.length);
+    if (frames % 10 === 0) count(drops.length);
     label(pointed, frames % 6 === 0, full);
     // A field that stands still is drawn once and then left on the screen.
     if (!world.paused || !shown) {

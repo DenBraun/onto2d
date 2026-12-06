@@ -8,8 +8,10 @@
 //   A = (psi_1, psi_2), B = (psi_3, dt psi_3), C = (dt psi_1, dt psi_2).
 // Added to the equations of kernel.js, for the page only: a wall (a potential
 // that rises outside a rounded box, and beyond its top a rim that swallows
-// waves), wells under the pointers, and a pour that scales the fields up
-// around a point, so that a drop there gains charge.
+// waves), a tilt (a potential that rises evenly from one side of the wall to
+// the other), wells under the pointers, and a pour that scales the fields up
+// around a point, so that a drop there gains charge. The strengths of the
+// repulsion and of the closure can be set apart from those of the model.
 
 const VERTEX = `#version 300 es
 void main() {
@@ -33,7 +35,7 @@ const STEP = `${HEADER}
 uniform sampler2D uA, uB, uC, uPhi;
 uniform ivec2 uCoarse;
 uniform int uDivide;
-uniform float uDt, uInverse, uLambda, uQuartic, uRepulsion;
+uniform float uDt, uInverse, uLambda, uQuartic, uRepulsion, uTilt;
 uniform vec3 uMass;
 uniform vec4 uWall;       // half width, half height, corner radius, softness
 uniform vec2 uWallCentre;
@@ -75,7 +77,7 @@ void main() {
   vec2 at = place(p);
   vec2 q = abs(at - uWallCentre) - (uWall.xy - uWall.z);
   float outside = length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - uWall.z;
-  float added = uWallPower.x * smoothstep(0.0, uWall.w, outside);
+  float added = uWallPower.x * smoothstep(0.0, uWall.w, outside) + uTilt * clamp(at.x, -uWall.x, uWall.x);
   float damping = uWallPower.y * smoothstep(uWall.w, 2.5 * uWall.w, outside);
   for (int k = 0; k < 4; k++) {
     vec2 d = at - uPointer[k].xy;
@@ -157,13 +159,17 @@ void main() {
 }`;
 
 // Adds a circular node: f_i(r) with the phases of a state that turns at its
-// frequencies, the velocities half a step ahead.
+// frequencies, the velocities half a step ahead. A twisted node turns the
+// phase of its first wave around its middle a whole number of times and that
+// of its third wave back, so that the three stay closed; both waves fall to
+// zero in the middle, where their phase has no direction.
 const PLANT = `${HEADER}
 uniform sampler2D uA, uB, uC, uProfile;
 uniform vec4 uNode;      // x, y, spacing of the profile, number of its points
 uniform vec3 uOmega;
 uniform vec4 uShape;     // amplitude, stretch, angle, time step
 uniform vec2 uPhase;
+uniform vec2 uTwist;     // turns of the phase around the node, radius of the empty middle
 layout(location = 0) out vec4 oA;
 layout(location = 1) out vec4 oB;
 layout(location = 2) out vec4 oC;
@@ -178,7 +184,13 @@ void main() {
     float cell = max(0.0, floor(at));
     float t = max(0.0, at - cell);
     vec3 f = uShape.x * mix(texelFetch(uProfile, ivec2(int(cell), 0), 0).xyz, texelFetch(uProfile, ivec2(int(cell) + 1, 0), 0).xyz, t);
-    vec3 phase = vec3(uPhase, -uPhase.x - uPhase.y);
+    float around = 0.0;
+    if (uTwist.x != 0.0) {
+      float r2 = dot(d, d) / (uTwist.y * uTwist.y);
+      f.xz *= pow(r2 / (1.0 + r2), 0.5 * abs(uTwist.x));
+      around = uTwist.x * atan(d.y, d.x + 1e-7);
+    }
+    vec3 phase = vec3(uPhase.x + around, uPhase.y, -uPhase.x - around - uPhase.y);
     vec3 ahead = phase + 0.5 * uShape.w * uOmega;
     a += vec4(f.x * cos(phase.x), f.x * sin(phase.x), f.y * cos(phase.y), f.y * sin(phase.y));
     b += vec4(f.z * cos(phase.z), f.z * sin(phase.z), uOmega.z * f.z * -sin(ahead.z), uOmega.z * f.z * cos(ahead.z));
@@ -210,6 +222,8 @@ void main() {
   oNumbers = numbers / cells;
   oFields = fields / cells;
 }`;
+
+const TWIST_CORE = 1.5; // radius of the empty middle of a twisted node
 
 function build(gl, fragment) {
   const program = gl.createProgram();
@@ -346,9 +360,11 @@ export function createGpuField(gl, { width, height, spacing, timeStep, divide, m
     /**
      * Advances the fields by `count` steps.
      * @param {number} count
-     * @param {{repulsion?: number, wall?: {halfWidth:number,halfHeight:number,corner:number,softness:number,height:number,damping:number,x?:number,y?:number}, pointers?: {x:number,y:number,radius:number,depth:number}[], pour?: {x:number,y:number,radius:number,rate:number}|null}} [controls]
+     * @param {{repulsion?: number, bond?: number, tilt?: number, wall?: {halfWidth:number,halfHeight:number,corner:number,softness:number,height:number,damping:number,x?:number,y?:number}, pointers?: {x:number,y:number,radius:number,depth:number}[], pour?: {x:number,y:number,radius:number,rate:number}|null}} [controls]
+     *   `repulsion` and `bond` are the strengths of the repulsion and of the closure (those of the model unless given);
+     *   `tilt` is the rise of the potential for a unit of length from left to right, inside the wall
      */
-    step(count, { repulsion = model.repulsionStrength, wall = NO_WALL, pointers = [], pour = null } = {}) {
+    step(count, { repulsion = model.repulsionStrength, bond = model.lambda, tilt = 0, wall = NO_WALL, pointers = [], pour = null } = {}) {
       for (let k = 0; k < count; k += 1) {
         const phi = repulsion > 0 ? solvePotential(model.sourceStrength) : work[0].textures[0];
         const u = begin(programs.step);
@@ -357,9 +373,10 @@ export function createGpuField(gl, { width, height, spacing, timeStep, divide, m
         gl.uniform1i(u.uDivide, divide);
         gl.uniform1f(u.uDt, timeStep);
         gl.uniform1f(u.uInverse, 1 / (spacing * spacing));
-        gl.uniform1f(u.uLambda, model.lambda);
+        gl.uniform1f(u.uLambda, bond);
         gl.uniform1f(u.uQuartic, model.quarticCoefficient);
         gl.uniform1f(u.uRepulsion, repulsion);
+        gl.uniform1f(u.uTilt, tilt);
         gl.uniform3fv(u.uMass, model.massSquared);
         gl.uniform4f(u.uWall, wall.halfWidth, wall.halfHeight, wall.corner, wall.softness);
         gl.uniform2f(u.uWallCentre, wall.x ?? 0, wall.y ?? 0);
@@ -377,9 +394,11 @@ export function createGpuField(gl, { width, height, spacing, timeStep, divide, m
      * Adds a circular node at (x, y), measured from the middle of the grid.
      * `profile` is { spacing, envelopes, frequencies } with envelopes[i][j] =
      * f_i at the radius (j + 1/2) spacing; `phases` are those of the first two
-     * fields, the third follows from them.
+     * fields, the third follows from them. `widen` lays the node this many
+     * times wider, as dense as it is. `twist` turns the phase of the first
+     * field that many times around the node and that of the third back.
      */
-    plant(profile, { x, y, amplitude = 1, stretch = 0, angle = 0, phases = [0, 0] }) {
+    plant(profile, { x, y, amplitude = 1, widen = 1, stretch = 0, angle = 0, phases = [0, 0], twist = 0 }) {
       const count = profile.envelopes[0].length;
       if (!profiles.has(profile)) {
         const data = new Float32Array(count * 4);
@@ -388,10 +407,11 @@ export function createGpuField(gl, { width, height, spacing, timeStep, divide, m
       }
       const u = begin(programs.plant);
       bind(programs.plant, ["uA", "uB", "uC", "uProfile"], [...states[current].textures, profiles.get(profile)]);
-      gl.uniform4f(u.uNode, x, y, profile.spacing, count);
+      gl.uniform4f(u.uNode, x, y, profile.spacing * widen, count);
       gl.uniform3fv(u.uOmega, profile.frequencies);
       gl.uniform4f(u.uShape, amplitude, stretch, angle, timeStep);
       gl.uniform2fv(u.uPhase, phases);
+      gl.uniform2f(u.uTwist, twist, TWIST_CORE);
       draw(states[1 - current], width, height);
       current = 1 - current;
     },
