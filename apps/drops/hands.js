@@ -9,12 +9,14 @@
 // under it. The hands move in the time of the field: while it stands still,
 // a well neither closes nor opens.
 //
-// A hand pressed on the empty plane inside the frame creates a node there: a
-// drop of the charge it prefers. A hand held still on a drop fills it after a
-// moment. Once a hand moves, it only carries until it is lifted.
+// A hand pressed on the empty plane inside the frame creates a node there, of
+// the charge and the twist that the page chose for new drops, and in step
+// with the other new drops if the page chose so. A hand held still on a drop
+// fills it after a moment. Once a hand moves, it only carries until it is
+// lifted.
 
-import { GRIP_HEIGHT, planeAt } from "./view/camera.js?v=20261205.3";
-import { beyondWall } from "./world.js?v=20261205.3";
+import { GRIP_HEIGHT, planeAt } from "./view/camera.js?v=20261205.6";
+import { beyondWall } from "./world.js?v=20261205.6";
 
 const WELL = { depth: 0.16, radius: 5 }; // in the potential of the fields
 const GRIP = 0.15; // seconds of play in which a well closes on a drop and lets it go
@@ -55,6 +57,7 @@ export function createHands(canvas) {
   const held = new Map(); // pointer id -> hand
   let leaving = []; // hands that were lifted, while their wells fade
   let hover = null; // {u, v} of a mouse on the field, pressed or not
+  let seed = { size: 1, twist: 0, together: false }; // a new node: its charge in preferred charges, the turns of its phase around it, whether it is in step with the others
 
   const spot = (event) => {
     const box = canvas.getBoundingClientRect();
@@ -93,6 +96,16 @@ export function createHands(canvas) {
   canvas.addEventListener("contextmenu", (event) => event.preventDefault());
 
   return {
+    /**
+     * Chooses the nodes that a press creates: `size` is their charge in
+     * preferred charges and `twist` the turns of their phase around them;
+     * nodes created `together` start at the phase that a drop of the preferred
+     * charge has by then, so that they are in step with each other.
+     */
+    sow({ size, twist = 0, together = false }) {
+      seed = { size, twist, together };
+    },
+
     /** Lets go of everything at once. */
     release() {
       held.clear();
@@ -122,7 +135,8 @@ export function createHands(canvas) {
         hand.lead = { ...to };
         Object.assign(hand, to);
         if (room && !world.dropAt(to.x, to.y) && beyondWall(world.wall, to.x, to.y) < -KEPT_IN) {
-          world.plant(1, to);
+          const turn = world.preferred.frequency * world.time;
+          world.plant(seed.size, { ...to, twist: seed.twist, phases: seed.together ? [turn, turn] : undefined });
           created = true;
         }
       }

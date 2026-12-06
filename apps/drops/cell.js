@@ -11,7 +11,7 @@ export const BEYOND = 4;
 /** The sides of the cell at full squeeze, as a share of its sides at rest. */
 export const TIGHTEST = 0.55;
 /** A lump of less than this share of the preferred charge is not counted as a drop. */
-export const SMALLEST = 0.12;
+export const SMALLEST = 0.08;
 
 const WALL = { height: 3, softness: 3, damping: 0.6 };
 const CORNER = { open: 6, tight: 18, share: 0.45 }; // an open cell keeps its corners out of the window; no corner is longer than this share of a half side

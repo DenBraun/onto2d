@@ -7,11 +7,11 @@ body { background:var(--drops-stage); color:var(--drops-ink); font:14px/1.5 syst
 #drops-field.is-holding { cursor:grabbing; }
 
 /* Shade in the corners of the field, so that the words over it stay readable when a drop passes under them. */
-.drops-stage::before { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:radial-gradient(ellipse 480px 130px at 0 0,rgba(7,14,13,.78),rgba(7,14,13,0)),radial-gradient(ellipse 420px 160px at 0 100%,rgba(7,14,13,.78),rgba(7,14,13,0)),radial-gradient(ellipse 380px 140px at 100% 100%,rgba(7,14,13,.78),rgba(7,14,13,0)); }
+.drops-stage::before { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:radial-gradient(ellipse 480px 130px at 0 0,rgba(7,14,13,.78),rgba(7,14,13,0)),radial-gradient(ellipse 440px 240px at 0 100%,rgba(7,14,13,.78),rgba(7,14,13,0)),radial-gradient(ellipse 380px 140px at 100% 100%,rgba(7,14,13,.78),rgba(7,14,13,0)); }
 
 /* Four corners over the field. The field stays in reach between their parts. */
 .drops-top,.drops-controls,.drops-play,.drops-note { position:absolute; z-index:1; pointer-events:none; }
-.drops-controls > *,.drops-play > *,.drops-links,.drops-about { pointer-events:auto; }
+.drops-controls > *,.drops-play > *,.drops-links,.drops-about,.drops-report { pointer-events:auto; }
 .drops-top,.drops-controls { top:max(16px,env(safe-area-inset-top)); }
 .drops-play,.drops-note { bottom:max(16px,env(safe-area-inset-bottom)); }
 .drops-top,.drops-play { left:max(var(--drops-edge),env(safe-area-inset-left)); }
@@ -27,9 +27,7 @@ body { background:var(--drops-stage); color:var(--drops-ink); font:14px/1.5 syst
 .drops-links a { color:var(--drops-soft); text-decoration:none; text-shadow:0 1px 6px rgba(6,14,12,.9); }
 .drops-links a:hover,.drops-links a:focus-visible { color:var(--drops-ink); text-decoration:underline; text-underline-offset:3px; }
 
-.drops-controls,.drops-group { display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
-.drops-controls { justify-content:flex-end; }
-.drops-group { column-gap:14px; }
+.drops-controls { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:6px; }
 .drops-stage button { min-height:32px; padding:4px 12px; border:1px solid var(--drops-line); border-radius:999px; background:var(--drops-panel); color:var(--drops-soft); font:inherit; font-size:13px; cursor:pointer; -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
 .drops-stage button:hover,.drops-stage button:focus-visible { color:var(--drops-ink); border-color:var(--drops-bright); }
 .drops-stage button[aria-pressed="true"] { color:#0c1715; background:var(--drops-accent); border-color:var(--drops-accent); }
@@ -41,10 +39,22 @@ body { background:var(--drops-stage); color:var(--drops-ink); font:14px/1.5 syst
 #drops-status,.drops-lead { margin:0; color:var(--drops-soft); font-size:13px; text-shadow:0 1px 6px rgba(6,14,12,.9); }
 #drops-status { color:var(--drops-ink); font-size:14px; }
 #drops-status:empty { display:none; }
-.drops-knob { display:flex; align-items:center; gap:8px; color:var(--drops-soft); font-size:13px; text-shadow:0 1px 6px rgba(6,14,12,.9); }
-.drops-knob input[type="range"] { width:170px; margin:0; accent-color:var(--drops-accent); }
-.drops-knob:hover,.drops-knob:focus-within { color:var(--drops-ink); }
-.drops-knob input[type="range"]:hover,.drops-knob input[type="range"]:focus-visible { accent-color:#d3f3e8; }
+
+/* The settings: a tight grid of sliders. A slider is one pill that holds its
+   name, its value and its track. It fills from the value it opened at to its
+   present value (the script sets --from and --span, shares of its width), and
+   two marks at its rim stand at the present value (--at), clear of the words. */
+.drops-knobs { display:grid; grid-template-columns:repeat(2,minmax(0,150px)); gap:6px; max-width:calc(100vw - 2 * var(--drops-edge)); }
+.drops-slider { position:relative; display:flex; align-items:center; justify-content:space-between; gap:8px; box-sizing:border-box; height:26px; padding:0 11px; overflow:hidden; border:1px solid var(--drops-line); border-radius:999px; background:var(--drops-panel); color:var(--drops-soft); font-size:12.5px; line-height:1; white-space:nowrap; cursor:ew-resize; touch-action:none; -webkit-user-select:none; user-select:none; -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+.drops-slider::before { content:""; position:absolute; top:0; bottom:0; left:calc(var(--from,0) * 100%); width:calc(var(--span,0) * 100%); background:rgba(169,223,206,.2); }
+.drops-slider::after { content:""; position:absolute; top:0; bottom:0; left:clamp(9px,calc(var(--at,0) * 100% - 1px),calc(100% - 11px)); width:2px; background:linear-gradient(var(--drops-accent) 0 5px,transparent 5px calc(100% - 5px),var(--drops-accent) calc(100% - 5px) 100%); opacity:.85; }
+.drops-slider > span { position:relative; }
+.drops-value { color:var(--drops-ink); font-variant-numeric:tabular-nums; }
+.drops-slider input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; pointer-events:none; }
+.drops-slider:hover,.drops-slider:focus-within { color:var(--drops-ink); border-color:var(--drops-bright); }
+.drops-slider:hover::after,.drops-slider:focus-within::after { opacity:1; }
+.drops-pair { display:flex; gap:6px; }
+.drops-stage .drops-pair button { flex:1; min-height:26px; height:26px; padding:0 6px; font-size:12.5px; line-height:1; }
 
 /* The charge of the drop under the pointer, shown at the drop. The script moves it. */
 .drops-tag { position:absolute; z-index:1; top:0; left:0; margin:0; padding:3px 9px; border:1px solid var(--drops-line); border-radius:999px; background:rgba(10,21,19,.78); color:var(--drops-soft); font-size:12.5px; line-height:1.4; white-space:nowrap; pointer-events:none; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
@@ -60,9 +70,14 @@ body { background:var(--drops-stage); color:var(--drops-ink); font:14px/1.5 syst
 @media (prefers-reduced-motion:reduce) { .drops-invite, .drops-invite.is-gone { transition:none; } }
 
 .drops-note { display:flex; flex-direction:column; align-items:flex-end; gap:2px; text-align:right; }
+.drops-foot { display:flex; align-items:center; gap:10px; }
 .drops-about summary { display:inline-block; color:var(--drops-soft); font-size:13px; cursor:pointer; list-style:none; text-decoration:underline; text-decoration-color:var(--drops-line); text-underline-offset:3px; text-shadow:0 1px 6px rgba(6,14,12,.9); }
 .drops-about summary::-webkit-details-marker { display:none; }
 .drops-about summary:hover,.drops-about summary:focus-visible,.drops-about[open] summary { color:var(--drops-ink); text-decoration-color:var(--drops-bright); }
+/* The bug: a report of a problem with the page. */
+.drops-report { display:flex; align-items:center; justify-content:center; width:28px; height:28px; margin:-4px -5px -4px 0; color:var(--drops-soft); }
+.drops-report svg { display:block; width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:1.3; stroke-linecap:round; stroke-linejoin:round; filter:drop-shadow(0 1px 4px rgba(6,14,12,.9)); }
+.drops-report:hover,.drops-report:focus-visible { color:var(--drops-ink); }
 .drops-about-text { position:absolute; right:0; bottom:calc(100% + 10px); box-sizing:border-box; width:min(400px,calc(100vw - 2 * var(--drops-edge))); max-height:calc(100vh - 150px); overflow:auto; padding:12px 14px; border:1px solid var(--drops-line); border-radius:10px; background:rgba(10,21,19,.86); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); font-size:13.5px; text-align:left; }
 .drops-about-text p { margin:0 0 8px; }
 .drops-about-text p:last-child { margin-bottom:0; }
@@ -77,13 +92,12 @@ body { background:var(--drops-stage); color:var(--drops-ink); font:14px/1.5 syst
 /* A narrow window: the logo at the left and the links at the right of one line, the three buttons in the middle under it, and the note keeps one line. */
 @media (max-width:760px) {
   :root { --drops-edge:14px; }
-  .drops-stage::before { background:linear-gradient(rgba(7,14,13,.8),rgba(7,14,13,0) 120px),radial-gradient(ellipse 420px 160px at 0 100%,rgba(7,14,13,.78),rgba(7,14,13,0)),radial-gradient(ellipse 300px 110px at 100% 100%,rgba(7,14,13,.78),rgba(7,14,13,0)); }
+  .drops-stage::before { background:linear-gradient(rgba(7,14,13,.8),rgba(7,14,13,0) 120px),radial-gradient(ellipse 440px 240px at 0 100%,rgba(7,14,13,.78),rgba(7,14,13,0)),radial-gradient(ellipse 300px 110px at 100% 100%,rgba(7,14,13,.78),rgba(7,14,13,0)); }
   .drops-top { right:max(var(--drops-edge),env(safe-area-inset-right)); flex-wrap:nowrap; justify-content:space-between; gap:4px 16px; }
   .drops-links { justify-content:flex-end; gap:2px 14px; }
   .drops-controls { top:calc(max(16px,env(safe-area-inset-top)) + 44px); left:0; right:0; justify-content:center; }
   .drops-stage button { padding:4px 10px; }
   .drops-lead { display:none; }
-  .drops-knob input[type="range"] { width:140px; }
 }
 /* Too narrow for the controls of the cell and the note side by side. */
 @media (max-width:400px) {

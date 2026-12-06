@@ -260,8 +260,10 @@ grid of the `page` variant, the node of least energy per charge of
 `inspected-stable-branch`, the frequency and radius of its circular nodes by
 charge, and a few circular profiles. The page steps the same scheme on the
 graphics card from the empty field, plants these nodes where the visitor
-clicks, and adds filling, a wall, tweezers and sound. It illustrates this study
-and adds nothing to its evidence.
+clicks, and adds filling, a wall, a tilt, tweezers and sound. Its settings can
+also move the strengths of the repulsion and of the closure away from those of
+this study and twist the planted nodes. It illustrates this study and adds
+nothing to its evidence.
 
 ## Interpretation boundary
 

@@ -2,11 +2,11 @@
 // tracker reads from them, the wall around them, and the wells and the pour
 // of the hands.
 
-import { createGpuField } from "./field/gpu.js?v=20261205.3";
-import { createDropTracker } from "./field/tracker.js?v=20261205.3";
-import { createPace } from "./pace.js?v=20261205.3";
-import { fitView, planeShape } from "./view/camera.js?v=20261205.3";
-import { createRenderer } from "./view/renderer.js?v=20261205.3";
+import { createGpuField } from "./field/gpu.js?v=20261205.6";
+import { createDropTracker } from "./field/tracker.js?v=20261205.6";
+import { createPace } from "./pace.js?v=20261205.6";
+import { fitView, planeShape } from "./view/camera.js?v=20261205.6";
+import { createRenderer } from "./view/renderer.js?v=20261205.6";
 
 /** Length of the grid kept outside the window on every side: room for an open wall and the rim behind it that damps waves. */
 export const RIM = 10;
@@ -15,6 +15,7 @@ const STEPS_PER_SECOND = 600; // 60 units of the model's time in a second
 const STEPS = { fewest: 3, most: 20 }; // in one frame
 const READ_EVERY = 3; // frames between two readings of the drops
 const LONG_SIDE = 512, SHORT_SIDE = 256; // cells of the grid
+const TILT = 0.003; // rise of the potential for a unit of length at the full tilt of the plane
 
 /**
  * @param {WebGL2RenderingContext} gl
@@ -27,12 +28,13 @@ export function createWorld(gl, data, aspect, refresh) {
   const landscape = planeShape(aspect) >= 1;
   const width = landscape ? LONG_SIDE : SHORT_SIDE, height = landscape ? SHORT_SIDE : LONG_SIDE;
   const field = createGpuField(gl, { width, height, spacing, timeStep, divide, model: data.model });
-  const renderer = createRenderer(gl, { width, height, spacing });
+  const renderer = createRenderer(gl, { width, height, spacing, timeStep });
   const tracker = createDropTracker({ width: width / divide, height: height / divide, spacing: spacing * divide, unitCharge: data.preferred.charge });
   const blocks = (width / divide) * (height / divide);
   const numbers = new Float32Array(4 * blocks), fields = new Float32Array(4 * blocks);
   const pace = createPace({ stepsPerSecond: STEPS_PER_SECOND, ...STEPS, refresh });
   let frame = 0;
+  let due = 0; // share of a step that a slowed field has not taken yet
 
   const world = {
     preferred: data.preferred,
@@ -46,6 +48,13 @@ export function createWorld(gl, data, aspect, refresh) {
     /** Units of the model's time in a second at full pace: also the length that a wave can run in a second. */
     rate: STEPS_PER_SECOND * timeStep,
     paused: false,
+    /** The pace of the field as a share of its full pace, up to 1. */
+    tempo: 1,
+    /** The strengths of the repulsion and of the closure, as multiples of those of the model. */
+    repulsion: 1,
+    bond: 1,
+    /** The tilt of the plane inside the wall: -1 lowers the right side as far as it goes, 1 the left side. */
+    tilt: 0,
     wells: [], // {x, y, radius, depth}: where the hands hold
     pour: null, // {x, y, radius, rate}: where a hand pours charge in, or null
 
@@ -73,10 +82,17 @@ export function createWorld(gl, data, aspect, refresh) {
       Object.assign(world, { drops: [], wells: [], pour: null, time: 0 });
     },
 
-    /** Places a circular drop of a size (in preferred charges) at (x, y). */
-    plant(size, { x, y, phases = [2 * Math.PI * Math.random(), 2 * Math.PI * Math.random()] }) {
+    /**
+     * Places a circular drop of a size (in preferred charges) at (x, y): the
+     * node of the study that is nearest in size, a little higher or lower. A
+     * drop of more charge than the largest of those nodes is that node laid
+     * wider, as dense as it is. `twist` turns the phase of the first wave
+     * that many times around the drop.
+     */
+    plant(size, { x, y, phases = [2 * Math.PI * Math.random(), 2 * Math.PI * Math.random()], twist = 0 }) {
       const profile = data.profiles.reduce((a, b) => (Math.abs(Math.log(b.size / size)) < Math.abs(Math.log(a.size / size)) ? b : a));
-      field.plant(profile, { x, y, phases, amplitude: Math.sqrt(size / profile.size) });
+      const share = size / profile.size, beyond = share > 1 && profile === data.profiles.at(-1);
+      field.plant(profile, { x, y, phases, amplitude: beyond ? 1 : Math.sqrt(share), widen: beyond ? Math.sqrt(share) : 1, twist });
     },
 
     /** The drop under a place, or null. */
@@ -114,15 +130,20 @@ export function createWorld(gl, data, aspect, refresh) {
       // A reading waits for the graphics card. It comes before the steps of
       // this frame are asked for: those of the last frame are done by now.
       const events = frame % READ_EVERY === 0 ? world.look() : [];
-      const steps = pace.steps(seconds);
-      if (steps > 0) field.step(steps, { wall: world.wall, pointers: world.wells, pour: world.pour });
+      due += world.tempo * pace.steps(seconds);
+      const steps = Math.floor(due);
+      due -= steps;
+      if (steps > 0) {
+        field.step(steps, { repulsion: world.repulsion * data.model.repulsionStrength, bond: world.bond * data.model.lambda, tilt: world.tilt * TILT,
+          wall: world.wall, pointers: world.wells, pour: world.pour });
+      }
       world.time += steps * timeStep;
       return events;
     },
 
     /** Draws the fields; `seconds` is the time of the page. */
     draw(seconds) {
-      renderer.draw(field.textures(), world.view, { wall: world.wall, turn: world.preferred.frequency * world.time, time: seconds });
+      renderer.draw(field.textures(), world.view, { wall: world.wall, turn: world.preferred.frequency * world.time, clock: world.time, time: seconds });
     },
 
     /** Gives the fields and the picture back to the graphics card. The world cannot be used afterwards. */

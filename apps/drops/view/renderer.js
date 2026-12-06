@@ -1,12 +1,20 @@
 // The picture of the fields. A drop stands on the plane as a rounded body
 // whose height is the density of its waves; its hue is the phase of its
-// first wave, seen from the turn of a drop of the preferred charge. Small
-// waves lie on the plane as a faint mist.
+// first wave, seen from the turn of a drop of the preferred charge; its
+// own light is change: how fast its waves grow or fade there. A drop at rest
+// only turns its phases and has no light of its own; a drop that is filled,
+// carried, struck or about to divide lights up, and the light fades as the
+// drop comes to rest. Small waves lie on the plane as a faint mist.
+//
+// The change at a place is |dt |psi_3|^2| / (2 n): the rate at which the
+// third wave grows or fades, for a unit of density. A picture keeps the
+// change of the pictures before it for a while, so that waves that swing
+// between growing and fading show an even light.
 //
 // Three passes: density and phase into a texture that can be read at any
 // coarseness, the smooth relief of the bodies, then the window.
 
-import { BODY_HEIGHT, TILT } from "./camera.js?v=20261205.3";
+import { BODY_HEIGHT, TILT } from "./camera.js?v=20261205.6";
 
 const VERTEX = `#version 300 es
 void main() {
@@ -14,19 +22,22 @@ void main() {
   gl_Position = vec4(corner * 2.0 - 1.0, 0.0, 1.0);
 }`;
 
-// (psi_1 turned back by the phase of a drop at home, times |psi_1|; |psi_1|^2; n)
+// (psi_1 turned back by the phase of a drop at home, times |psi_1|; the change of the third wave, |dt |psi_3|^2| / 2; n)
 const DENSITY = `#version 300 es
 precision highp float;
 precision highp sampler2D;
-uniform sampler2D uA, uB;
+uniform sampler2D uA, uB, uBefore;
 uniform vec2 uTurn;
+uniform float uAhead; // the velocities are kept this long ahead of the fields: half a step of time
+uniform float uKeep;  // share of the change in the picture before that still shows
 out vec4 oValue;
 void main() {
   ivec2 p = ivec2(gl_FragCoord.xy);
   vec4 a = texelFetch(uA, p, 0), b = texelFetch(uB, p, 0);
   float first = dot(a.xy, a.xy);
   vec2 seen = vec2(a.x * uTurn.x + a.y * uTurn.y, a.y * uTurn.x - a.x * uTurn.y) * sqrt(first);
-  oValue = vec4(seen, first, first + dot(a.zw, a.zw) + dot(b.xy, b.xy));
+  float change = abs(dot(b.xy + uAhead * b.zw, b.zw)); // psi_3 at the time of its velocity
+  oValue = vec4(seen, max(change, uKeep * texelFetch(uBefore, p, 0).b), first + dot(a.zw, a.zw) + dot(b.xy, b.xy));
 }`;
 
 const TALLEST = 1.25; // height of the densest body, in heights of a full drop
@@ -42,16 +53,9 @@ float heightOf(float n) {
   return HEIGHT * pow(full, 0.45) * (1.0 - exp(-full / 0.03));
 }`;
 
-// (height of the body; the turned psi_1 as above; n), all smoothed over a few cells
-const RELIEF = `#version 300 es
-precision highp float;
-precision highp sampler2D;
-uniform sampler2D uDensity;
-uniform vec2 uCells;
-out vec4 oValue;
-${HEIGHT_OF}
-
-// A cubic spline through the blocks of four by four cells: four taps, each between two blocks.
+// The density texture smoothed over a few cells: a cubic spline through its
+// blocks of four by four cells, in four taps, each between two blocks.
+const SMOOTHED = `
 vec4 smoothed(vec2 uv) {
   vec2 blocks = uCells / 4.0;
   vec2 st = uv * blocks - 0.5;
@@ -63,7 +67,17 @@ vec4 smoothed(vec2 uv) {
   vec2 h0 = (i - 0.5 + w1 / g0) / blocks, h1 = (i + 1.5 + w3 / g1) / blocks;
   return g0.y * (g0.x * textureLod(uDensity, vec2(h0.x, h0.y), 2.0) + g1.x * textureLod(uDensity, vec2(h1.x, h0.y), 2.0))
     + g1.y * (g0.x * textureLod(uDensity, vec2(h0.x, h1.y), 2.0) + g1.x * textureLod(uDensity, vec2(h1.x, h1.y), 2.0));
-}
+}`;
+
+// (height of the body; the turned psi_1 as above; n), all smoothed
+const RELIEF = `#version 300 es
+precision highp float;
+precision highp sampler2D;
+uniform sampler2D uDensity;
+uniform vec2 uCells;
+out vec4 oValue;
+${HEIGHT_OF}
+${SMOOTHED}
 
 void main() {
   vec4 d = smoothed(gl_FragCoord.xy / uCells);
@@ -71,18 +85,21 @@ void main() {
 }`;
 
 const STEPS = 24; // heights at which a line of sight is tested
+const FADE = 20; // units of the model's time in which the light of a place that came to rest falls to a third
+const BRIGHT = 0.006; // the change that lights a body to two thirds of its full light: about that of a drop of half the preferred charge while it is filled
 
 const WINDOW = `#version 300 es
 precision highp float;
 precision highp sampler2D;
 uniform sampler2D uDensity, uRelief;
-uniform vec2 uResolution, uWorld, uVisible;
+uniform vec2 uResolution, uWorld, uVisible, uCells;
 uniform vec3 uCamera;        // sine, cosine and tangent of the tilt of the camera
 uniform vec4 uWall;          // half width, half height, corner radius, visibility
 uniform vec2 uWallCentre;
 uniform float uTime;
 out vec4 oColor;
 ${HEIGHT_OF}
+${SMOOTHED}
 
 const float TOP = ${(TALLEST * BODY_HEIGHT).toFixed(3)};
 const float STRIDE = TOP / float(${STEPS});
@@ -98,7 +115,11 @@ const vec3 WHEEL[6] = vec3[6](
 float hash(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
 
 vec4 reliefAt(vec2 at) { return textureLod(uRelief, at / uWorld + 0.5, 0.0); }
+
 float heightAt(vec2 at) { return heightOf(reliefAt(at).a); }
+
+// The light of waves of a density that change: none at rest, full where they grow or fade fast.
+float lightOf(float change, float density) { return 1.0 - exp(-change / (${BRIGHT.toFixed(4)} * (density + 1e-3))); }
 
 vec3 hueOf(vec2 turned) {
   float sixths = atan(turned.y, turned.x + 1e-9) / 6.2831853 * 6.0 + 6.0;
@@ -121,7 +142,7 @@ void main() {
   vec2 uv = ground / uWorld + 0.5;
   vec4 near = textureLod(uDensity, uv, 3.0), wide = textureLod(uDensity, uv, 4.5);
   vec3 color = STAGE + 0.04 * vec3(0.5, 1.0, 0.9) * (1.0 - smoothstep(0.0, 0.75, length(window * vec2(1.0, uResolution.y / uResolution.x) * 1.4)));
-  color += 0.22 * hueOf(near.rg) * smoothstep(0.0, 0.9, near.a + 0.6 * wide.a);
+  color += (0.13 + 0.22 * lightOf(near.b + 0.6 * wide.b, near.a + 0.6 * wide.a)) * hueOf(near.rg) * smoothstep(0.0, 0.9, near.a + 0.6 * wide.a);
   color += 0.09 * WHEEL[0] * smoothstep(-8.0, -2.5, log(textureLod(uDensity, uv, 1.5).a + 1e-9));
 
   // The wall: a low glass rim that stands on the plane. The line of sight
@@ -167,9 +188,14 @@ void main() {
       vec3 hue = hueOf(reliefAt(at).gb);
       float lit = 0.5 + 0.5 * dot(normal, lamp);
       float turn = 1.0 - max(0.0, dot(normal, eye));
-      vec3 body = hue * (0.30 + 0.78 * lit) * (0.80 + 0.30 * z / HEIGHT);
-      body += 0.42 * pow(turn, 1.6) * mix(hue, LIGHT, 0.6) * (0.35 + 0.65 * lit);
-      body += 0.60 * pow(max(0.0, dot(normal, normalize(lamp + eye))), 64.0) * PALE;
+      // The lamp only shows the shape. The light of the body itself is the
+      // change of its waves around the place, weighed by their density.
+      vec4 here = smoothed(at / uWorld + 0.5);
+      float glow = lightOf(here.b, here.a);
+      vec3 body = hue * (0.30 + 0.78 * lit) * (0.80 + 0.30 * z / HEIGHT) * (1.0 + 0.30 * glow);
+      body += (0.18 + 0.36 * glow) * pow(turn, 1.6) * mix(hue, LIGHT, 0.6) * (0.35 + 0.65 * lit);
+      body += (0.16 + 0.60 * glow) * pow(max(0.0, dot(normal, normalize(lamp + eye))), 64.0) * PALE;
+      body += 0.16 * glow * mix(hue, PALE, 0.5);
       color = mix(color, body, smoothstep(0.0, 0.3, deep));
     }
   }
@@ -202,9 +228,9 @@ function build(gl, fragment) {
 
 /**
  * @param {WebGL2RenderingContext} gl
- * @param {{width: number, height: number, spacing: number}} grid
+ * @param {{width: number, height: number, spacing: number, timeStep: number}} grid
  */
-export function createRenderer(gl, { width, height, spacing }) {
+export function createRenderer(gl, { width, height, spacing, timeStep }) {
   // A texture of the size of the grid that a pass draws into and the next reads at any coarseness.
   function layer() {
     const texture = gl.createTexture();
@@ -221,7 +247,8 @@ export function createRenderer(gl, { width, height, spacing }) {
     if (gl.checkFramebufferStatus(gl.FRAMEBUFFER) !== gl.FRAMEBUFFER_COMPLETE) throw new Error("This browser cannot draw the picture of the fields.");
     return { texture, framebuffer };
   }
-  const density = layer(), relief = layer();
+  const densities = [layer(), layer()], relief = layer(); // the density of this picture and of the one before
+  let drawn = null; // the time of the model in the picture before
   const programs = { density: build(gl, DENSITY), relief: build(gl, RELIEF), window: build(gl, WINDOW) };
   const vertexArray = gl.createVertexArray();
 
@@ -250,14 +277,20 @@ export function createRenderer(gl, { width, height, spacing }) {
     /**
      * @param {WebGLTexture[]} textures the textures A and B of the fields
      * @param {{visibleWidth: number, visibleHeight: number}} view the part of the plane in the window
-     * @param {{wall?: {halfWidth: number, halfHeight: number, corner: number, visible: number, x?: number, y?: number}, turn?: number, time?: number}} [scene]
-     *   `turn` is the phase of a drop of the preferred charge, `time` the seconds of the page
+     * @param {{wall?: {halfWidth: number, halfHeight: number, corner: number, visible: number, x?: number, y?: number}, turn?: number, clock?: number, time?: number}} [scene]
+     *   `turn` is the phase of a drop of the preferred charge, `clock` the time of the model, `time` the seconds of the page
      */
-    draw(textures, view, { wall = null, turn = 0, time = 0 } = {}) {
+    draw(textures, view, { wall = null, turn = 0, clock = 0, time = 0 } = {}) {
       gl.bindVertexArray(vertexArray);
       gl.disable(gl.BLEND);
-      let u = begin(programs.density, [["uA", textures[0]], ["uB", textures[1]]]);
+      densities.reverse();
+      const [density, before] = densities;
+      let u = begin(programs.density, [["uA", textures[0]], ["uB", textures[1]], ["uBefore", before.texture]]);
       gl.uniform2f(u.uTurn, Math.cos(turn), Math.sin(turn));
+      gl.uniform1f(u.uAhead, 0.5 * timeStep);
+      // A field that started over (its time ran back) shows nothing of the pictures before.
+      gl.uniform1f(u.uKeep, drawn !== null && clock >= drawn ? 3 ** ((drawn - clock) / FADE) : 0);
+      drawn = clock;
       fill(density);
       u = begin(programs.relief, [["uDensity", density.texture]]);
       gl.uniform2f(u.uCells, width, height);
@@ -273,12 +306,13 @@ export function createRenderer(gl, { width, height, spacing }) {
       gl.uniform4f(u.uWall, wall?.halfWidth ?? 1e6, wall?.halfHeight ?? 1e6, wall?.corner ?? 0, wall?.visible ?? 0);
       gl.uniform2f(u.uWallCentre, wall?.x ?? 0, wall?.y ?? 0);
       gl.uniform1f(u.uTime, time);
+      gl.uniform2f(u.uCells, width, height);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     },
 
     /** Gives the textures and programs back to the graphics card. The renderer cannot be used afterwards. */
     dispose() {
-      for (const { texture, framebuffer } of [density, relief]) {
+      for (const { texture, framebuffer } of [...densities, relief]) {
         gl.deleteTexture(texture);
         gl.deleteFramebuffer(framebuffer);
       }
