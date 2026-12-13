@@ -10,7 +10,7 @@ A mathematical definition, an observation, an intervention and a hypothesis
 have separate roles. Published results are not independent reproductions.
 
 The outer layer is the [arising model](../../docs/architecture/ARISING_MODEL.md): the
-260 arisings of the author's catalogue, on levels 0-7, joined by 1089 causes. 441
+263 arisings of the author's catalogue, on levels 0-7, joined by 1098 causes. 446
 causes are supported by primary studies of the cause evidence ledger, and 15
 Level-0 causes hold inside a declared model; the others remain author hypotheses
 until evidence supports them. The
@@ -18,15 +18,15 @@ until evidence supports them. The
 are bound author sources. Every technical record below belongs to the subgraph of
 exactly one arising on its own level.
 
-The technical layer contains 2538 records and 3685 connections. The graph holds
-3385 claims, 461 of them cause evidence, and 885 sources. Of the connections, 194
+The technical layer contains 2549 records and 3699 connections. The graph holds
+3408 claims, 466 of them cause evidence, and 891 sources. Of the connections, 194
 are [reviewed bridges](BRIDGES.md) that join evidence
 islands inside a level and across levels, including Level 0 and Level 1. With them the
-graph forms two weakly connected components: one with 2532 records on all eight levels
+graph forms two weakly connected components: one with 2543 records on all eight levels
 and a six-record redox-reporter island for which no supported bridge was found.
 Bridges state shared definitions, measurement principles, interpretation boundaries
 and topic scopes; they establish no construction, causation or level order.
-The physics review contains 219 study contexts and 143 comparisons.
+The physics review contains 223 study contexts and 144 comparisons.
 The biochemistry review contains 61 preparation contexts from 31 publications.
 The cellular review contains 70 study contexts from 44 publications.
 Observations, interventions, model-based inferences and unresolved transfers
@@ -1441,6 +1441,49 @@ physical lifetimes, and the isospin-symmetric spectrum does not resolve the
 proton-neutron mass difference. Hadron production and nucleon properties have scoped evidence below.
 Their formal constituent labels and response measurements do not establish a
 necessary construction order.
+
+## Thermal crossover, proton mass composition and antihelium search
+
+[Aoki et al.](https://doi.org/10.1038/nature05120) simulate QCD with physical
+quark masses at zero chemical potential and study the finite-size scaling of
+the light-quark chiral susceptibility in the continuum limit. The peak does
+not grow with the volume: the infinite-volume extrapolation of
+`T^4/(m^2 Delta chi)` is 22(2), and first-order and O(4) scaling have chance
+probabilities of 1e-19 and 7e-13. The source concludes that the transition is
+an analytic crossover. The result rests on staggered quarks with the
+fourth-root treatment, three physical volumes and four lattice spacings. It is
+a calculation, not an observation of the early universe.
+
+The [HotQCD calculation](https://doi.org/10.1016/j.physletb.2019.05.013)
+defines the pseudo-critical temperature of that crossover by five criteria on
+chiral observables. Their continuum extrapolations agree within errors, and
+the unweighted average is 156.5 +/- 1.5 MeV at zero chemical potentials. A
+crossover temperature depends on its criterion, and the finest lattice carries
+three of the five criteria. The reading of this temperature as the epoch at
+which hadrons formed is the source's framing.
+
+[Yang et al.](https://doi.org/10.1103/PhysRevLett.121.212001) decompose the
+proton mass with the QCD energy-momentum tensor: 32(4)(4)% quark energy and
+36(5)(4)% glue field energy in the MS-bar scheme at 2 GeV, 9(2)(1)% quark
+scalar condensate and 23(1)(1)% from a quarter of the trace anomaly. The two
+energies depend on the scheme and scale, the condensate term is an input from
+an earlier calculation and the anomaly term follows from the sum rule. The
+abstract of the author version that was read prints 33% and 37%; the body
+values are recorded.
+
+The [BESS-Polar search](https://doi.org/10.1103/PhysRevLett.108.131301) found
+no antihelium among 8.4e6 and 4.0e7 cosmic-ray nuclei of charge magnitude two
+in two Antarctic flights. With all BESS flights the 95% upper limit on the
+antihelium-to-helium ratio is 6.9e-8 if antihelium has the spectrum of helium,
+and 1.0e-7 for the two polar flights without that assumption. The limit
+concerns cosmic rays near Earth. A separate record gives Planck's base-model
+baryon density, `Omega_b h^2 = 0.02236 +/- 0.00015`. A bounded joint reading
+keeps the two apart: together they state a matter excess observationally,
+without excluding distant antimatter or identifying the origin of the excess.
+
+These records are the subgraphs of the arisings Quark-Gluon Plasma, Hadron
+Masses via Strong-Interaction Dynamics and Matter-Antimatter Asymmetry. None of
+the calculations is reproduced locally.
 
 ## Isospin-breaking mass splittings
 

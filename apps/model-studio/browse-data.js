@@ -1,9 +1,9 @@
 import { hashArtifactBytes } from "@onto2d/kernel/canonical";
 import { createLazyModelPresentation } from "@onto2d/view/lazy";
-import { resolveRecordEvidence, usesDictionaryEvidence } from "./record-evidence.js?v=20261204.1";
+import { resolveRecordEvidence, usesDictionaryEvidence } from "./record-evidence.js?v=20261213.2";
 
 // Updated from the exact generated index by scripts/build-model-studio-data.mjs.
-export const EXPECTED_BROWSE_INDEX_HASH = "sha256:ad2b0abbc7d8a126b144c2cb15193885dceb8bbd8acaebdc02b685cc010c05e7";
+export const EXPECTED_BROWSE_INDEX_HASH = "sha256:77527d1362f3d9542f7c02c3efab3751661ae41eec751c6bc821dfcf4a627297";
 
 export const BROWSE_LIMITS = Object.freeze({
   indexBytes: 1024 * 1024,

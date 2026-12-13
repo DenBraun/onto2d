@@ -676,7 +676,7 @@ body[data-mode="table"] .graph-minimap { display: none; }
 }
 
 /* Inspector */
-.inspector-content { min-height: 0; overflow: auto; overscroll-behavior: contain; padding: 4px 16px 28px; scrollbar-color: #3a4250 transparent; }
+.inspector-content { min-height: 0; overflow: auto; overscroll-behavior: contain; padding: 8px 16px 28px; scrollbar-color: #3a4250 transparent; }
 /* Release text holds URLs and formulas longer than a panel. */
 .inspector-content :is(h3, h5, p, li, dd, summary), .dialog-body :is(h3, h5, p, li, dd, summary) { overflow-wrap: anywhere; }
 .node-heading { padding: 8px 0 10px; }

@@ -24,6 +24,7 @@ describe current contracts, evidence and planned work.
 | Understand arisings, causes and the map of what is known | [Arising model](architecture/ARISING_MODEL.md), [graph data](../references/canonical/README.md), [bridges](../references/canonical/BRIDGES.md) |
 | Browse the map in Model Studio | [Model Studio](../apps/model-studio/README.md) |
 | Follow the Level-0 model and its studies | [Level-0 case](../cases/level-0-oscillator/README.md), [Drops](../apps/drops/README.md) |
+| Follow the Level-1 lattice study of confinement | [Level-1 confinement case](../cases/level-1-confinement/README.md) |
 | Explore the history model and examples | [History](history/README.md), [portfolio](history/PORTFOLIO.md) |
 | Understand the History Matters benchmark | [Benchmark](history/BENCHMARK.md) |
 | Explore the Structural Geometry page and reproduce its data | [Lab guide](../apps/structural-geometry-lab/README.md) |

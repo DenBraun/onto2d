@@ -1,0 +1,103 @@
+{
+  "description": "Confinement on the lattice: the force between static charges in pure SU(2) gauge theory and in the compact U(1) control, the loss of confinement at high temperature, and the breaking of the string by pair creation in one-dimensional QED. Every quantity is computed by the case; the published values under `published` are only compared with.",
+  "su2": {
+    "action": "S = beta * sum over plaquettes of (1 - Tr U / 2), links in SU(2), four dimensions, periodic",
+    "update": "one heat-bath sweep followed by `overrelaxations` overrelaxation sweeps; cold start",
+    "overrelaxations": 3,
+    "zeroTemperature": {
+      "size": 12,
+      "thermalization": 400,
+      "measurements": 1000,
+      "binSize": 10,
+      "seed": 11,
+      "rows": [
+        { "beta": 2.2, "maximumSide": 5 },
+        { "beta": 2.2986, "maximumSide": 1 },
+        { "beta": 2.3, "maximumSide": 5 },
+        { "beta": 2.4, "maximumSide": 5 }
+      ]
+    },
+    "finiteTemperature": {
+      "temporal": 4,
+      "betas": [2.0, 2.15, 2.25, 2.35, 2.45, 2.6],
+      "volumes": [
+        { "spatial": 12, "thermalization": 400, "measurements": 1200, "binSize": 40, "seed": 21 },
+        { "spatial": 16, "thermalization": 400, "measurements": 800, "binSize": 40, "seed": 22 }
+      ]
+    }
+  },
+  "u1": {
+    "action": "S = beta * sum over plaquettes of (1 - cos(theta_plaquette)), link angles, four dimensions, periodic",
+    "update": "four Metropolis proposals and one reflection about the staple for every link; cold start; the size of the proposals is tuned during the thermalization only",
+    "size": 10,
+    "thermalization": 300,
+    "measurements": 400,
+    "sweepsPerMeasurement": 2,
+    "binSize": 10,
+    "maximumSide": 4,
+    "seed": 31,
+    "betas": [0.9, 0.95, 1.05, 1.2]
+  },
+  "creutz": {
+    "definition": "chi(r, t) = -ln( W(r, t) W(r - 1, t - 1) / (W(r, t - 1) W(r - 1, t)) ) for the mean Wilson loops W, at t = r and t = r + 1",
+    "noiseAbove": 0.1,
+    "noiseAboveMeaning": "A ratio whose standard error exceeds this value is lost in the noise of its loops and is not kept."
+  },
+  "schwinger": {
+    "operator": "W = sum_n L_n^2 + (mu / 2) sum_n (-1)^n sz_n + x sum_n (s+_n s-_{n+1} + h.c.), L_n = sum_{k <= n} ((sz_k + (-1)^k) / 2 + q_k), x = 1 / (a g)^2, mu = 2 (m / g) sqrt(x); open ends",
+    "x": 4,
+    "static": { "sites": 20, "massesOverG": [0.5, 0.25] },
+    "quench": { "sites": 16, "massOverG": 0.25, "separationSites": 8, "durationG": 24, "everyG": 1, "step": 0.002 },
+    "brokenBelow": 0.5
+  },
+  "published": {
+    "plaquette": {
+      "absoluteTolerance": 0.0005,
+      "values": [
+        { "beta": 2.2986, "value": 0.6018259, "error": 0.0000046, "lattice": "12^3 x 16", "source": "athenodorouTeper2021", "locator": "Table 1" },
+        { "beta": 2.4, "value": 0.629995, "error": 0.000017, "lattice": "12^4", "source": "luciniTeper2001", "locator": "Table 7" }
+      ]
+    },
+    "stringTension": {
+      "relation": "The Creutz ratio of the compared loop is an upper estimate: it lies above the published string tension a^2 sigma = (a sqrt(sigma))^2 and exceeds it by at most `largestExcess` of it.",
+      "largestExcess": 0.6,
+      "values": [
+        { "beta": 2.2, "aSqrtSigma": 0.469, "error": 0.01, "lattice": "8^3 x 10", "comparedLoop": "3,4", "source": "fingbergHellerKarsch1993", "locator": "Table 3" },
+        { "beta": 2.3, "aSqrtSigma": 0.369, "error": 0.003, "lattice": "10^4", "comparedLoop": "4,4", "source": "fingbergHellerKarsch1993", "locator": "Table 3" },
+        { "beta": 2.4, "aSqrtSigma": 0.266, "error": 0.002, "lattice": "16^4", "comparedLoop": "4,5", "source": "fingbergHellerKarsch1993", "locator": "Table 3" }
+      ]
+    },
+    "deconfinement": {
+      "relation": "Below the critical coupling the mean modulus of the Polyakov loop falls with the spatial volume (ratio of the larger to the smaller volume at most `fallsBelow`); above it the modulus does not depend on the volume (ratio at least `constantAbove`). The published critical coupling lies between the last coupling of the first kind and the first of the second.",
+      "temporal": 4,
+      "betaCritical": 2.2986,
+      "error": 0.0006,
+      "fallsBelow": 0.8,
+      "constantAbove": 0.9,
+      "source": "fingbergHellerKarsch1993",
+      "locator": "Table 5"
+    },
+    "u1Transition": {
+      "relation": "Below the transition the Creutz ratio does not fall with the loop (chi(2,3) / chi(2,2) at least `constantAbove`); above it the ratio falls (at most `fallsBelow`). The published transition lies between the last coupling of the first kind and the first of the second.",
+      "betaTransition": 1.0111331,
+      "error": 0.0000021,
+      "constantAbove": 0.9,
+      "fallsBelow": 0.8,
+      "source": "arnoldBunkLippertSchilling2003",
+      "locator": "Equation 3"
+    },
+    "sources": {
+      "athenodorouTeper2021": "A. Athenodorou and M. Teper, JHEP 12 (2021) 082, arXiv:2106.00364",
+      "luciniTeper2001": "B. Lucini and M. Teper, JHEP 06 (2001) 050, arXiv:hep-lat/0103027",
+      "fingbergHellerKarsch1993": "J. Fingberg, U. Heller and F. Karsch, Nucl. Phys. B 392, 493 (1993), arXiv:hep-lat/9208012",
+      "arnoldBunkLippertSchilling2003": "G. Arnold, B. Bunk, T. Lippert and K. Schilling, Nucl. Phys. B (Proc. Suppl.) 119, 864 (2003), arXiv:hep-lat/0210010"
+    }
+  },
+  "verification": {
+    "description": "A recomputation agrees with the stored table when every Monte Carlo estimate differs by at most `standardErrors` combined standard errors plus `absoluteFloor`, every error by at most the factor `errorFactor`, and every other number by at most the relative tolerance `deterministic`. A Creutz ratio that one of the two runs does not keep is not compared.",
+    "standardErrors": 6,
+    "absoluteFloor": 0.00002,
+    "errorFactor": 3,
+    "deterministic": 0.000001
+  }
+}

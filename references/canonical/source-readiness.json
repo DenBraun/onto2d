@@ -24159,6 +24159,105 @@
       ]
     },
     {
+      "nodeId": "phys:aoki2006-simulation-context",
+      "role": "model-context",
+      "denotes": "The physical-mass staggered ensembles, the zero-temperature subtraction and the continuum extrapolation at fixed physical volumes.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-phys-aoki2006-simulation-context"
+      ]
+    },
+    {
+      "nodeId": "phys:hotqcd2019-simulation-context",
+      "role": "model-context",
+      "denotes": "The HISQ ensembles at four lattice spacings, the chiral observables and the five criteria for the pseudo-critical temperature.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-phys-hotqcd2019-simulation-context"
+      ]
+    },
+    {
+      "nodeId": "phys:yang2018-simulation-context",
+      "role": "model-context",
+      "denotes": "The decomposition formula, the momentum-fraction relations, the four ensembles, the renormalization and the global fit.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-phys-yang2018-simulation-context"
+      ]
+    },
+    {
+      "nodeId": "phys:bess2012-search-context",
+      "role": "experimental-context",
+      "denotes": "The two balloon flights, the spectrometer and the selection of single-track nuclei of charge magnitude two.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-phys-bess2012-search-context"
+      ]
+    },
+    {
+      "nodeId": "phys:aoki2006-analytic-crossover",
+      "role": "scoped-phenomenon",
+      "denotes": "The reported volume independence of the continuum-extrapolated susceptibility peak and the crossover conclusion drawn from it.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-phys-aoki2006-analytic-crossover"
+      ]
+    },
+    {
+      "nodeId": "phys:hotqcd2019-crossover-temperature",
+      "role": "scoped-phenomenon",
+      "denotes": "The reported continuum value of the pseudo-critical temperature of the chiral crossover at zero chemical potentials.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-phys-hotqcd2019-crossover-temperature"
+      ]
+    },
+    {
+      "nodeId": "phys:yang2018-mass-decomposition",
+      "role": "scoped-phenomenon",
+      "denotes": "The four reported fractions of the proton mass at the physical point in the stated scheme and scale.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-phys-yang2018-mass-decomposition"
+      ]
+    },
+    {
+      "nodeId": "phys:bess2012-null-count",
+      "role": "scoped-phenomenon",
+      "denotes": "The reported numbers of identified nuclei of charge magnitude two and the absence of antihelium candidates among them.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-phys-bess2012-null-count"
+      ]
+    },
+    {
+      "nodeId": "phys:bess2012-antihelium-limit",
+      "role": "scoped-phenomenon",
+      "denotes": "The reported 95 percent confidence upper limits on the antihelium-to-helium ratio under the two spectrum assumptions.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-phys-bess2012-antihelium-limit"
+      ]
+    },
+    {
+      "nodeId": "phys:planck2018-baryon-density",
+      "role": "scoped-phenomenon",
+      "denotes": "The reported base-model interval of the baryon density in the selected Planck column.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-phys-planck2018-baryon-density"
+      ]
+    },
+    {
+      "nodeId": "phys:matter-excess-evidence-boundary",
+      "role": "scoped-phenomenon",
+      "denotes": "The bounded joint reading of a null antihelium search and a model-dependent baryon density.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-phys-matter-excess-evidence-boundary"
+      ]
+    },
+    {
       "nodeId": "R-mode",
       "role": "rule-specification",
       "denotes": "A specification with jointly required premises and gates; no executed transition or output instance.",

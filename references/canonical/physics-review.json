@@ -6771,6 +6771,125 @@
       "metadataCheckedAt": "2026-10-19",
       "metadataUrl": "https://doi.org/10.1364/AO.435117",
       "correctionCheck": "Actual 13-page published article obtained from NIST; selected Sections 2, 4.A-B, 4.E, 5.A-D, 6.B read as text. Pages 8775 and 8782 visually checked; equations and Figure 11 on 8784 checked separately. No full instrument-design, Appendix A derivation, calibration reconstruction, raw scan or new inverse fit. Source title/authors/DOI and Applied Optics 60(28), 8774-8786 checked against primary title block and Crossref: online 27 September 2021, issue 1 October 2021. Empty relation/no update-to and bounded title/DOI correction search found no explicit linked erratum; not exhaustive. Nominal aperture-uncertainty entries and typical budget entries are not reconstructed into a new common covariance or promoted to universal out-of-plane precision."
+    },
+    {
+      "id": "aoki2006-susceptibility",
+      "sourceId": "aoki2006-qcd-transition",
+      "studyType": "computational-analysis",
+      "doi": "10.1038/nature05120",
+      "journal": "Nature",
+      "volume": "443",
+      "issue": "7112",
+      "pages": "675-678",
+      "system": "Finite-temperature lattice QCD with two light and one strange quark flavour at physical quark masses and zero chemical potential",
+      "preparation": "Simulate QCD with degenerate light quarks and a strange quark using a Symanzik-improved gauge action and stout-link improved staggered fermions with two smearing levels and the exact rational hybrid Monte Carlo algorithm. Fix the bare parameters along a line of constant physics defined by m_K/m_pi=3.689 and f_K/m_pi=1.185, so that the quark masses are physical. At finite temperature use temporal extents Nt=4, 6, 8 and 10 with aspect ratios Ns/Nt=3, 4 and 5 (also 6 at Nt=4), twelve lattice volumes from 4 x 12^3 to 10 x 48^3. Subtract the zero-temperature susceptibility, obtained on lattices from 24 x 12^3 to 56 x 28^3 at pion masses of about 235 to 405 MeV with chiral perturbation theory. Form m^2 Delta chi, the renormalized difference of the light-quark chiral susceptibility, and extrapolate T^4/(m^2 Delta chi) at its peak to zero lattice spacing at the fixed physical volumes V T_c^3 = 3^3, 4^3 and 5^3.",
+      "observable": "Peak height of the renormalized light-quark chiral susceptibility, T^4/(m^2 Delta chi), in the continuum limit at three fixed physical volumes",
+      "finding": "The continuum-extrapolated peak shows no phase-transition-like volume dependence while the volume changes by a factor of five; its infinite-volume extrapolation is 22(2).",
+      "limitations": [
+        "Staggered quarks with the fourth-root treatment of the fermion determinant; the source notes that the validity of this treatment is under discussion.",
+        "The conclusion is a finite-size scaling statement from three physical volumes with aspect ratios 3 to 5 and four lattice spacings; the Nt=4 points lie off the a^2 scaling, and three volumes were reached by interpolation or extrapolation in volume.",
+        "Zero chemical potential only. The source applies the result to the early universe and calls its relevance for heavy-ion collisions most probable; it reports no transition temperature here.",
+        "A calculation, not an observation of the cosmological transition: the source itself expects that observational evidence of a crossover will be difficult to find. Configurations, fits and extrapolations are not reproduced here."
+      ],
+      "readExtent": "full-primary-author-report",
+      "reviewedLocators": [
+        "Author report hep-lat/0611014v1, pages 1-2: cosmological setting, zero chemical potential, the two requirements of physical quark masses and a continuum limit, and the finite-size scaling criterion for the chiral susceptibility",
+        "Author report hep-lat/0611014v1, pages 2-3 and 6-7, Figures 1-3: susceptibility peaks at Nt=4 and 6, continuum extrapolations at three physical volumes and the volume dependence of T^4/(m^2 Delta chi)",
+        "Author report hep-lat/0611014v1, page 3, Methods, and page 7, Figure 4: action, algorithm, line of constant physics, lattice sizes, zero-temperature subtraction and renormalization of the susceptibility"
+      ],
+      "metadataCheckedAt": "2026-12-13",
+      "metadataUrl": "https://doi.org/10.1038/nature05120",
+      "correctionCheck": "Crossref record checked on 2026-12-13: Nature 443 (7112), pages 675-678, with no update notice listed. The author version hep-lat/0611014v1 was read on arXiv; the published text was not compared."
+    },
+    {
+      "id": "hotqcd2019-chiral-observables",
+      "sourceId": "hotqcd2019-chiral-crossover",
+      "studyType": "computational-analysis",
+      "doi": "10.1016/j.physletb.2019.05.013",
+      "journal": "Physics Letters B",
+      "volume": "795",
+      "issue": "",
+      "pages": "15-21",
+      "system": "Finite-temperature lattice QCD with two degenerate light quarks and a strange quark at physical pion and kaon masses and zero chemical potentials",
+      "preparation": "Simulate QCD with two degenerate light quarks and a strange quark, m_u=m_d=m_s/27, using highly improved staggered quarks (HISQ) and the tree-level improved Symanzik gauge action along the collaboration's line of constant physics, which gives the physical kaon mass and a pion mass of 138 MeV in the continuum limit. Use lattices of temporal extent Nt=6, 8, 12 and 16 with spatial extent 4 Nt, with about 100, 500, 100 and 4 thousand configurations. Form the chiral order parameter Sigma, its susceptibility chi_Sigma and the disconnected susceptibility chi in units of the kaon decay constant, and their leading Taylor coefficients in the baryon chemical potential. Define Tc(0) by five criteria: the inflection of the order parameter, the maxima of the two susceptibilities, the extremum in temperature of the second Taylor coefficient of the order parameter and the zero of the second Taylor coefficient of the disconnected susceptibility. Interpolate in temperature with Pade approximants weighted by the Akaike criterion and extrapolate each criterion to the continuum linearly in 1/Nt^2.",
+      "observable": "Pseudo-critical temperature of the chiral crossover from five criteria on the chiral order parameter, its susceptibilities and their leading Taylor coefficients",
+      "finding": "The five continuum-extrapolated values agree within errors; their unweighted average is Tc(0) = (156.5 +/- 1.5) MeV.",
+      "limitations": [
+        "A pseudo-critical temperature of a crossover is defined by a criterion; the five criteria used here differ at finite lattice spacing and agree within errors only after the continuum extrapolation.",
+        "On the finest lattice, Nt=16, only three of the five criteria were evaluated, with about 4 thousand configurations against 100 to 500 thousand on the coarser lattices.",
+        "Staggered (HISQ) quarks, a spatial extent fixed at four times the temporal extent and one line of constant physics; the temperature scale rests on the kaon decay constant as set in earlier work of the collaboration.",
+        "A calculation at zero chemical potentials, not a measured temperature; the quoted error is the quadrature sum of the statistical errors of the five continuum extrapolations. Nothing is reproduced here."
+      ],
+      "readExtent": "selected-primary-author-passages",
+      "reviewedLocators": [
+        "Author version 1812.08235v2, page 1, abstract and Section 1: aim, quark content, the quoted crossover temperature and its cosmological reading",
+        "Author version 1812.08235v2, pages 2-3, Sections 2.1 and 2.3, Equations 1-3 and 7: chiral order parameter, susceptibilities and the five criteria that define the pseudo-critical temperature",
+        "Author version 1812.08235v2, pages 3-4, Section 3: lattice actions, line of constant physics, lattice sizes, statistics, temperature interpolation and continuum extrapolation",
+        "Author version 1812.08235v2, page 4, Section 4.1 and caption of Figure 2: continuum extrapolation of the five criteria and the result Tc(0) = (156.5 +/- 1.5) MeV"
+      ],
+      "metadataCheckedAt": "2026-12-13",
+      "metadataUrl": "https://doi.org/10.1016/j.physletb.2019.05.013",
+      "correctionCheck": "Crossref record checked on 2026-12-13: Physics Letters B 795, pages 15-21, with no update notice listed. The author version 1812.08235v2 was read on arXiv; the published text was not compared."
+    },
+    {
+      "id": "yang2018-decomposition",
+      "sourceId": "yang2018-proton-mass",
+      "studyType": "computational-analysis",
+      "doi": "10.1103/PhysRevLett.121.212001",
+      "journal": "Physical Review Letters",
+      "volume": "121",
+      "issue": "21",
+      "pages": "212001",
+      "system": "Proton matrix elements of the QCD energy-momentum tensor in lattice QCD with two light and one strange sea-quark flavour",
+      "preparation": "Decompose the proton mass in its rest frame as M = <H_m> + <H_E>(mu) + <H_g>(mu) + <H_a>/4, the quark scalar condensate, quark energy, glue field energy and trace anomaly terms, with M = <H_m> + <H_a> from the trace of the energy-momentum tensor. Obtain the renormalized quark and glue energies from the momentum fractions, <H_E> = (3/4) <x>_q M - (3/4) <H_m> and <H_g> = (3/4) <x>_g M. Compute the proton mass and the momentum fractions with overlap valence quarks on four RBC/UKQCD ensembles with two light and one strange domain-wall sea quark (24I, 32I, 32ID and 48I), which cover three lattice spacings, three volumes and pion masses down to the physical one. Renormalize non-perturbatively and convert to the MS-bar scheme at 2 GeV. Extrapolate to the physical pion mass, zero lattice spacing and infinite volume with a partially quenched chiral fit, whose proton mass is 0.960(13) GeV. Take <H_m> from the collaboration's earlier calculation and <H_a> from the sum rule.",
+      "observable": "Fractions of the proton mass carried by the quark scalar condensate, the quark energy, the glue field energy and the trace anomaly",
+      "finding": "At the physical point the quark energy is 32(4)(4) percent and the glue field energy 36(5)(4) percent of the proton mass in the MS-bar scheme at 2 GeV; with a quark scalar condensate term of 9(2)(1) percent, a quarter of the trace anomaly gives 23(1)(1) percent.",
+      "limitations": [
+        "The quark energy and the glue field energy separately depend on the renormalization scheme and scale; the values hold in the MS-bar scheme at 2 GeV. Only their sum, the condensate term and the anomaly term are scheme independent.",
+        "The quark scalar condensate term, 9(2)(1) percent, is taken from an earlier calculation of the same collaboration, and the anomaly term is obtained from the sum rule, not computed directly.",
+        "The abstract of the author version read here prints 33(4)(4) and 37(5)(4) percent for the quark and glue energies, the body 32(4)(4) and 36(5)(4) percent; the body values are recorded.",
+        "Overlap valence quarks on domain-wall sea-quark ensembles of one collaboration with a partially quenched global fit, whose proton mass is 0.960(13) GeV. A calculation, not a measurement, and nothing is reproduced here."
+      ],
+      "readExtent": "selected-primary-author-passages",
+      "reviewedLocators": [
+        "Author version 1808.08677v2, page 1, abstract: quoted percentages of the four contributions",
+        "Author version 1808.08677v2, pages 1-2, Introduction and Equations 1-6: decomposition of the proton mass into quark condensate, quark energy, glue field energy and trace anomaly, and the relation of the energies to momentum fractions",
+        "Author version 1808.08677v2, page 2, Numerical setup, caption of Table I, caption of Figure 1 and Equation 7: four ensembles, overlap valence quarks and the fit of the proton mass to the physical point",
+        "Author version 1808.08677v2, pages 4-5, Final proton mass decomposition and summary: the four contributions at the physical point in the MS-bar scheme at 2 GeV"
+      ],
+      "metadataCheckedAt": "2026-12-13",
+      "metadataUrl": "https://doi.org/10.1103/PhysRevLett.121.212001",
+      "correctionCheck": "Crossref record checked on 2026-12-13: Physical Review Letters 121 (21), article 212001, with no update notice listed. The author version 1808.08677v2 was read on arXiv; the published text was not compared."
+    },
+    {
+      "id": "bess2012-polar-search",
+      "sourceId": "bess2012-antihelium",
+      "studyType": "primary-experiment",
+      "doi": "10.1103/PhysRevLett.108.131301",
+      "journal": "Physical Review Letters",
+      "volume": "108",
+      "issue": "13",
+      "pages": "131301",
+      "system": "Cosmic-ray nuclei of charge magnitude two recorded by the BESS-Polar magnetic spectrometer in two Antarctic balloon flights",
+      "preparation": "Fly the BESS-Polar superconducting magnetic-rigidity spectrometer on long-duration balloons over Antarctica: BESS-Polar I in December 2004, observing for 8.5 days at an average altitude of 38.5 km, and BESS-Polar II in 2007-2008, observing for 24.5 days. Measure rigidity in a 0.8 T solenoid with drift chambers, with a resolution of 0.4 percent at 1 GV, and velocity and energy loss with time-of-flight scintillators. Keep events with a single good track and one hit in each of the upper and lower time-of-flight layers, with selections that do not depend on the sign of the charge. Identify helium and antihelium by absolute charge from energy loss and by mass from rigidity and velocity, with band cuts in 1/beta and dE/dx; the sign of the rigidity separates the two.",
+      "observable": "Number of antihelium candidates among identified nuclei of charge magnitude two, and the upper limit on the antihelium-to-helium ratio at the top of the atmosphere",
+      "finding": "No antihelium candidate among 8.4 x 10^6 nuclei at 1.0 to 20 GV (BESS-Polar I) or among 4.0 x 10^7 nuclei at 1.0 to 14 GV (BESS-Polar II); with all BESS flights the 95 percent confidence upper limit on the ratio is 6.9 x 10^-8.",
+      "limitations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "The limit of 6.9 x 10^-8 assumes for antihelium the energy spectrum of helium and sums the null results of all BESS flights; without a spectrum assumption the combined BESS-Polar limit is 1.0 x 10^-7 from 1.6 to 14 GV.",
+        "Survival through the atmosphere and the single-track efficiency of antihelium are taken from a GEANT3/GHEISHA simulation, not measured.",
+        "BESS-Polar I kept 66 percent of its geometric acceptance after several photomultipliers were turned off. The two flights are separate exposures, and earlier BESS flights enter only through their published results."
+      ],
+      "readExtent": "full-author-text-and-figure-captions-figure-images-not-inspected",
+      "reviewedLocators": [
+        "Author version 1201.2967v1, page 1, abstract and Introduction: aim, antimatter domains, gamma-ray limits and the meaning of an antinucleus detection",
+        "Author version 1201.2967v1, pages 1-2, The BESS-Polar spectrometer and Flight conditions: detectors, field, resolution, trigger and the two flights",
+        "Author version 1201.2967v1, pages 2-3, Data analysis and Results, Equation 1 and captions of Figures 2-3: single-track selection, identification of nuclei of charge magnitude two, rigidity ranges and the absence of antihelium candidates",
+        "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits"
+      ],
+      "metadataCheckedAt": "2026-12-13",
+      "metadataUrl": "https://doi.org/10.1103/PhysRevLett.108.131301",
+      "correctionCheck": "Crossref record checked on 2026-12-13: Physical Review Letters 108 (13), article 131301, with no update notice listed. The author version 1201.2967v1 was read on arXiv; the published text was not compared."
     }
   ],
   "comparisons": [
@@ -10021,6 +10140,24 @@
       "claimIds": [
         "C-phys-electromagnetic-material-evidence",
         "M-phys-electromagnetic-material-evidence"
+      ]
+    },
+    {
+      "id": "aoki2006-transition-order",
+      "candidate": "The finite-temperature QCD transition at physical quark masses and zero chemical potential is an analytic crossover.",
+      "alternative": "It is a first-order or a second-order O(4) phase transition.",
+      "sourceIds": [
+        "aoki2006-qcd-transition"
+      ],
+      "claimIds": [
+        "C-phys-aoki2006-analytic-crossover"
+      ],
+      "discriminator": "For a true transition the continuum-extrapolated T^4/(m^2 Delta chi) extrapolates to zero at infinite volume. The reported extrapolation is 22(2), and the first-order and O(4) forms have chance probabilities of 10^-19 and 7 x 10^-13.",
+      "result": "specified-alternative-disfavored",
+      "limit": "The comparison rests on this one staggered-quark calculation and its three volumes. It is not an independent replication, and it concerns zero chemical potential only.",
+      "assumptions": [
+        "Staggered quarks with the fourth-root treatment of the fermion determinant; the source notes that the validity of this treatment is under discussion.",
+        "The conclusion is a finite-size scaling statement from three physical volumes with aspect ratios 3 to 5 and four lattice spacings; the Nt=4 points lie off the a^2 scaling, and three volumes were reached by interpolation or extrapolation in volume."
       ]
     }
   ],

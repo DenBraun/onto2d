@@ -22595,6 +22595,26 @@
         "relationLayer": "descriptive",
         "role": "interpretation-dependency"
       },
+      "id": "physics:aoki2006-analytic-crossover-hotqcd2019-crossover-temperature",
+      "source": "phys:aoki2006-analytic-crossover",
+      "sourceRecordHash": "sha256:85d6deabdb22aac35473516e09654003c9cabbf925d2882389c952699992459b",
+      "target": "phys:hotqcd2019-crossover-temperature"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "computation-context"
+      },
+      "id": "physics:aoki2006-simulation-context-aoki2006-analytic-crossover",
+      "source": "phys:aoki2006-simulation-context",
+      "sourceRecordHash": "sha256:215bc0f2b2cf00cb33f5fc7d082a0ebeb84303b9cdbefaf75e83802037f5d892",
+      "target": "phys:aoki2006-analytic-crossover"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
       "id": "physics:asymptotic-freedom-creutz",
       "source": "phys:asymptotic-freedom",
       "sourceRecordHash": "sha256:c3b6bdff22fa3a2ab32cb3fa76d2de92ba76f723fd8388d12f10d2c88074d453",
@@ -23469,6 +23489,46 @@
       "source": "phys:bernauer2014-separated",
       "sourceRecordHash": "sha256:e465c28c3c55e1c9dd1ae953a166eec867a6dd634ae111550f9e765c7aa40c3f",
       "target": "phys:bernauer-data-arithmetic"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
+      "id": "physics:bess2012-antihelium-limit-matter-excess-evidence-boundary",
+      "source": "phys:bess2012-antihelium-limit",
+      "sourceRecordHash": "sha256:4a284d3727931e404676943b1f4f1d7f44ba3b83735c166c2e5a8c32365d85fc",
+      "target": "phys:matter-excess-evidence-boundary"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
+      "id": "physics:bess2012-null-count-bess2012-antihelium-limit",
+      "source": "phys:bess2012-null-count",
+      "sourceRecordHash": "sha256:3c2fb3c8b1dd40384cd6de4b76758d21ca57920915b4d6883d1ac8cd13aadd46",
+      "target": "phys:bess2012-antihelium-limit"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
+      "id": "physics:bess2012-search-context-bess2012-antihelium-limit",
+      "source": "phys:bess2012-search-context",
+      "sourceRecordHash": "sha256:7c7f1fd6391fe2ae7a1f18eac9ec958688587700fa4d309e7c15fad68dc96c48",
+      "target": "phys:bess2012-antihelium-limit"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "measurement-context"
+      },
+      "id": "physics:bess2012-search-context-bess2012-null-count",
+      "source": "phys:bess2012-search-context",
+      "sourceRecordHash": "sha256:4a2cf23d77c8843caae118280ce37aaa44fde63ffe920a21f534d9234567942c",
+      "target": "phys:bess2012-null-count"
     },
     {
       "attributes": {
@@ -26015,6 +26075,16 @@
         "relationLayer": "descriptive",
         "role": "interpretation-dependency"
       },
+      "id": "physics:hadron-correlator-mass-yang2018-mass-decomposition",
+      "source": "phys:hadron-correlator-mass",
+      "sourceRecordHash": "sha256:c3cc32c809641ef7d1c0c4a30be59b2fe46a36a32a2ea823ac27ce2e06e6e969",
+      "target": "phys:yang2018-mass-decomposition"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
       "id": "physics:hadron-family-replay-context-hadron-family-arithmetic",
       "source": "phys:hadron-family-replay-context",
       "sourceRecordHash": "sha256:21af6c785389d237e7d036b4592ed675393b571d97bac35e740bd66e8f58469f",
@@ -26219,6 +26289,16 @@
       "source": "phys:higgs-rate-modifiers",
       "sourceRecordHash": "sha256:626ee94c33341125a93e1cb81afee6e89b710ae685d7e8e420e76bf35cab1423",
       "target": "phys:cms2016-tau-rate-excess"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "computation-context"
+      },
+      "id": "physics:hotqcd2019-simulation-context-hotqcd2019-crossover-temperature",
+      "source": "phys:hotqcd2019-simulation-context",
+      "sourceRecordHash": "sha256:11effe83c01d219b8fac441aa045fa598a73ffbc1d67b761609dadc0fe538c27",
+      "target": "phys:hotqcd2019-crossover-temperature"
     },
     {
       "attributes": {
@@ -27599,6 +27679,36 @@
       "source": "phys:lattice-gauge-formulation",
       "sourceRecordHash": "sha256:b4c26209251636735177f54d012955a0e8476c327a5621f1b53fe9a79125c6d3",
       "target": "phys:lattice-continuum-limit"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
+      "id": "physics:lattice-continuum-limit-aoki2006-analytic-crossover",
+      "source": "phys:lattice-continuum-limit",
+      "sourceRecordHash": "sha256:334799c907b21539e5239ca6ef3df76013569bf6908ed33ae09ffdee591c6e0d",
+      "target": "phys:aoki2006-analytic-crossover"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
+      "id": "physics:lattice-continuum-limit-hotqcd2019-crossover-temperature",
+      "source": "phys:lattice-continuum-limit",
+      "sourceRecordHash": "sha256:db8a053460bcec51df276ea214b096e133005bf7b0d558596d652f1492dc96ad",
+      "target": "phys:hotqcd2019-crossover-temperature"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
+      "id": "physics:lattice-continuum-limit-yang2018-mass-decomposition",
+      "source": "phys:lattice-continuum-limit",
+      "sourceRecordHash": "sha256:5b5c4b7548a8a1facdf711515e404fc678cf961c41857023dff04f4e6244e161",
+      "target": "phys:yang2018-mass-decomposition"
     },
     {
       "attributes": {
@@ -30595,6 +30705,16 @@
         "relationLayer": "descriptive",
         "role": "interpretation-dependency"
       },
+      "id": "physics:planck2018-baryon-density-matter-excess-evidence-boundary",
+      "source": "phys:planck2018-baryon-density",
+      "sourceRecordHash": "sha256:8834322dd5df923018775b10191feefd4c5718472501f616895d5ffdad7b3207",
+      "target": "phys:matter-excess-evidence-boundary"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
       "id": "physics:planck2018-cmb-acquisition-context-planck2018-angular-spectra",
       "source": "phys:planck2018-cmb-acquisition-context",
       "sourceRecordHash": "sha256:6541a881a229f3f96edb7b1080162a2578d27d195f28065578002cede3439882",
@@ -30629,6 +30749,16 @@
       "source": "phys:planck2018-cmb-response-context",
       "sourceRecordHash": "sha256:dd87f2252d094bbd1d70bc758d88a58a087212afa00b78ea7f8e61e03a5738c5",
       "target": "phys:planck2018-scalar-spectrum"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "interpretation-dependency"
+      },
+      "id": "physics:planck2018-primordial-inference-context-planck2018-baryon-density",
+      "source": "phys:planck2018-primordial-inference-context",
+      "sourceRecordHash": "sha256:55d2fb9b9680902e3ee8b0681b7837c49c5046a318f73405cf15e5923803c655",
+      "target": "phys:planck2018-baryon-density"
     },
     {
       "attributes": {
@@ -34563,6 +34693,16 @@
     {
       "attributes": {
         "relationLayer": "descriptive",
+        "role": "computation-context"
+      },
+      "id": "physics:yang2018-simulation-context-yang2018-mass-decomposition",
+      "source": "phys:yang2018-simulation-context",
+      "sourceRecordHash": "sha256:71d47524dd7745b95d8219e93f1b11e9b67802c7633bce25d873f4aeaf97482c",
+      "target": "phys:yang2018-mass-decomposition"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
         "role": "interpretation-dependency"
       },
       "id": "physics:yue2011-source-activity-alpha-gamma-arithmetic",
@@ -36852,10 +36992,10 @@
     }
   ],
   "model": {
-    "manifestHash": "sha256:99a012df5a29c3aa4b3a55b70d5121f9bd82748fe03837a307d19da29bd3ba7f",
+    "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:b9a94310c88735053a7535fe820b554900044d11db898e8a15c4a9ad28827b56",
-    "modelVersion": "2026.12.04.0"
+    "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
+    "modelVersion": "2026.12.13.0"
   },
   "nodes": [
     {
@@ -51602,6 +51742,24 @@
     },
     {
       "attributes": {
+        "level": 1,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
+      "id": "phys:aoki2006-analytic-crossover",
+      "sourceRecordHash": "sha256:57662c83a3e5727718c182dec5f713a995e0e1171b1538ca7fecad1669525e8e"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "definition",
+        "typeRole": "context"
+      },
+      "id": "phys:aoki2006-simulation-context",
+      "sourceRecordHash": "sha256:19598510c7b97c976defd3d8f4c15bf679f07d47140e9bfdce2f3569fdc91363"
+    },
+    {
+      "attributes": {
         "level": 2,
         "scientificStatus": "evidence-scoped",
         "typeRole": "scoped-process"
@@ -52139,6 +52297,33 @@
       },
       "id": "phys:bernauer2014-separated",
       "sourceRecordHash": "sha256:12fddf805317c78714d911a8bc392bc7e576b3a018b5701b655a50d9ca08b84f"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
+      "id": "phys:bess2012-antihelium-limit",
+      "sourceRecordHash": "sha256:16c24174bb877f976626b153405efd43f21cf69da8e12ad22347a3bdab246a0f"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
+      "id": "phys:bess2012-null-count",
+      "sourceRecordHash": "sha256:b34f7a819de40eb2a58ef6298de8519b52185c88cc97f20ca7cd5382e05093d1"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "definition",
+        "typeRole": "context"
+      },
+      "id": "phys:bess2012-search-context",
+      "sourceRecordHash": "sha256:114c2245810fb9df6c85e138ecaf17cea80489ae95f05a5400feae2d10f746c2"
     },
     {
       "attributes": {
@@ -53924,6 +54109,24 @@
     },
     {
       "attributes": {
+        "level": 1,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
+      "id": "phys:hotqcd2019-crossover-temperature",
+      "sourceRecordHash": "sha256:0f9678704bd2b05e992a50b5266023af732a78b2a02e6bb6024c5287d30f86e6"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "definition",
+        "typeRole": "context"
+      },
+      "id": "phys:hotqcd2019-simulation-context",
+      "sourceRecordHash": "sha256:3f8987cf86892dd16eabb7608ae81215833c625584bd0586d6301cfb3e8b2e8e"
+    },
+    {
+      "attributes": {
         "level": 2,
         "scientificStatus": "definition",
         "typeRole": "definition"
@@ -55053,6 +55256,15 @@
         "scientificStatus": "evidence-scoped",
         "typeRole": "scoped-process"
       },
+      "id": "phys:matter-excess-evidence-boundary",
+      "sourceRecordHash": "sha256:d1eccb614c56ccffad13a3f9a00ed66d1b744e023983e9ec69b30ecdf2f1039f"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
       "id": "phys:meson-family-arithmetic",
       "sourceRecordHash": "sha256:467717752d1bc4818f39da739ae1aae6109d24b83cafc44b1a89bc31f1a23a9f"
     },
@@ -56072,6 +56284,15 @@
       },
       "id": "phys:planck2018-angular-spectra",
       "sourceRecordHash": "sha256:52d9060ec66534dbfa1dc9ef4ec2db5947502e07f269ac7b2dd22a1407824f87"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
+      "id": "phys:planck2018-baryon-density",
+      "sourceRecordHash": "sha256:03b492c5c0de577e539cec31572174eb6a3d50977d0c591c99be4e2432a09678"
     },
     {
       "attributes": {
@@ -58203,6 +58424,24 @@
         "scientificStatus": "evidence-scoped",
         "typeRole": "scoped-process"
       },
+      "id": "phys:yang2018-mass-decomposition",
+      "sourceRecordHash": "sha256:5eb96db790d8ca105239155fc77a8653ef59b835b55e4972c00fae204e80e736"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "definition",
+        "typeRole": "context"
+      },
+      "id": "phys:yang2018-simulation-context",
+      "sourceRecordHash": "sha256:e3fd8129a220309e559962fc8b4621b3ab8163b0ebd340127bc1b5a1e715c0d5"
+    },
+    {
+      "attributes": {
+        "level": 1,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
       "id": "phys:yue2011-source-activity",
       "sourceRecordHash": "sha256:e4b2805fcfd079c7262f06f89675c0488ac68b84051c576751a5d66a2c76f962"
     },
@@ -59732,6 +59971,6 @@
     "version": "1"
   },
   "policyHash": "sha256:5fdcca9c8f1e3094f577c0959a9313dc58249de0c078907d780966446dc503e5",
-  "projectionHash": "sha256:570229cd006dedb7d8a8613f12bd229b2bca7413d68219e2066dbfd727e6df7e",
+  "projectionHash": "sha256:a4805be2917e310a6ddc9a8f806892e8d8100a0d89f8bd1f66869b6f92374073",
   "schemaVersion": "1"
 }

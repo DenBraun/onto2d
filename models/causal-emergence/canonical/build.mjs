@@ -306,6 +306,7 @@ export async function buildCanonicalRelease() {
     "models/causal-emergence/canonical/scalar-propagation.mjs",
     "models/causal-emergence/canonical/directional-stability-scope.mjs",
     "models/causal-emergence/canonical/level-two.mjs",
+    "models/causal-emergence/canonical/matter-origin.mjs",
     "models/causal-emergence/canonical/optical-propagation.mjs",
     "models/causal-emergence/canonical/surface-scattering.mjs",
     "models/causal-emergence/canonical/hyperfine.mjs",

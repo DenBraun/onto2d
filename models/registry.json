@@ -4,10 +4,10 @@
   "entries": [
     {
       "modelId": "causal-emergence",
-      "version": "2026.12.04.0",
-      "rootHash": "sha256:b9a94310c88735053a7535fe820b554900044d11db898e8a15c4a9ad28827b56",
-      "manifestHash": "sha256:99a012df5a29c3aa4b3a55b70d5121f9bd82748fe03837a307d19da29bd3ba7f",
-      "packPath": "causal-emergence/releases/2026.12.04.0/"
+      "version": "2026.12.13.0",
+      "rootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
+      "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
+      "packPath": "causal-emergence/releases/2026.12.13.0/"
     },
     {
       "modelId": "live-bootstrap-provenance",

@@ -1,0 +1,203 @@
+{
+  "summary": {
+    "comparisons": 7,
+    "agree": 7,
+    "disagree": [],
+    "stringBreaks": [
+      { "massOverG": 0.5, "betweenG": [4, 5], "largestEnergyG": 2.20254852559, "largestStringOnlyG": 4 },
+      { "massOverG": 0.25, "betweenG": [3, 4], "largestEnergyG": 1.84972932687, "largestStringOnlyG": 4 }
+    ],
+    "quench": { "brokenFromG": 3, "firstMinimum": [4, 0.132848619872], "laterMaximum": [19, 0.611350653893], "last": [24, 0.0619018519766] }
+  },
+  "comparisons": [
+    { "id": "su2-plaquette-2.2986", "computed": { "value": 0.601957, "error": 0.000089 }, "published": 0.6018259, "agrees": true },
+    { "id": "su2-plaquette-2.4", "computed": { "value": 0.630029, "error": 0.000079 }, "published": 0.629995, "agrees": true },
+    { "id": "su2-string-tension-2.2", "loop": "3,4", "computed": { "value": 0.295045, "error": 0.0056 }, "published": 0.219961, "fallsWithLoop": true, "agrees": true },
+    { "id": "su2-string-tension-2.3", "loop": "4,4", "computed": { "value": 0.168016, "error": 0.0073 }, "published": 0.136161, "fallsWithLoop": true, "agrees": true },
+    { "id": "su2-string-tension-2.4", "loop": "4,5", "computed": { "value": 0.105261, "error": 0.0051 }, "published": 0.070756, "fallsWithLoop": true, "agrees": true },
+    {
+      "id": "su2-deconfinement",
+      "ratios": [
+        { "beta": 2, "ratio": { "value": 0.644624, "error": 0.021 } },
+        { "beta": 2.15, "ratio": { "value": 0.626484, "error": 0.023 } },
+        { "beta": 2.25, "ratio": { "value": 0.651584, "error": 0.043 } },
+        { "beta": 2.35, "ratio": { "value": 1.010758, "error": 0.014 } },
+        { "beta": 2.45, "ratio": { "value": 0.996966, "error": 0.0042 } },
+        { "beta": 2.6, "ratio": { "value": 0.999896, "error": 0.0027 } }
+      ],
+      "noiseRatio": 0.649519052838,
+      "fallsUpTo": 2.25,
+      "constantFrom": 2.35,
+      "published": 2.2986,
+      "agrees": true
+    },
+    {
+      "id": "u1-transition",
+      "ratios": [
+        { "beta": 0.9, "ratio": { "value": 0.989127, "error": 0.013 } },
+        { "beta": 0.95, "ratio": { "value": 0.968336, "error": 0.0083 } },
+        { "beta": 1.05, "ratio": { "value": 0.695311, "error": 0.0043 } },
+        { "beta": 1.2, "ratio": { "value": 0.696121, "error": 0.0028 } }
+      ],
+      "constantUpTo": 0.95,
+      "fallsFrom": 1.05,
+      "published": 1.0111331,
+      "agrees": true
+    }
+  ],
+  "su2Zero": [
+    {
+      "beta": 2.2,
+      "plaquette": { "value": 0.569186, "error": 0.000094 },
+      "creutz": {
+        "2,2": { "value": 0.404927, "error": 0.00048 },
+        "2,3": { "value": 0.36952, "error": 0.00062 },
+        "3,3": { "value": 0.316494, "error": 0.0025 },
+        "3,4": { "value": 0.295045, "error": 0.0056 },
+        "4,4": { "value": 0.293905, "error": 0.031 },
+        "4,5": { "value": 0.376578, "error": 0.098 },
+        "5,5": null
+      }
+    },
+    { "beta": 2.2986, "plaquette": { "value": 0.601957, "error": 0.000089 } },
+    {
+      "beta": 2.3,
+      "plaquette": { "value": 0.602273, "error": 0.000089 },
+      "creutz": {
+        "2,2": { "value": 0.317881, "error": 0.0004 },
+        "2,3": { "value": 0.276253, "error": 0.00054 },
+        "3,3": { "value": 0.217246, "error": 0.0013 },
+        "3,4": { "value": 0.198336, "error": 0.0024 },
+        "4,4": { "value": 0.168016, "error": 0.0073 },
+        "4,5": { "value": 0.174777, "error": 0.018 },
+        "5,5": { "value": 0.132357, "error": 0.075 }
+      }
+    },
+    {
+      "beta": 2.4,
+      "plaquette": { "value": 0.630029, "error": 0.000079 },
+      "creutz": {
+        "2,2": { "value": 0.254004, "error": 0.00031 },
+        "2,3": { "value": 0.209706, "error": 0.00038 },
+        "3,3": { "value": 0.14958, "error": 0.00078 },
+        "3,4": { "value": 0.130889, "error": 0.0012 },
+        "4,4": { "value": 0.113904, "error": 0.0034 },
+        "4,5": { "value": 0.105261, "error": 0.0051 },
+        "5,5": { "value": 0.087318, "error": 0.018 }
+      }
+    }
+  ],
+  "su2Polyakov": [
+    { "beta": 2, "spatial": 12, "polyakov": { "value": 0.01358, "error": 0.00029 } },
+    { "beta": 2.15, "spatial": 12, "polyakov": { "value": 0.020805, "error": 0.00048 } },
+    { "beta": 2.25, "spatial": 12, "polyakov": { "value": 0.048224, "error": 0.0022 } },
+    { "beta": 2.35, "spatial": 12, "polyakov": { "value": 0.225411, "error": 0.0024 } },
+    { "beta": 2.45, "spatial": 12, "polyakov": { "value": 0.302905, "error": 0.001 } },
+    { "beta": 2.6, "spatial": 12, "polyakov": { "value": 0.366033, "error": 0.00084 } },
+    { "beta": 2, "spatial": 16, "polyakov": { "value": 0.008754, "error": 0.00021 } },
+    { "beta": 2.15, "spatial": 16, "polyakov": { "value": 0.013034, "error": 0.00038 } },
+    { "beta": 2.25, "spatial": 16, "polyakov": { "value": 0.031422, "error": 0.0015 } },
+    { "beta": 2.35, "spatial": 16, "polyakov": { "value": 0.227836, "error": 0.0021 } },
+    { "beta": 2.45, "spatial": 16, "polyakov": { "value": 0.301986, "error": 0.00078 } },
+    { "beta": 2.6, "spatial": 16, "polyakov": { "value": 0.365995, "error": 0.00053 } }
+  ],
+  "u1": [
+    {
+      "beta": 0.9,
+      "plaquette": { "value": 0.469587, "error": 0.00015 },
+      "creutz": { "2,2": { "value": 0.694018, "error": 0.0035 }, "2,3": { "value": 0.686472, "error": 0.0086 }, "3,3": { "value": 0.577392, "error": 0.093 }, "3,4": null, "4,4": null }
+    },
+    {
+      "beta": 0.95,
+      "plaquette": { "value": 0.513866, "error": 0.00037 },
+      "creutz": { "2,2": { "value": 0.559, "error": 0.0024 }, "2,3": { "value": 0.5413, "error": 0.004 }, "3,3": { "value": 0.506762, "error": 0.031 }, "3,4": null, "4,4": null }
+    },
+    {
+      "beta": 1.05,
+      "plaquette": { "value": 0.691052, "error": 0.00023 },
+      "creutz": {
+        "2,2": { "value": 0.124855, "error": 0.0005 },
+        "2,3": { "value": 0.086813, "error": 0.00041 },
+        "3,3": { "value": 0.04209, "error": 0.00075 },
+        "3,4": { "value": 0.029416, "error": 0.00084 },
+        "4,4": { "value": 0.016827, "error": 0.0015 }
+      }
+    },
+    {
+      "beta": 1.2,
+      "plaquette": { "value": 0.751713, "error": 0.00012 },
+      "creutz": {
+        "2,2": { "value": 0.087107, "error": 0.00022 },
+        "2,3": { "value": 0.060637, "error": 0.00019 },
+        "3,3": { "value": 0.029415, "error": 0.00036 },
+        "3,4": { "value": 0.021154, "error": 0.00032 },
+        "4,4": { "value": 0.012731, "error": 0.00056 }
+      }
+    }
+  ],
+  "schwingerStatic": [
+    {
+      "massOverG": 0.5,
+      "vacuumField": -0.12328184886,
+      "potential": [
+        { "distanceG": 1, "energyG": 0.467681446426, "stringOnlyG": 0.5, "stringField": 0.919811100836 },
+        { "distanceG": 2, "energyG": 0.912135197566, "stringOnlyG": 1, "stringField": 0.87083270274 },
+        { "distanceG": 3, "energyG": 1.34261794875, "stringOnlyG": 1.5, "stringField": 0.807268477676 },
+        { "distanceG": 4, "energyG": 1.73792249257, "stringOnlyG": 2, "stringField": 0.591681298493 },
+        { "distanceG": 5, "energyG": 1.90157524432, "stringOnlyG": 2.5, "stringField": 0.062077228791 },
+        { "distanceG": 6, "energyG": 1.95592959226, "stringOnlyG": 3, "stringField": 0.0201057871306 },
+        { "distanceG": 7, "energyG": 2.04359655219, "stringOnlyG": 3.5, "stringField": 0.00969815563329 },
+        { "distanceG": 8, "energyG": 2.20254852559, "stringOnlyG": 4, "stringField": 0.00581269725316 }
+      ]
+    },
+    {
+      "massOverG": 0.25,
+      "vacuumField": -0.154275717637,
+      "potential": [
+        { "distanceG": 1, "energyG": 0.446273550894, "stringOnlyG": 0.5, "stringField": 0.86371017521 },
+        { "distanceG": 2, "energyG": 0.834098584379, "stringOnlyG": 1, "stringField": 0.744784544819 },
+        { "distanceG": 3, "energyG": 1.16367831137, "stringOnlyG": 1.5, "stringField": 0.553584453288 },
+        { "distanceG": 4, "energyG": 1.38186918292, "stringOnlyG": 2, "stringField": 0.262858579536 },
+        { "distanceG": 5, "energyG": 1.48229938806, "stringOnlyG": 2.5, "stringField": 0.103667066146 },
+        { "distanceG": 6, "energyG": 1.56079786896, "stringOnlyG": 3, "stringField": 0.0553556738385 },
+        { "distanceG": 7, "energyG": 1.66850345439, "stringOnlyG": 3.5, "stringField": 0.0336432890809 },
+        { "distanceG": 8, "energyG": 1.84972932687, "stringOnlyG": 4, "stringField": 0.0231108494603 }
+      ]
+    }
+  ],
+  "schwingerQuench": [
+    {
+      "massOverG": 0.25,
+      "distanceG": 4,
+      "normDrift": 0.00000201072118622,
+      "energyDrift": 0.00000207680438278,
+      "field": [
+        [0, 1],
+        [1, 0.84776843013],
+        [2, 0.507794188936],
+        [3, 0.283640793203],
+        [4, 0.132848619872],
+        [5, 0.148280855193],
+        [6, 0.168110037918],
+        [7, 0.139742907049],
+        [8, 0.154440630916],
+        [9, 0.213499826972],
+        [10, 0.273654017635],
+        [11, 0.310077554399],
+        [12, 0.34465840882],
+        [13, 0.406432882423],
+        [14, 0.452251234903],
+        [15, 0.474471237894],
+        [16, 0.449162344167],
+        [17, 0.466590854322],
+        [18, 0.557946358261],
+        [19, 0.611350653893],
+        [20, 0.610774049327],
+        [21, 0.496044981759],
+        [22, 0.33069116636],
+        [23, 0.138021891713],
+        [24, 0.0619018519766]
+      ]
+    }
+  ]
+}

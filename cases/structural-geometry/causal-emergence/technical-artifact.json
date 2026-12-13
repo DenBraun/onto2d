@@ -7,7 +7,7 @@
     "id": "structural-geometry",
     "version": "1"
   },
-  "artifactHash": "sha256:9c72d029992f839b31c35eca0399fe2628808f52eaf3f0d61d195e18bbc2589f",
+  "artifactHash": "sha256:b4cc922621a439593e97704dcefcd0d4155cd1b35875b952971519446be849da",
   "metricPolicy": {
     "edgeLength": 1,
     "edgeWeight": 1,
@@ -18,14 +18,14 @@
   },
   "metricPolicyHash": "sha256:ff891b410d4e80342d686d1a3dede1d9fd640f3bab18010a37c6821a91f27dc7",
   "model": {
-    "manifestHash": "sha256:99a012df5a29c3aa4b3a55b70d5121f9bd82748fe03837a307d19da29bd3ba7f",
+    "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:b9a94310c88735053a7535fe820b554900044d11db898e8a15c4a9ad28827b56",
-    "modelVersion": "2026.12.04.0"
+    "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
+    "modelVersion": "2026.12.13.0"
   },
   "parameters": {},
   "parametersHash": "sha256:04fd5e28c5296db6088e98cfb9ef7a39f9f001bf25e42157a926258124574085",
-  "projectionHash": "sha256:570229cd006dedb7d8a8613f12bd229b2bca7413d68219e2066dbfd727e6df7e",
+  "projectionHash": "sha256:a4805be2917e310a6ddc9a8f806892e8d8100a0d89f8bd1f66869b6f92374073",
   "projectionPolicy": {
     "direction": "native",
     "edgeAttributes": [
@@ -18132,6 +18132,22 @@
         "target": "phys:surface-scattering-source-scope"
       },
       {
+        "curvature": 0,
+        "id": "physics:aoki2006-analytic-crossover-hotqcd2019-crossover-temperature",
+        "inDegreeAtSource": 2,
+        "outDegreeAtTarget": 0,
+        "source": "phys:aoki2006-analytic-crossover",
+        "target": "phys:hotqcd2019-crossover-temperature"
+      },
+      {
+        "curvature": 1,
+        "id": "physics:aoki2006-simulation-context-aoki2006-analytic-crossover",
+        "inDegreeAtSource": 0,
+        "outDegreeAtTarget": 1,
+        "source": "phys:aoki2006-simulation-context",
+        "target": "phys:aoki2006-analytic-crossover"
+      },
+      {
         "curvature": 1,
         "id": "physics:asymptotic-freedom-creutz",
         "inDegreeAtSource": 1,
@@ -18834,6 +18850,38 @@
         "outDegreeAtTarget": 0,
         "source": "phys:bernauer2014-separated",
         "target": "phys:bernauer-data-arithmetic"
+      },
+      {
+        "curvature": 0,
+        "id": "physics:bess2012-antihelium-limit-matter-excess-evidence-boundary",
+        "inDegreeAtSource": 2,
+        "outDegreeAtTarget": 0,
+        "source": "phys:bess2012-antihelium-limit",
+        "target": "phys:matter-excess-evidence-boundary"
+      },
+      {
+        "curvature": 0,
+        "id": "physics:bess2012-null-count-bess2012-antihelium-limit",
+        "inDegreeAtSource": 1,
+        "outDegreeAtTarget": 1,
+        "source": "phys:bess2012-null-count",
+        "target": "phys:bess2012-antihelium-limit"
+      },
+      {
+        "curvature": 1,
+        "id": "physics:bess2012-search-context-bess2012-antihelium-limit",
+        "inDegreeAtSource": 0,
+        "outDegreeAtTarget": 1,
+        "source": "phys:bess2012-search-context",
+        "target": "phys:bess2012-antihelium-limit"
+      },
+      {
+        "curvature": 1,
+        "id": "physics:bess2012-search-context-bess2012-null-count",
+        "inDegreeAtSource": 0,
+        "outDegreeAtTarget": 1,
+        "source": "phys:bess2012-search-context",
+        "target": "phys:bess2012-null-count"
       },
       {
         "curvature": 0,
@@ -20868,6 +20916,14 @@
         "target": "phys:h1-2001-dis-gluon-distribution"
       },
       {
+        "curvature": 0,
+        "id": "physics:hadron-correlator-mass-yang2018-mass-decomposition",
+        "inDegreeAtSource": 2,
+        "outDegreeAtTarget": 0,
+        "source": "phys:hadron-correlator-mass",
+        "target": "phys:yang2018-mass-decomposition"
+      },
+      {
         "curvature": 2,
         "id": "physics:hadron-family-replay-context-hadron-family-arithmetic",
         "inDegreeAtSource": 0,
@@ -21034,6 +21090,14 @@
         "outDegreeAtTarget": 1,
         "source": "phys:higgs-rate-modifiers",
         "target": "phys:cms2016-tau-rate-excess"
+      },
+      {
+        "curvature": 2,
+        "id": "physics:hotqcd2019-simulation-context-hotqcd2019-crossover-temperature",
+        "inDegreeAtSource": 0,
+        "outDegreeAtTarget": 0,
+        "source": "phys:hotqcd2019-simulation-context",
+        "target": "phys:hotqcd2019-crossover-temperature"
       },
       {
         "curvature": 2,
@@ -22132,12 +22196,36 @@
         "target": "phys:lamoreaux-force"
       },
       {
-        "curvature": -1,
+        "curvature": -4,
         "id": "physics:lattice-continuum",
         "inDegreeAtSource": 1,
-        "outDegreeAtTarget": 2,
+        "outDegreeAtTarget": 5,
         "source": "phys:lattice-gauge-formulation",
         "target": "phys:lattice-continuum-limit"
+      },
+      {
+        "curvature": 0,
+        "id": "physics:lattice-continuum-limit-aoki2006-analytic-crossover",
+        "inDegreeAtSource": 1,
+        "outDegreeAtTarget": 1,
+        "source": "phys:lattice-continuum-limit",
+        "target": "phys:aoki2006-analytic-crossover"
+      },
+      {
+        "curvature": 1,
+        "id": "physics:lattice-continuum-limit-hotqcd2019-crossover-temperature",
+        "inDegreeAtSource": 1,
+        "outDegreeAtTarget": 0,
+        "source": "phys:lattice-continuum-limit",
+        "target": "phys:hotqcd2019-crossover-temperature"
+      },
+      {
+        "curvature": 1,
+        "id": "physics:lattice-continuum-limit-yang2018-mass-decomposition",
+        "inDegreeAtSource": 1,
+        "outDegreeAtTarget": 0,
+        "source": "phys:lattice-continuum-limit",
+        "target": "phys:yang2018-mass-decomposition"
       },
       {
         "curvature": 0,
@@ -22180,10 +22268,10 @@
         "target": "phys:static-source-plaquette-density"
       },
       {
-        "curvature": -1,
+        "curvature": -2,
         "id": "physics:lattice-hadron-correlator",
         "inDegreeAtSource": 1,
-        "outDegreeAtTarget": 2,
+        "outDegreeAtTarget": 3,
         "source": "phys:lattice-gauge-formulation",
         "target": "phys:hadron-correlator-mass"
       },
@@ -24532,6 +24620,14 @@
         "target": "phys:primordial-cmb-model-compatibility"
       },
       {
+        "curvature": 1,
+        "id": "physics:planck2018-baryon-density-matter-excess-evidence-boundary",
+        "inDegreeAtSource": 1,
+        "outDegreeAtTarget": 0,
+        "source": "phys:planck2018-baryon-density",
+        "target": "phys:matter-excess-evidence-boundary"
+      },
+      {
         "curvature": 0,
         "id": "physics:planck2018-cmb-acquisition-context-planck2018-angular-spectra",
         "inDegreeAtSource": 0,
@@ -24562,6 +24658,14 @@
         "outDegreeAtTarget": 1,
         "source": "phys:planck2018-cmb-response-context",
         "target": "phys:planck2018-scalar-spectrum"
+      },
+      {
+        "curvature": 1,
+        "id": "physics:planck2018-primordial-inference-context-planck2018-baryon-density",
+        "inDegreeAtSource": 0,
+        "outDegreeAtTarget": 1,
+        "source": "phys:planck2018-primordial-inference-context",
+        "target": "phys:planck2018-baryon-density"
       },
       {
         "curvature": 1,
@@ -24772,10 +24876,10 @@
         "target": "phys:hadron-mass-calibration"
       },
       {
-        "curvature": -1,
+        "curvature": -2,
         "id": "physics:qcd-hadron-correlator",
         "inDegreeAtSource": 1,
-        "outDegreeAtTarget": 2,
+        "outDegreeAtTarget": 3,
         "source": "phys:qcd",
         "target": "phys:hadron-correlator-mass"
       },
@@ -27708,6 +27812,14 @@
         "target": "phys:yang2016-n2-angular-inference"
       },
       {
+        "curvature": 2,
+        "id": "physics:yang2018-simulation-context-yang2018-mass-decomposition",
+        "inDegreeAtSource": 0,
+        "outDegreeAtTarget": 0,
+        "source": "phys:yang2018-simulation-context",
+        "target": "phys:yang2018-mass-decomposition"
+      },
+      {
         "curvature": 1,
         "id": "physics:yue2011-source-activity-alpha-gamma-arithmetic",
         "inDegreeAtSource": 1,
@@ -30115,6 +30227,7 @@
         "physics:hensen2016-null",
         "physics:higgs-abelian-linearization-electroweak-arithmetic",
         "physics:higgs-rate-modifiers-cms2016-tau-coupling-compatibility",
+        "physics:hotqcd2019-simulation-context-hotqcd2019-crossover-temperature",
         "physics:hydrogen-bond-evidence-definition-hydrogen-bond-source-scope",
         "physics:hydrogen-isotope-mass-input-kessler-neutron-mass",
         "physics:hyperfine-state-parameters-hyperfine-source-scope",
@@ -30192,6 +30305,7 @@
         "physics:vacuum-polarization-replay-context-vacuum-polarization-arithmetic",
         "physics:virtual-process-replay-context-virtual-process-arithmetic",
         "physics:whitlow1990-comparison-context-whitlow1990-model-comparison",
+        "physics:yang2018-simulation-context-yang2018-mass-decomposition",
         "retinal:mosaic-description",
         "retinal:recording-context-rod-response",
         "social-systems:neur-maternal-chromatin-mediation-qualifies-social-neural-feedback-scope",
@@ -30224,7 +30338,7 @@
             "value": "descriptive"
           },
           "summary": {
-            "count": 3380,
+            "count": 3394,
             "histogram": [
               {
                 "count": 1,
@@ -30259,7 +30373,7 @@
                 "curvature": -5
               },
               {
-                "count": 36,
+                "count": 37,
                 "curvature": -4
               },
               {
@@ -30267,33 +30381,33 @@
                 "curvature": -3
               },
               {
-                "count": 190,
+                "count": 192,
                 "curvature": -2
               },
               {
-                "count": 390,
+                "count": 387,
                 "curvature": -1
               },
               {
-                "count": 831,
+                "count": 836,
                 "curvature": 0
               },
               {
-                "count": 1118,
+                "count": 1125,
                 "curvature": 1
               },
               {
-                "count": 669,
+                "count": 671,
                 "curvature": 2
               }
             ],
             "maximum": 2,
             "mean": {
-              "denominator": 3380,
-              "numerator": 888
+              "denominator": 3394,
+              "numerator": 894
             },
             "minimum": -17,
-            "sum": 888
+            "sum": 894
           }
         },
         {
@@ -30346,7 +30460,7 @@
             "value": "computation-context"
           },
           "summary": {
-            "count": 30,
+            "count": 33,
             "histogram": [
               {
                 "count": 4,
@@ -30357,21 +30471,21 @@
                 "curvature": 0
               },
               {
-                "count": 16,
+                "count": 17,
                 "curvature": 1
               },
               {
-                "count": 2,
+                "count": 4,
                 "curvature": 2
               }
             ],
             "maximum": 2,
             "mean": {
-              "denominator": 30,
-              "numerator": 16
+              "denominator": 33,
+              "numerator": 21
             },
             "minimum": -1,
-            "sum": 16
+            "sum": 21
           }
         },
         {
@@ -30415,7 +30529,7 @@
                 "curvature": -5
               },
               {
-                "count": 21,
+                "count": 22,
                 "curvature": -4
               },
               {
@@ -30423,11 +30537,11 @@
                 "curvature": -3
               },
               {
-                "count": 67,
+                "count": 69,
                 "curvature": -2
               },
               {
-                "count": 104,
+                "count": 101,
                 "curvature": -1
               },
               {
@@ -30446,10 +30560,10 @@
             "maximum": 2,
             "mean": {
               "denominator": 1290,
-              "numerator": 814
+              "numerator": 809
             },
             "minimum": -17,
-            "sum": 814
+            "sum": 809
           }
         },
         {
@@ -30458,7 +30572,7 @@
             "value": "interpretation-dependency"
           },
           "summary": {
-            "count": 1429,
+            "count": 1439,
             "histogram": [
               {
                 "count": 1,
@@ -30497,11 +30611,11 @@
                 "curvature": -1
               },
               {
-                "count": 477,
+                "count": 482,
                 "curvature": 0
               },
               {
-                "count": 412,
+                "count": 417,
                 "curvature": 1
               },
               {
@@ -30511,11 +30625,11 @@
             ],
             "maximum": 2,
             "mean": {
-              "denominator": 1429,
-              "numerator": -141
+              "denominator": 1439,
+              "numerator": -136
             },
             "minimum": -9,
-            "sum": -141
+            "sum": -136
           }
         },
         {
@@ -30524,7 +30638,7 @@
             "value": "measurement-context"
           },
           "summary": {
-            "count": 605,
+            "count": 606,
             "histogram": [
               {
                 "count": 1,
@@ -30547,7 +30661,7 @@
                 "curvature": 0
               },
               {
-                "count": 329,
+                "count": 330,
                 "curvature": 1
               },
               {
@@ -30557,11 +30671,11 @@
             ],
             "maximum": 2,
             "mean": {
-              "denominator": 605,
-              "numerator": 226
+              "denominator": 606,
+              "numerator": 227
             },
             "minimum": -6,
-            "sum": 226
+            "sum": 227
           }
         },
         {
@@ -30744,7 +30858,7 @@
             "value": 1
           },
           "summary": {
-            "count": 1063,
+            "count": 1077,
             "histogram": [
               {
                 "count": 1,
@@ -30779,7 +30893,7 @@
                 "curvature": -5
               },
               {
-                "count": 29,
+                "count": 30,
                 "curvature": -4
               },
               {
@@ -30787,33 +30901,33 @@
                 "curvature": -3
               },
               {
-                "count": 132,
+                "count": 134,
                 "curvature": -2
               },
               {
-                "count": 213,
+                "count": 210,
                 "curvature": -1
               },
               {
-                "count": 263,
+                "count": 268,
                 "curvature": 0
               },
               {
-                "count": 212,
+                "count": 219,
                 "curvature": 1
               },
               {
-                "count": 112,
+                "count": 114,
                 "curvature": 2
               }
             ],
             "maximum": 2,
             "mean": {
-              "denominator": 1063,
-              "numerator": -646
+              "denominator": 1077,
+              "numerator": -640
             },
             "minimum": -17,
-            "sum": -646
+            "sum": -640
           }
         },
         {
@@ -31154,7 +31268,7 @@
             "value": 1
           },
           "summary": {
-            "count": 1030,
+            "count": 1044,
             "histogram": [
               {
                 "count": 1,
@@ -31189,7 +31303,7 @@
                 "curvature": -5
               },
               {
-                "count": 30,
+                "count": 31,
                 "curvature": -4
               },
               {
@@ -31197,33 +31311,33 @@
                 "curvature": -3
               },
               {
-                "count": 124,
+                "count": 126,
                 "curvature": -2
               },
               {
-                "count": 209,
+                "count": 206,
                 "curvature": -1
               },
               {
-                "count": 250,
+                "count": 255,
                 "curvature": 0
               },
               {
-                "count": 205,
+                "count": 212,
                 "curvature": 1
               },
               {
-                "count": 113,
+                "count": 115,
                 "curvature": 2
               }
             ],
             "maximum": 2,
             "mean": {
-              "denominator": 1030,
-              "numerator": -627
+              "denominator": 1044,
+              "numerator": -621
             },
             "minimum": -17,
-            "sum": -627
+            "sum": -621
           }
         },
         {
@@ -44618,6 +44732,22 @@
         "outgoingCurvature": 3
       },
       {
+        "balance": 1,
+        "id": "phys:aoki2006-analytic-crossover",
+        "inDegree": 2,
+        "incomingCurvature": 1,
+        "outDegree": 1,
+        "outgoingCurvature": 0
+      },
+      {
+        "balance": -1,
+        "id": "phys:aoki2006-simulation-context",
+        "inDegree": 0,
+        "incomingCurvature": 0,
+        "outDegree": 1,
+        "outgoingCurvature": 1
+      },
+      {
         "balance": 7,
         "id": "phys:aromatic-conjugation-source-scope",
         "inDegree": 7,
@@ -45096,6 +45226,30 @@
         "incomingCurvature": -3,
         "outDegree": 1,
         "outgoingCurvature": -2
+      },
+      {
+        "balance": 1,
+        "id": "phys:bess2012-antihelium-limit",
+        "inDegree": 2,
+        "incomingCurvature": 1,
+        "outDegree": 1,
+        "outgoingCurvature": 0
+      },
+      {
+        "balance": 1,
+        "id": "phys:bess2012-null-count",
+        "inDegree": 1,
+        "incomingCurvature": 1,
+        "outDegree": 1,
+        "outgoingCurvature": 0
+      },
+      {
+        "balance": -2,
+        "id": "phys:bess2012-search-context",
+        "inDegree": 0,
+        "incomingCurvature": 0,
+        "outDegree": 2,
+        "outgoingCurvature": 2
       },
       {
         "balance": -1,
@@ -46538,11 +46692,11 @@
         "outgoingCurvature": 3
       },
       {
-        "balance": 1,
+        "balance": -1,
         "id": "phys:hadron-correlator-mass",
         "inDegree": 2,
-        "incomingCurvature": -2,
-        "outDegree": 2,
+        "incomingCurvature": -4,
+        "outDegree": 3,
         "outgoingCurvature": -3
       },
       {
@@ -46680,6 +46834,22 @@
         "incomingCurvature": 0,
         "outDegree": 3,
         "outgoingCurvature": 4
+      },
+      {
+        "balance": 3,
+        "id": "phys:hotqcd2019-crossover-temperature",
+        "inDegree": 3,
+        "incomingCurvature": 3,
+        "outDegree": 0,
+        "outgoingCurvature": 0
+      },
+      {
+        "balance": -2,
+        "id": "phys:hotqcd2019-simulation-context",
+        "inDegree": 0,
+        "incomingCurvature": 0,
+        "outDegree": 1,
+        "outgoingCurvature": 2
       },
       {
         "balance": -3,
@@ -47218,20 +47388,20 @@
         "outgoingCurvature": 1
       },
       {
-        "balance": -1,
+        "balance": -6,
         "id": "phys:lattice-continuum-limit",
         "inDegree": 1,
-        "incomingCurvature": -1,
-        "outDegree": 2,
-        "outgoingCurvature": 0
+        "incomingCurvature": -4,
+        "outDegree": 5,
+        "outgoingCurvature": 2
       },
       {
-        "balance": 2,
+        "balance": 6,
         "id": "phys:lattice-gauge-formulation",
         "inDegree": 1,
         "incomingCurvature": -9,
         "outDegree": 10,
-        "outgoingCurvature": -11
+        "outgoingCurvature": -15
       },
       {
         "balance": 1,
@@ -47680,6 +47850,14 @@
         "incomingCurvature": 0,
         "outDegree": 1,
         "outgoingCurvature": 2
+      },
+      {
+        "balance": 1,
+        "id": "phys:matter-excess-evidence-boundary",
+        "inDegree": 2,
+        "incomingCurvature": 1,
+        "outDegree": 0,
+        "outgoingCurvature": 0
       },
       {
         "balance": 6,
@@ -48594,6 +48772,14 @@
         "outgoingCurvature": -1
       },
       {
+        "balance": 0,
+        "id": "phys:planck2018-baryon-density",
+        "inDegree": 1,
+        "incomingCurvature": 1,
+        "outDegree": 1,
+        "outgoingCurvature": 1
+      },
+      {
         "balance": -2,
         "id": "phys:planck2018-cmb-acquisition-context",
         "inDegree": 0,
@@ -48610,12 +48796,12 @@
         "outgoingCurvature": 1
       },
       {
-        "balance": -1,
+        "balance": -2,
         "id": "phys:planck2018-primordial-inference-context",
         "inDegree": 0,
         "incomingCurvature": 0,
-        "outDegree": 1,
-        "outgoingCurvature": 1
+        "outDegree": 2,
+        "outgoingCurvature": 2
       },
       {
         "balance": 2,
@@ -48746,12 +48932,12 @@
         "outgoingCurvature": 2
       },
       {
-        "balance": 2,
+        "balance": 3,
         "id": "phys:qcd",
         "inDegree": 1,
         "incomingCurvature": -17,
         "outDegree": 18,
-        "outgoingCurvature": -19
+        "outgoingCurvature": -20
       },
       {
         "balance": -3,
@@ -50482,6 +50668,22 @@
         "outgoingCurvature": 0
       },
       {
+        "balance": 3,
+        "id": "phys:yang2018-mass-decomposition",
+        "inDegree": 3,
+        "incomingCurvature": 3,
+        "outDegree": 0,
+        "outgoingCurvature": 0
+      },
+      {
+        "balance": -2,
+        "id": "phys:yang2018-simulation-context",
+        "inDegree": 0,
+        "incomingCurvature": 0,
+        "outDegree": 1,
+        "outgoingCurvature": 2
+      },
+      {
         "balance": 0,
         "id": "phys:yue2011-source-activity",
         "inDegree": 1,
@@ -51819,7 +52021,7 @@
       }
     ],
     "summary": {
-      "count": 3685,
+      "count": 3699,
       "histogram": [
         {
           "count": 1,
@@ -51854,7 +52056,7 @@
           "curvature": -5
         },
         {
-          "count": 45,
+          "count": 46,
           "curvature": -4
         },
         {
@@ -51862,33 +52064,33 @@
           "curvature": -3
         },
         {
-          "count": 211,
+          "count": 213,
           "curvature": -2
         },
         {
-          "count": 426,
+          "count": 423,
           "curvature": -1
         },
         {
-          "count": 892,
+          "count": 897,
           "curvature": 0
         },
         {
-          "count": 1288,
+          "count": 1295,
           "curvature": 1
         },
         {
-          "count": 669,
+          "count": 671,
           "curvature": 2
         }
       ],
       "maximum": 2,
       "mean": {
-        "denominator": 3685,
-        "numerator": 920
+        "denominator": 3699,
+        "numerator": 926
       },
       "minimum": -17,
-      "sum": 920
+      "sum": 926
     }
   },
   "schemaVersion": "1"
