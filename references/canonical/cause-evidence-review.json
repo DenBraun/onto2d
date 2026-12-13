@@ -6866,6 +6866,68 @@
       "metadataCheckedAt": "2026-12-03",
       "metadataUrl": "https://doi.org/10.1103/PhysRevLett.74.5036",
       "correctionCheck": "The Crossref record was read on 2026-12-03 for the bibliographic data; no search for corrections or retractions was made. The letter was read from a scanned copy hosted by the authors' institute; the publisher page was not opened."
+    },
+    {
+      "id": "ce-star2005-rhic-assessment",
+      "sourceId": "ce-star2005-rhic-assessment",
+      "studyType": "primary-experiment",
+      "doi": "10.1016/j.nuclphysa.2005.03.085",
+      "journal": "Nuclear Physics A",
+      "volume": "757",
+      "issue": "1-2",
+      "pages": "102-183",
+      "system": "Au+Au, d+Au and p+p collisions at 200 GeV per nucleon pair, and Au+Au at 130 GeV, recorded at RHIC in 2000-2003 and assessed by the STAR Collaboration together with results of BRAHMS, PHENIX and PHOBOS",
+      "preparation": "Compare inclusive hadron yields at high transverse momentum in centrality-selected Au+Au and in d+Au with p+p yields scaled by the calculated number of binary nucleon-nucleon collisions (R_AB), and central with peripheral Au+Au yields (R_CP). Measure azimuthal distributions of hadrons with pT > 2 GeV/c relative to a trigger hadron with pT > 4 GeV/c in p+p, d+Au and Au+Au. Measure R_CP and the elliptic anisotropy v2 of identified mesons and baryons, and divide v2 and pT by the number of valence quarks of the hadron.",
+      "observable": "R_AB and R_CP of charged hadrons and neutral pions, strength of the back-to-back dihadron correlation, and R_CP and v2 of identified mesons and baryons",
+      "finding": "Hadrons of large transverse momentum in central Au+Au are suppressed by a factor of about 5 relative to binary scaling. The suppression is not seen in d+Au, where an enhancement is found, so it is a final-state effect of the dense medium. The back-to-back dihadron correlation present in p+p and d+Au is absent in central Au+Au. The source considers partonic energy loss well established as the primary origin of the suppression; the perturbative-QCD energy-loss models, with their magnitude fitted to the central data, require an initial gluon density about 50 times that of cold nuclear matter. At pT of about 1.5-6 GeV/c the centrality dependence of baryon and meson yields differs in a way that cannot be understood from p+p results; first results for the phi meson and the Omega baryon suggest that the difference depends primarily on the number of valence quarks rather than on the mass, and v2 divided by the number of valence quarks shows an apparent common behaviour above 1 GeV/c per quark. The collaboration judges it premature to conclude definitively that the matter is a quark-gluon plasma: direct evidence of deconfinement is lacking, and the role of collectively flowing constituent quarks is not yet well established.",
+      "limitations": [
+        "The gluon density is inferred by fitting energy-loss models to the suppression and depends on the treatment of the expansion and of energy loss in cold nuclear matter.",
+        "The source states that the jet-quenching results do not show whether the energy is lost to partonic or to hadronic matter.",
+        "The valence-quark scaling needed more precise data at the time, and the source notes that constituent quarks are effective degrees of freedom, not the current quarks of a plasma.",
+        "A collaboration assessment of RHIC measurements of 2000-2003; the original measurement papers it cites were not read."
+      ],
+      "readExtent": "selected-author-arxiv-passages",
+      "reviewedLocators": [
+        "Author arXiv nucl-ex/0501009v3 pages 36-37, Section 3.2, text on Figure 15: binary-scaled central-to-peripheral yields of mesons and baryons at intermediate transverse momentum",
+        "Author arXiv nucl-ex/0501009v3 pages 42-44, Section 3.3 and captions of Figures 20-21: elliptic anisotropy of identified hadrons scaled by the number of valence quarks and the limits of its interpretation",
+        "Author arXiv nucl-ex/0501009v3 pages 54-57, Sections 4.1-4.2 and captions of Figures 28-29: suppression of high-transverse-momentum hadrons in central Au+Au, its absence in d+Au and the back-to-back dihadron correlation",
+        "Author arXiv nucl-ex/0501009v3 pages 59-61, Section 4.3 and caption of Figure 31: partonic energy loss as the origin of the suppression and the gluon density required by the energy-loss fits",
+        "Author arXiv nucl-ex/0501009v3 pages 82-83, Section 6.2: the collaboration's judgment that a quark-gluon plasma is not yet definitively demonstrated"
+      ],
+      "metadataCheckedAt": "2026-12-13",
+      "metadataUrl": "https://doi.org/10.1016/j.nuclphysa.2005.03.085",
+      "correctionCheck": "Crossref record checked on 2026-12-13: Nuclear Physics A 757 (1-2), pages 102-183, with no update notice listed. The author version nucl-ex/0501009v3 was read on arXiv; the publisher page was not opened."
+    },
+    {
+      "id": "ce-phenix2005-rhic-assessment",
+      "sourceId": "ce-phenix2005-rhic-assessment",
+      "studyType": "primary-experiment",
+      "doi": "10.1016/j.nuclphysa.2005.03.086",
+      "journal": "Nuclear Physics A",
+      "volume": "757",
+      "issue": "1-2",
+      "pages": "184-283",
+      "system": "Au+Au, d+Au and p+p collisions at RHIC at up to 200 GeV per nucleon pair, recorded by PHENIX in the first three years of operation",
+      "preparation": "Estimate the energy density from the measured transverse energy per unit of pseudorapidity with a Bjorken-type argument. Compare neutral-pion and charged-hadron yields at high pT in Au+Au and d+Au with binary-scaled p+p yields. Measure proton, antiproton and pion spectra in centrality classes of Au+Au and form the (anti)proton-to-pion ratios. Compare the elliptic flow of identified hadrons after dividing it and the transverse momentum by the number of constituent quarks.",
+      "observable": "Energy density from transverse energy, suppression of high-pT hadrons relative to binary scaling, (anti)proton-to-pion ratios versus pT and centrality, and scaled elliptic flow",
+      "finding": "The peak energy density in created particles is at least 15 GeV/fm^3, and above 5 GeV/fm^3 for a thermalization time of 1 fm/c, against about 1 GeV/fm^3 which lattice QCD gives as needed for a deconfined phase. Pions at pT of 2-5 GeV/c are suppressed by almost a factor of five in central Au+Au relative to binary scaling, and d+Au shows little or no suppression. The source states that medium-induced energy loss, predominantly through gluon bremsstrahlung, is the only currently known mechanism that fully explains the suppression, and obtains from one energy-loss model an initial gluon number density dn_g/dy of about 1000. The (anti)proton-to-pion ratio at pT of 2-5 GeV/c rises by almost a factor of three from peripheral to the most central Au+Au; the peripheral ratio agrees with p+p, and an antiproton-to-pion ratio near 1 has not been observed in any other collision system. The elliptic flow of identified hadrons divided by the number of constituent quarks reaches a common plateau above 1 GeV/c per quark, which the source takes as presumably reflecting the flow of the underlying partons. The source concludes that a mechanism other than universal parton fragmentation is the dominant source of (anti)baryons in this range, that the matter has a density of unscreened color charges ten times that of a nucleon and is most economically described by quark and gluon degrees of freedom, and that there is not yet irrefutable evidence of quark deconfinement or chiral symmetry restoration.",
+      "limitations": [
+        "The energy densities are estimates from a Bjorken-type argument with assumed formation or thermalization times.",
+        "The gluon density comes from one energy-loss model; the source notes that another model reproduces the same suppression from different physics.",
+        "The source states that no model gives a complete understanding of hadron formation at intermediate transverse momentum; the baryons there also show jet-like partner correlations.",
+        "A collaboration assessment of its own measurements; the original measurement papers it cites were not read."
+      ],
+      "readExtent": "selected-author-arxiv-passages",
+      "reviewedLocators": [
+        "Author arXiv nucl-ex/0410003v3 page 6, abstract: measurements covered and the statement that the matter cannot be described in terms of color-neutral hadrons",
+        "Author arXiv nucl-ex/0410003v3 page 29: conclusions on the energy density from transverse-energy and multiplicity data",
+        "Author arXiv nucl-ex/0410003v3 pages 87-90, Section 7 and captions of Figures 44 and 46: (anti)proton-to-pion ratios in centrality classes of Au+Au, binary scaling of (anti)protons and comparison with other collision systems",
+        "Author arXiv nucl-ex/0410003v3 pages 99-101, Section 7 and captions of Figures 53-55: recombination-model comparison and elliptic flow scaled by the number of constituent quarks",
+        "Author arXiv nucl-ex/0410003v3 pages 112-115, Section 9: summary and conclusions on energy density, high-transverse-momentum suppression, gluon density, the baryon excess and the nature of the matter"
+      ],
+      "metadataCheckedAt": "2026-12-13",
+      "metadataUrl": "https://doi.org/10.1016/j.nuclphysa.2005.03.086",
+      "correctionCheck": "Crossref record checked on 2026-12-13: Nuclear Physics A 757 (1-2), pages 184-283, with no update notice listed. The author version nucl-ex/0410003v3 was read on arXiv; the publisher page was not opened."
     }
   ],
   "openObligations": [

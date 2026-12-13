@@ -2365,7 +2365,7 @@
         }
       ],
       "id": "causal-emergence-level-zero-definitions-zero",
-      "requestHash": "sha256:9b8a1afa3ca82a06d0b13d46c17d1691d882b7575a835b7f92380e2a659178a9"
+      "requestHash": "sha256:4908a104f5e19f2098fb11c685025e26f072bbdbcd9909bad91d193a6dc39db3"
     },
     {
       "edges": [
@@ -2624,7 +2624,7 @@
         }
       ],
       "id": "causal-emergence-level-zero-definitions-half",
-      "requestHash": "sha256:de73605929714a6f5129fe32a7bde6aebb197010381fd6e59371d1c062b260e3"
+      "requestHash": "sha256:d91ac0176d3c074018bf5c74476e68bfe52ba430356e160292246f539a8ec3d3"
     },
     {
       "edges": [
@@ -2916,7 +2916,7 @@
         }
       ],
       "id": "causal-emergence-level-zero-rules-zero",
-      "requestHash": "sha256:6f80bdc3b4890c8a5b37059130e43b0c8ff42fb73e7d2b4328a9e90b873f5d6d"
+      "requestHash": "sha256:7f303bd344bdd4e7e4dfca8cdfe2bec88144844bf60c99467b60cade2017bd6a"
     },
     {
       "edges": [
@@ -3208,7 +3208,7 @@
         }
       ],
       "id": "causal-emergence-level-zero-rules-half",
-      "requestHash": "sha256:17e5ba6d12af065b7c9a9f65d4a098f5743d495c51263ca5747aa1a42737ed47"
+      "requestHash": "sha256:96cfbbf7b3ac9344cb6e817c279b85b82cfeed3cd92c97c894e9d7334d423160"
     }
   ],
   "reference": {

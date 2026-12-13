@@ -210,7 +210,7 @@ test("a name that is no study key stays byte-identical", () => {
 });
 
 test("over the release's names, only study keys change and they all read as words", () => {
-  assert.equal(technicalNames.length, 2538);
+  assert.equal(technicalNames.length, 2549);
   const changed = technicalNames.filter((name) => recordDisplayName(name) !== name);
   assert.equal(changed.length, 216);
   for (const node of graph.nodes.filter((candidate) => candidate.layer === "arising")) assert.equal(recordDisplayName(node.name), node.name, "No arising is touched");
@@ -282,7 +282,7 @@ test("the flat list finds a record by the name a reader sees and by its declared
       ordered.push(...page.items.map((node) => node.name.toLowerCase()));
       offset = page.nextOffset;
     }
-    assert.equal(ordered.length, 2538);
+    assert.equal(ordered.length, 2549);
     assert.deepEqual(ordered, [...ordered].sort((left, right) => (left < right ? -1 : left > right ? 1 : 0)));
     assert.ok(ordered.indexOf("aged peritonitis: acquisition context") < ordered.indexOf("albring 2012, four re-exposures: acquisition context"), "A dropped prefix does not decide the order");
   } finally { presentation.close(); }

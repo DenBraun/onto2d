@@ -3,7 +3,7 @@
   "model": {
     "id": "causal-emergence",
     "name": "Causal Emergence — Canonical Reconstruction",
-    "version": "2026.12.04.0",
+    "version": "2026.12.13.0",
     "status": "research-reconstruction-partial"
   },
   "scope": {
@@ -782,7 +782,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/source-readiness.json",
-      "sha256": "4f997d6525ba55f5bd0d8bd719f1fa0360527152d5824393fd4d444f8cfe17d2",
+      "sha256": "54f699e1a286dc612fe7483fbd1fc5440a892bbb93836172c39dbb9a8dcb6a41",
       "review": {
         "extent": "complete-internal-record",
         "locators": [
@@ -6485,7 +6485,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/physics-review.json",
-      "sha256": "01f4ba564ba5b65a2d23feacc6445f180009c6a5772733ac2a67da964875e561",
+      "sha256": "9be6130f6ef62db3514230ee85adc2b93cd58b078cc803d57e256d8f6ff99ba1",
       "review": {
         "extent": "complete-internal-record",
         "locators": [
@@ -17135,7 +17135,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/arising-catalogue.json",
-      "sha256": "8c76ae16522f5901e25d4b70712f5584b7812727ad7c5ce6c98ea8887f7db0c3",
+      "sha256": "71d83fc8256d096a3c63ccca8f191c27248199e1b1189c9e5a4a30316c9303cb",
       "review": {
         "extent": "complete-author-catalogue",
         "locators": [
@@ -17154,7 +17154,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/cause-evidence-review.json",
-      "sha256": "f5f272de9d05f8e2f8bc8da6105a7e7c2798319de07754b2d0ddddefc2d2baf8",
+      "sha256": "679b454bd52c417871876911e42b3345d7f72c211ad6dd2a23371cda7aff3f5b",
       "review": {
         "extent": "internal-source-review",
         "locators": [
@@ -24250,6 +24250,171 @@
           "Section V, pages 16-18, Tables I-II: numerical method, shape and energies of spinning Q-balls at fixed charge"
         ],
         "limit": "Read arXiv version 3 (21 pages) in full from its source; the figures were not viewed and the journal version (Phys. Rev. D 66, 085003) was not read. Numerical evidence for one complex field with a sextic potential in three space dimensions and a reduction to two; the solutions come from a truncated expansion and their stability is not analysed. That the lowest state is spherical is assumed with a citation, not proved."
+      }
+    },
+    {
+      "id": "ce-star2005-rhic-assessment",
+      "kind": "research-publication",
+      "title": "Experimental and theoretical challenges in the search for the quark-gluon plasma: The STAR Collaboration's critical assessment of the evidence from RHIC collisions",
+      "authors": [
+        "STAR Collaboration"
+      ],
+      "year": 2005,
+      "doi": "10.1016/j.nuclphysa.2005.03.085",
+      "url": "https://arxiv.org/abs/nucl-ex/0501009v3",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "selected-author-arxiv-passages",
+        "locators": [
+          "Author arXiv nucl-ex/0501009v3 pages 36-37, Section 3.2, text on Figure 15: binary-scaled central-to-peripheral yields of mesons and baryons at intermediate transverse momentum",
+          "Author arXiv nucl-ex/0501009v3 pages 42-44, Section 3.3 and captions of Figures 20-21: elliptic anisotropy of identified hadrons scaled by the number of valence quarks and the limits of its interpretation",
+          "Author arXiv nucl-ex/0501009v3 pages 54-57, Sections 4.1-4.2 and captions of Figures 28-29: suppression of high-transverse-momentum hadrons in central Au+Au, its absence in d+Au and the back-to-back dihadron correlation",
+          "Author arXiv nucl-ex/0501009v3 pages 59-61, Section 4.3 and caption of Figure 31: partonic energy loss as the origin of the suppression and the gluon density required by the energy-loss fits",
+          "Author arXiv nucl-ex/0501009v3 pages 82-83, Section 6.2: the collaboration's judgment that a quark-gluon plasma is not yet definitively demonstrated"
+        ],
+        "limit": "Read the text of pages 42-44 and 54-60 and the running text of pages 36-37, 61 and 82-83 of the author version nucl-ex/0501009v3, taken from the text layer of the PDF. The figures were not inspected; their captions were read. The introduction, the theory survey of Section 2, the remaining bulk-property sections, Sections 4.4-5 and 6.1 and 6.3, the appendices and the published Nuclear Physics A text were not reviewed."
+      }
+    },
+    {
+      "id": "ce-phenix2005-rhic-assessment",
+      "kind": "research-publication",
+      "title": "Formation of dense partonic matter in relativistic nucleus-nucleus collisions at RHIC: Experimental evaluation by the PHENIX Collaboration",
+      "authors": [
+        "PHENIX Collaboration"
+      ],
+      "year": 2005,
+      "doi": "10.1016/j.nuclphysa.2005.03.086",
+      "url": "https://arxiv.org/abs/nucl-ex/0410003v3",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "selected-author-arxiv-passages",
+        "locators": [
+          "Author arXiv nucl-ex/0410003v3 page 6, abstract: measurements covered and the statement that the matter cannot be described in terms of color-neutral hadrons",
+          "Author arXiv nucl-ex/0410003v3 page 29: conclusions on the energy density from transverse-energy and multiplicity data",
+          "Author arXiv nucl-ex/0410003v3 pages 87-90, Section 7 and captions of Figures 44 and 46: (anti)proton-to-pion ratios in centrality classes of Au+Au, binary scaling of (anti)protons and comparison with other collision systems",
+          "Author arXiv nucl-ex/0410003v3 pages 99-101, Section 7 and captions of Figures 53-55: recombination-model comparison and elliptic flow scaled by the number of constituent quarks",
+          "Author arXiv nucl-ex/0410003v3 pages 112-115, Section 9: summary and conclusions on energy density, high-transverse-momentum suppression, gluon density, the baryon excess and the nature of the matter"
+        ],
+        "limit": "Read the abstract, the text of pages 99-101 and 112-115 and the running text of pages 29, 87-88 and 90 of the author version nucl-ex/0410003v3, taken from the text layer of the PDF. The figures were not inspected; their captions were read. Sections 1-6 apart from page 29, the remainder of Section 7, Section 8 and the published Nuclear Physics A text were not reviewed."
+      }
+    },
+    {
+      "id": "aoki2006-qcd-transition",
+      "kind": "research-publication",
+      "title": "The order of the quantum chromodynamics transition predicted by the standard model of particle physics",
+      "authors": [
+        "Y. Aoki",
+        "G. Endrődi",
+        "Z. Fodor",
+        "S. D. Katz",
+        "K. K. Szabó"
+      ],
+      "year": 2006,
+      "doi": "10.1038/nature05120",
+      "url": "https://arxiv.org/abs/hep-lat/0611014v1",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "full-primary-author-report",
+        "locators": [
+          "Author report hep-lat/0611014v1, pages 1-2: cosmological setting, zero chemical potential, the two requirements of physical quark masses and a continuum limit, and the finite-size scaling criterion for the chiral susceptibility",
+          "Author report hep-lat/0611014v1, pages 2-3 and 6-7, Figures 1-3: susceptibility peaks at Nt=4 and 6, continuum extrapolations at three physical volumes and the volume dependence of T^4/(m^2 Delta chi)",
+          "Author report hep-lat/0611014v1, page 3, Methods, and page 7, Figure 4: action, algorithm, line of constant physics, lattice sizes, zero-temperature subtraction and renormalization of the susceptibility"
+        ],
+        "limit": "Read the whole author version hep-lat/0611014v1 apart from its reference list: the text of pages 1-3 from the text layer of the PDF, and Figures 1-4 with their captions on images of pages 6-7. The reference list on pages 3-5 and the published Nature text were not reviewed. The action, the algorithm and the scale setting are taken by the source from its cited method papers; configurations, susceptibilities, extrapolations and fits are not reproduced."
+      }
+    },
+    {
+      "id": "hotqcd2019-chiral-crossover",
+      "kind": "research-publication",
+      "title": "Chiral crossover in QCD at zero and non-zero chemical potentials",
+      "authors": [
+        "A. Bazavov",
+        "H.-T. Ding",
+        "P. Hegde",
+        "O. Kaczmarek",
+        "F. Karsch",
+        "N. Karthik",
+        "E. Laermann",
+        "Anirban Lahiri",
+        "R. Larsen",
+        "S.-T. Li",
+        "Swagato Mukherjee",
+        "H. Ohno",
+        "P. Petreczky",
+        "H. Sandmeyer",
+        "C. Schmidt",
+        "S. Sharma",
+        "P. Steinbrecher"
+      ],
+      "year": 2019,
+      "doi": "10.1016/j.physletb.2019.05.013",
+      "url": "https://arxiv.org/abs/1812.08235v2",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "selected-primary-author-passages",
+        "locators": [
+          "Author version 1812.08235v2, page 1, abstract and Section 1: aim, quark content, the quoted crossover temperature and its cosmological reading",
+          "Author version 1812.08235v2, pages 2-3, Sections 2.1 and 2.3, Equations 1-3 and 7: chiral order parameter, susceptibilities and the five criteria that define the pseudo-critical temperature",
+          "Author version 1812.08235v2, pages 3-4, Section 3: lattice actions, line of constant physics, lattice sizes, statistics, temperature interpolation and continuum extrapolation",
+          "Author version 1812.08235v2, page 4, Section 4.1 and caption of Figure 2: continuum extrapolation of the five criteria and the result Tc(0) = (156.5 +/- 1.5) MeV"
+        ],
+        "limit": "Read the abstract, Sections 1, 2.1 and 2.3, Section 3 and Section 4.1 of the author version 1812.08235v2 from the text layer of the PDF; Figure 2 was read through its caption. Section 2.2 on Taylor expansions, the results at non-zero chemical potentials, the conclusions, the other figures, the reference list apart from the entries cited for the crossover, and the published Physics Letters B text were not reviewed. The lattice actions, the line of constant physics and the scale setting come from earlier papers of the collaboration; nothing is reproduced here."
+      }
+    },
+    {
+      "id": "yang2018-proton-mass",
+      "kind": "research-publication",
+      "title": "Proton Mass Decomposition from the QCD Energy Momentum Tensor",
+      "authors": [
+        "Yi-Bo Yang",
+        "Jian Liang",
+        "Yu-Jiang Bi",
+        "Ying Chen",
+        "Terrence Draper",
+        "Keh-Fei Liu",
+        "Zhaofeng Liu"
+      ],
+      "year": 2018,
+      "doi": "10.1103/PhysRevLett.121.212001",
+      "url": "https://arxiv.org/abs/1808.08677v2",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "selected-primary-author-passages",
+        "locators": [
+          "Author version 1808.08677v2, page 1, abstract: quoted percentages of the four contributions",
+          "Author version 1808.08677v2, pages 1-2, Introduction and Equations 1-6: decomposition of the proton mass into quark condensate, quark energy, glue field energy and trace anomaly, and the relation of the energies to momentum fractions",
+          "Author version 1808.08677v2, page 2, Numerical setup, caption of Table I, caption of Figure 1 and Equation 7: four ensembles, overlap valence quarks and the fit of the proton mass to the physical point",
+          "Author version 1808.08677v2, pages 4-5, Final proton mass decomposition and summary: the four contributions at the physical point in the MS-bar scheme at 2 GeV"
+        ],
+        "limit": "Read the abstract, the introduction with Equations 1-6, the numerical setup with the captions of Table I and Figure 1 and Equation 7, and the final decomposition and summary of the author version 1808.08677v2, from the text layer of the PDF. The renormalization and normalization section with Table II, the momentum-fraction results with Figure 2, Figure 3, the reference list, the supplemental material and the published Physical Review Letters text were not reviewed. The source takes the quark scalar condensate term from its earlier calculation; nothing is reproduced here."
+      }
+    },
+    {
+      "id": "bess2012-antihelium",
+      "kind": "research-publication",
+      "title": "Search for Antihelium with the BESS-Polar Spectrometer",
+      "authors": [
+        "BESS-Polar Collaboration"
+      ],
+      "year": 2012,
+      "doi": "10.1103/PhysRevLett.108.131301",
+      "url": "https://arxiv.org/abs/1201.2967v1",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "full-author-text-and-figure-captions-figure-images-not-inspected",
+        "locators": [
+          "Author version 1201.2967v1, page 1, abstract and Introduction: aim, antimatter domains, gamma-ray limits and the meaning of an antinucleus detection",
+          "Author version 1201.2967v1, pages 1-2, The BESS-Polar spectrometer and Flight conditions: detectors, field, resolution, trigger and the two flights",
+          "Author version 1201.2967v1, pages 2-3, Data analysis and Results, Equation 1 and captions of Figures 2-3: single-track selection, identification of nuclei of charge magnitude two, rigidity ranges and the absence of antihelium candidates",
+          "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits"
+        ],
+        "limit": "Read the complete text and the figure captions of the four-page author version 1201.2967v1 from the text layer of the PDF. The figure images, the reference list and the published Physical Review Letters text were not reviewed. Earlier BESS flights enter the combined limit through their published results, which were not read. Efficiencies and survival probabilities come from the collaboration's simulation; no event data are reproduced here."
       }
     }
   ],
@@ -138855,6 +139020,724 @@
         "A static node of the three fields was not searched for in three space dimensions; the scaling argument that excludes it is cited for one field.",
         "The stored rows are replayed; the solver is rerun by the case runner, not by the canonical check."
       ]
+    },
+    {
+      "id": "CE-1.3-1.38-hard-partons-lose-energy-in-matter-of-high-gluon-density",
+      "kind": "review-finding",
+      "statement": "In central Au+Au collisions at 200 GeV per nucleon pair at RHIC, STAR reports hadrons of large transverse momentum suppressed by a factor of about 5 relative to binary-collision scaling and the back-to-back dihadron correlation absent, with neither effect in d+Au, and considers partonic energy loss in the dense medium well established as the primary origin; the energy-loss models fitted to the suppression require an initial gluon density about 50 times that of cold nuclear matter. PHENIX reports the same suppression for pions, states that medium-induced energy loss, predominantly through gluon bremsstrahlung, is the only currently known mechanism that fully explains it, obtains from one energy-loss model an initial gluon number density dn_g/dy of about 1000, and characterizes the matter by a density of unscreened color charges ten times that of a nucleon. This is evidence for Gluons → Quark-Gluon Plasma in the arising role: the dense matter forms with a gluon density far above that of nuclear matter, and it is through this density that it is identified.",
+      "scope": "Cause 1.3 > 1.38 (arising): suppression of high-momentum hadrons and of back-to-back hadron pairs in central gold-gold collisions, with deuteron-gold and proton-proton references; it shows dense matter whose inferred gluon density accounts for the energy loss, not matter prepared without gluons, and both collaborations state that deconfinement is not yet demonstrated.",
+      "status": "literature-synthesis",
+      "citations": [
+        {
+          "sourceId": "ce-star2005-rhic-assessment",
+          "locator": "Author arXiv nucl-ex/0501009v3 pages 54-57, Sections 4.1-4.2 and captions of Figures 28-29: suppression of high-transverse-momentum hadrons in central Au+Au, its absence in d+Au and the back-to-back dihadron correlation",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "ce-star2005-rhic-assessment",
+          "locator": "Author arXiv nucl-ex/0501009v3 pages 59-61, Section 4.3 and caption of Figure 31: partonic energy loss as the origin of the suppression and the gluon density required by the energy-loss fits",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "ce-star2005-rhic-assessment",
+          "locator": "Author arXiv nucl-ex/0501009v3 pages 82-83, Section 6.2: the collaboration's judgment that a quark-gluon plasma is not yet definitively demonstrated",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "ce-phenix2005-rhic-assessment",
+          "locator": "Author arXiv nucl-ex/0410003v3 pages 112-115, Section 9: summary and conclusions on energy density, high-transverse-momentum suppression, gluon density, the baryon excess and the nature of the matter",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The gluon densities are obtained by fitting energy-loss models to the suppression; they are not measured directly.",
+        "STAR states that the results do not show whether the energy is lost to partonic or to hadronic matter, and PHENIX that there is not yet irrefutable evidence of quark deconfinement.",
+        "Both sources assess measurements of 2000-2003; later data are not included."
+      ],
+      "contextIds": [
+        "ce-star2005-rhic-assessment",
+        "ce-phenix2005-rhic-assessment"
+      ]
+    },
+    {
+      "id": "CE-1.38-1.10-baryon-excess-in-central-collisions-absent-in-proton-collisions",
+      "kind": "review-finding",
+      "statement": "PHENIX reports that at transverse momenta of 2-5 GeV/c the (anti)proton-to-pion ratio rises by almost a factor of three from peripheral to the most central Au+Au collisions, that the peripheral ratio agrees with p+p, and that an antiproton-to-pion ratio near 1 has not been observed in any other collision system; it concludes that a mechanism other than universal parton fragmentation is the dominant source of (anti)baryons in this range in heavy-ion collisions. STAR reports that the centrality dependence of baryon and meson yields at about 1.5-6 GeV/c differs and cannot be understood from p+p results, that first results for the phi meson and the Omega baryon suggest a dependence on the number of valence quarks rather than on the mass, and that this difference and the meson-baryon difference in elliptic flow are explained naturally by hadron formation through recombination of quarks. This is evidence for Quark-Gluon Plasma → Hadronization in the modulation role: hadrons form in p+p and in peripheral collisions without the dense matter, and in its presence the proportions of baryons and mesons change.",
+      "scope": "Cause 1.38 > 1.10 (modulation): yields of identified hadrons at intermediate transverse momentum in gold-gold collisions of different centrality against proton-proton references; it shows a changed regime of hadron formation in the dense matter, not the thermal formation of hadrons in the early universe and not that the dense matter is a deconfined plasma.",
+      "status": "literature-synthesis",
+      "citations": [
+        {
+          "sourceId": "ce-phenix2005-rhic-assessment",
+          "locator": "Author arXiv nucl-ex/0410003v3 pages 87-90, Section 7 and captions of Figures 44 and 46: (anti)proton-to-pion ratios in centrality classes of Au+Au, binary scaling of (anti)protons and comparison with other collision systems",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "ce-phenix2005-rhic-assessment",
+          "locator": "Author arXiv nucl-ex/0410003v3 pages 112-115, Section 9: summary and conclusions on energy density, high-transverse-momentum suppression, gluon density, the baryon excess and the nature of the matter",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "ce-star2005-rhic-assessment",
+          "locator": "Author arXiv nucl-ex/0501009v3 pages 36-37, Section 3.2, text on Figure 15: binary-scaled central-to-peripheral yields of mesons and baryons at intermediate transverse momentum",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "ce-star2005-rhic-assessment",
+          "locator": "Author arXiv nucl-ex/0501009v3 pages 42-44, Section 3.3 and captions of Figures 20-21: elliptic anisotropy of identified hadrons scaled by the number of valence quarks and the limits of its interpretation",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "PHENIX states that no model gives a complete understanding of hadron formation at intermediate transverse momentum; the baryons also show jet-like partner correlations.",
+        "Hydrodynamic radial flow accounts for part of the baryon-to-meson ratio without quark recombination.",
+        "Both collaborations state that deconfinement of the produced matter was not yet demonstrated in these data."
+      ],
+      "contextIds": [
+        "ce-phenix2005-rhic-assessment",
+        "ce-star2005-rhic-assessment"
+      ]
+    },
+    {
+      "id": "CE-1.31-1.39-light-hadron-masses-computed-in-lattice-qcd-from-three-inputs",
+      "kind": "review-finding",
+      "statement": "The Budapest-Marseille-Wuppertal Collaboration computed the light-hadron spectrum in lattice QCD with two light and one strange dynamical quark flavours, for which only three input parameters are required: the light and strange quark masses and the coupling. After extrapolation to the physical pion mass and to the continuum, the isospin-averaged nucleon mass is 0.936 +/- 0.025 +/- 0.022 GeV with the scale set by the Xi and 0.953 +/- 0.029 +/- 0.019 GeV with the scale set by the Omega, against 0.939 GeV measured. The source describes the lattice as the systematic approach to the nonperturbative regime of QCD, in which the coupling is large, and attributes about 95 percent of the nucleon mass to the energy of the confined quarks and gluons. This is evidence for Nonperturbative Gauge-Field Organization → Hadron Masses via Strong-Interaction Dynamics in the arising role: the hadron masses are obtained when the strongly coupled gauge-field dynamics are evaluated, with the quark masses and the coupling as the only inputs.",
+      "scope": "Cause 1.31 > 1.39 (arising): a numerical evaluation of QCD on finite lattices with pion masses down to 190 MeV, extrapolated to the physical point; it shows hadron masses following from the nonperturbative dynamics with three inputs, not a preparation in which that organization is absent, and it does not separate the quark and gluon contributions to the mass.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "durr2008",
+          "locator": "Author report 0906.3599v1, pages 1-6: two-plus-one-flavor QCD, three physical inputs, ensembles, extrapolation and spectrum interpretation",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "durr2008",
+          "locator": "Author report 0906.3599v1, pages 7-8, Table 1 and Figure 3: input masses, predicted spectrum, isospin averages, uncertainties and resonance-width bands",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A calculation, not a measurement: the dependence is shown within lattice QCD and its extrapolations.",
+        "The attribution of about 95 percent of the nucleon mass to confined energy is the source's introductory statement, not a result of its analysis.",
+        "The calculation is isospin symmetric and without electromagnetism, so it does not distinguish the proton from the neutron."
+      ],
+      "contextIds": [
+        "durr2008"
+      ]
+    },
+    {
+      "id": "CE-1.14-1.39-light-quark-mass-difference-shifts-the-neutron-proton-splitting",
+      "kind": "review-finding",
+      "statement": "The Budapest-Marseille-Wuppertal Collaboration computed isospin mass splittings in lattice QCD with electromagnetism and four quark flavours: the neutron-proton mass difference is 1.51 +/- 0.16 +/- 0.23 MeV, and in the convention of the source it separates into 2.52 +/- 0.17 +/- 0.24 MeV from the difference of the down and up quark masses and -1.00 +/- 0.07 +/- 0.14 MeV from electromagnetism. This is evidence for Elementary Particle Masses via Higgs Coupling → Hadron Masses via Strong-Interaction Dynamics in the modulation role: the difference of the light quark masses shifts hadron masses by a few MeV and, being larger than the electromagnetic part of opposite sign, leaves the neutron heavier than the proton.",
+      "scope": "Cause 1.14 > 1.39 (modulation): lattice QCD with electromagnetism, extrapolated to the physical point; it shows the neutron-proton splitting divided into a quark-mass part and an electromagnetic part in one convention, not hadron masses formed without quark masses.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "borsanyi2015",
+          "locator": "Author report 1406.4088v2, pages 4 and 9-11, Figures 2-3 and Table 1: total mass splittings, convention-dependent components and experiment-calibrated ratio",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The separation into a quark-mass part and an electromagnetic part requires a convention, which the source fixes.",
+        "A calculation, not a measurement.",
+        "The source does not address where the quark masses come from; their origin in the Higgs coupling is the content of the parent arising."
+      ],
+      "contextIds": [
+        "borsanyi2015"
+      ]
+    },
+    {
+      "id": "CE-1.40-2.0-primordial-deuterium-set-by-the-baryon-to-photon-ratio",
+      "kind": "review-finding",
+      "statement": "Cooke, Pettini and Steidel determined the primordial deuterium abundance from seven quasar absorption systems, 10^5 (D/H)_P = 2.527 +/- 0.030, and, through standard nucleosynthesis calculations in which the deuterium yield depends on the baryon-to-photon ratio, deduced 10^10 eta = 5.931 +/- 0.051 and 100 Omega_B h^2 = 2.166 +/- 0.015 +/- 0.011, or 2.235 +/- 0.016 +/- 0.033 with an empirical d(p,gamma)3He rate. Planck obtained Omega_b h^2 = 0.02236 +/- 0.00015 from the temperature and polarization spectra of the microwave background (TT,TE,EE+lowE), independently of measured light-element abundances. This is evidence for Matter-Antimatter Asymmetry → Primordial Light-Nucleus Nucleosynthesis in the modulation role: the amount of deuterium left by nucleosynthesis is set by the number of baryons per photon, and the value it requires agrees to within a few percent with the baryon density measured from the microwave background.",
+      "scope": "Cause 1.40 > 2.0 (modulation): the deuterium abundance of seven high-redshift absorbers read through a nucleosynthesis calculation, and the baryon density from the microwave background; it shows the nucleosynthesis yield fixed by the baryon-to-photon ratio, not that this baryon number is an excess of matter over antimatter, which neither study measures, and not the origin of the excess.",
+      "status": "literature-synthesis",
+      "citations": [
+        {
+          "sourceId": "cooke2018-deuterium",
+          "locator": "Author v3, pages 12-14, Sections 4.1-4.3 and 5.1-5.2, Table 3 and Equations 8-14: seven-system pooling, intrinsic scatter and rate-dependent baryon inference",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "planck2018-cosmological-parameters",
+          "locator": "Author v4 page 16, Table 2, TT,TE,EE+lowE column and caption: 68 percent base-parameter intervals and adopted BBN/reionization assumptions",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The conversion from the deuterium abundance to the baryon-to-photon ratio depends on the d(p,gamma)3He rate; the source gives one value for a theoretical rate and one for an empirical rate.",
+        "With the theoretical rate the source reports a difference of two standard deviations from the Planck 2015 baryon density, 100 Omega_B h^2 = 2.226 +/- 0.023.",
+        "Neither study tests for antimatter; that the baryons are an excess of matter rests on other observations not recorded here."
+      ],
+      "contextIds": [
+        "cooke2018-pooling",
+        "planck2018-primordial-inference"
+      ]
+    },
+    {
+      "id": "M-phys-aoki2006-simulation-context",
+      "kind": "method",
+      "statement": "Simulate QCD with degenerate light quarks and a strange quark using a Symanzik-improved gauge action and stout-link improved staggered fermions with two smearing levels and the exact rational hybrid Monte Carlo algorithm. Fix the bare parameters along a line of constant physics defined by m_K/m_pi=3.689 and f_K/m_pi=1.185, so that the quark masses are physical. At finite temperature use temporal extents Nt=4, 6, 8 and 10 with aspect ratios Ns/Nt=3, 4 and 5 (also 6 at Nt=4), twelve lattice volumes from 4 x 12^3 to 10 x 48^3. Subtract the zero-temperature susceptibility, obtained on lattices from 24 x 12^3 to 56 x 28^3 at pion masses of about 235 to 405 MeV with chiral perturbation theory. Form m^2 Delta chi, the renormalized difference of the light-quark chiral susceptibility, and extrapolate T^4/(m^2 Delta chi) at its peak to zero lattice spacing at the fixed physical volumes V T_c^3 = 3^3, 4^3 and 5^3.",
+      "scope": "Publication-reported finite-size scaling of the chiral susceptibility in one staggered-quark lattice calculation at physical quark masses and zero chemical potential.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, pages 1-2: cosmological setting, zero chemical potential, the two requirements of physical quark masses and a continuum limit, and the finite-size scaling criterion for the chiral susceptibility",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, page 3, Methods, and page 7, Figure 4: action, algorithm, line of constant physics, lattice sizes, zero-temperature subtraction and renormalization of the susceptibility",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Staggered quarks with the fourth-root treatment of the fermion determinant; the source notes that the validity of this treatment is under discussion.",
+        "The conclusion is a finite-size scaling statement from three physical volumes with aspect ratios 3 to 5 and four lattice spacings; the Nt=4 points lie off the a^2 scaling, and three volumes were reached by interpolation or extrapolation in volume.",
+        "A calculation, not an observation of the cosmological transition: the source itself expects that observational evidence of a crossover will be difficult to find. Configurations, fits and extrapolations are not reproduced here."
+      ],
+      "contextIds": [
+        "aoki2006-susceptibility"
+      ]
+    },
+    {
+      "id": "M-phys-hotqcd2019-simulation-context",
+      "kind": "method",
+      "statement": "Simulate QCD with two degenerate light quarks and a strange quark, m_u=m_d=m_s/27, using highly improved staggered quarks (HISQ) and the tree-level improved Symanzik gauge action along the collaboration's line of constant physics, which gives the physical kaon mass and a pion mass of 138 MeV in the continuum limit. Use lattices of temporal extent Nt=6, 8, 12 and 16 with spatial extent 4 Nt, with about 100, 500, 100 and 4 thousand configurations. Form the chiral order parameter Sigma, its susceptibility chi_Sigma and the disconnected susceptibility chi in units of the kaon decay constant, and their leading Taylor coefficients in the baryon chemical potential. Define Tc(0) by five criteria: the inflection of the order parameter, the maxima of the two susceptibilities, the extremum in temperature of the second Taylor coefficient of the order parameter and the zero of the second Taylor coefficient of the disconnected susceptibility. Interpolate in temperature with Pade approximants weighted by the Akaike criterion and extrapolate each criterion to the continuum linearly in 1/Nt^2.",
+      "scope": "Publication-reported pseudo-critical temperature of the chiral crossover in one HISQ lattice calculation at physical quark masses and zero chemical potentials.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, pages 2-3, Sections 2.1 and 2.3, Equations 1-3 and 7: chiral order parameter, susceptibilities and the five criteria that define the pseudo-critical temperature",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, pages 3-4, Section 3: lattice actions, line of constant physics, lattice sizes, statistics, temperature interpolation and continuum extrapolation",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A pseudo-critical temperature of a crossover is defined by a criterion; the five criteria used here differ at finite lattice spacing and agree within errors only after the continuum extrapolation.",
+        "Staggered (HISQ) quarks, a spatial extent fixed at four times the temporal extent and one line of constant physics; the temperature scale rests on the kaon decay constant as set in earlier work of the collaboration.",
+        "A calculation at zero chemical potentials, not a measured temperature; the quoted error is the quadrature sum of the statistical errors of the five continuum extrapolations. Nothing is reproduced here."
+      ],
+      "contextIds": [
+        "hotqcd2019-chiral-observables"
+      ]
+    },
+    {
+      "id": "M-phys-yang2018-simulation-context",
+      "kind": "method",
+      "statement": "Decompose the proton mass in its rest frame as M = <H_m> + <H_E>(mu) + <H_g>(mu) + <H_a>/4, the quark scalar condensate, quark energy, glue field energy and trace anomaly terms, with M = <H_m> + <H_a> from the trace of the energy-momentum tensor. Obtain the renormalized quark and glue energies from the momentum fractions, <H_E> = (3/4) <x>_q M - (3/4) <H_m> and <H_g> = (3/4) <x>_g M. Compute the proton mass and the momentum fractions with overlap valence quarks on four RBC/UKQCD ensembles with two light and one strange domain-wall sea quark (24I, 32I, 32ID and 48I), which cover three lattice spacings, three volumes and pion masses down to the physical one. Renormalize non-perturbatively and convert to the MS-bar scheme at 2 GeV. Extrapolate to the physical pion mass, zero lattice spacing and infinite volume with a partially quenched chiral fit, whose proton mass is 0.960(13) GeV. Take <H_m> from the collaboration's earlier calculation and <H_a> from the sum rule.",
+      "scope": "Publication-reported decomposition of the proton mass in one lattice calculation, in the MS-bar scheme at 2 GeV.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, pages 1-2, Introduction and Equations 1-6: decomposition of the proton mass into quark condensate, quark energy, glue field energy and trace anomaly, and the relation of the energies to momentum fractions",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, page 2, Numerical setup, caption of Table I, caption of Figure 1 and Equation 7: four ensembles, overlap valence quarks and the fit of the proton mass to the physical point",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The quark energy and the glue field energy separately depend on the renormalization scheme and scale; the values hold in the MS-bar scheme at 2 GeV. Only their sum, the condensate term and the anomaly term are scheme independent.",
+        "The quark scalar condensate term, 9(2)(1) percent, is taken from an earlier calculation of the same collaboration, and the anomaly term is obtained from the sum rule, not computed directly.",
+        "Overlap valence quarks on domain-wall sea-quark ensembles of one collaboration with a partially quenched global fit, whose proton mass is 0.960(13) GeV. A calculation, not a measurement, and nothing is reproduced here."
+      ],
+      "contextIds": [
+        "yang2018-decomposition"
+      ]
+    },
+    {
+      "id": "M-phys-bess2012-search-context",
+      "kind": "method",
+      "statement": "Fly the BESS-Polar superconducting magnetic-rigidity spectrometer on long-duration balloons over Antarctica: BESS-Polar I in December 2004, observing for 8.5 days at an average altitude of 38.5 km, and BESS-Polar II in 2007-2008, observing for 24.5 days. Measure rigidity in a 0.8 T solenoid with drift chambers, with a resolution of 0.4 percent at 1 GV, and velocity and energy loss with time-of-flight scintillators. Keep events with a single good track and one hit in each of the upper and lower time-of-flight layers, with selections that do not depend on the sign of the charge. Identify helium and antihelium by absolute charge from energy loss and by mass from rigidity and velocity, with band cuts in 1/beta and dE/dx; the sign of the rigidity separates the two.",
+      "scope": "Publication-reported null search for antihelium in the cosmic radiation by the BESS-Polar flights, with its rigidity ranges and spectrum assumptions.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 1-2, The BESS-Polar spectrometer and Flight conditions: detectors, field, resolution, trigger and the two flights",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 2-3, Data analysis and Results, Equation 1 and captions of Figures 2-3: single-track selection, identification of nuclei of charge magnitude two, rigidity ranges and the absence of antihelium candidates",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "BESS-Polar I kept 66 percent of its geometric acceptance after several photomultipliers were turned off. The two flights are separate exposures, and earlier BESS flights enter only through their published results."
+      ],
+      "contextIds": [
+        "bess2012-polar-search"
+      ]
+    },
+    {
+      "id": "C-phys-aoki2006-analytic-crossover",
+      "kind": "review-finding",
+      "statement": "At Nt=4 and Nt=6 the light-quark susceptibility peaks of the three volumes coincide, although the largest volume is eight times the smallest. The continuum-extrapolated T^4/(m^2 Delta chi) shows no phase-transition-like volume dependence while the volume changes by a factor of five; its infinite-volume extrapolation is 22(2), 11 standard deviations from the zero expected for a true phase transition. Fits of the asymptotic behaviour expected for a first-order and for an O(4) second-order transition give chance probabilities of 10^-19 and 7 x 10^-13. The source concludes that the QCD transition at physical quark masses and zero chemical potential is an analytic crossover.",
+      "scope": "Publication-reported finite-size scaling of the chiral susceptibility in one staggered-quark lattice calculation at physical quark masses and zero chemical potential.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, pages 2-3 and 6-7, Figures 1-3: susceptibility peaks at Nt=4 and 6, continuum extrapolations at three physical volumes and the volume dependence of T^4/(m^2 Delta chi)",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, pages 1-2: cosmological setting, zero chemical potential, the two requirements of physical quark masses and a continuum limit, and the finite-size scaling criterion for the chiral susceptibility",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Staggered quarks with the fourth-root treatment of the fermion determinant; the source notes that the validity of this treatment is under discussion.",
+        "The conclusion is a finite-size scaling statement from three physical volumes with aspect ratios 3 to 5 and four lattice spacings; the Nt=4 points lie off the a^2 scaling, and three volumes were reached by interpolation or extrapolation in volume.",
+        "Zero chemical potential only. The source applies the result to the early universe and calls its relevance for heavy-ion collisions most probable; it reports no transition temperature here.",
+        "A calculation, not an observation of the cosmological transition: the source itself expects that observational evidence of a crossover will be difficult to find. Configurations, fits and extrapolations are not reproduced here."
+      ],
+      "contextIds": [
+        "aoki2006-susceptibility"
+      ]
+    },
+    {
+      "id": "M-phys-aoki2006-analytic-crossover",
+      "kind": "method",
+      "statement": "The physical-mass staggered ensembles, the zero-temperature subtraction and the continuum extrapolation at fixed physical volumes define the susceptibility peaks whose volume dependence is compared with the scaling expected for a first-order transition, a second-order transition and no transition.",
+      "scope": "Publication-reported finite-size scaling of the chiral susceptibility in one staggered-quark lattice calculation at physical quark masses and zero chemical potential.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, pages 1-2: cosmological setting, zero chemical potential, the two requirements of physical quark masses and a continuum limit, and the finite-size scaling criterion for the chiral susceptibility",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, pages 2-3 and 6-7, Figures 1-3: susceptibility peaks at Nt=4 and 6, continuum extrapolations at three physical volumes and the volume dependence of T^4/(m^2 Delta chi)",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, page 3, Methods, and page 7, Figure 4: action, algorithm, line of constant physics, lattice sizes, zero-temperature subtraction and renormalization of the susceptibility",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Staggered quarks with the fourth-root treatment of the fermion determinant; the source notes that the validity of this treatment is under discussion.",
+        "The conclusion is a finite-size scaling statement from three physical volumes with aspect ratios 3 to 5 and four lattice spacings; the Nt=4 points lie off the a^2 scaling, and three volumes were reached by interpolation or extrapolation in volume.",
+        "A calculation, not an observation of the cosmological transition: the source itself expects that observational evidence of a crossover will be difficult to find. Configurations, fits and extrapolations are not reproduced here."
+      ],
+      "contextIds": [
+        "aoki2006-susceptibility"
+      ]
+    },
+    {
+      "id": "C-phys-hotqcd2019-crossover-temperature",
+      "kind": "review-finding",
+      "statement": "On the coarser lattices the five criteria give different values of Tc(0); the differences shrink as the lattice spacing decreases, and the five continuum-extrapolated values agree within errors. Their unweighted average, with the statistical errors of the five extrapolations added in quadrature, is Tc(0) = (156.5 +/- 1.5) MeV for the chiral crossover at zero chemical potentials. The source describes this temperature as marking the epoch at which massive hadrons were born in the early universe.",
+      "scope": "Publication-reported pseudo-critical temperature of the chiral crossover in one HISQ lattice calculation at physical quark masses and zero chemical potentials.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, page 4, Section 4.1 and caption of Figure 2: continuum extrapolation of the five criteria and the result Tc(0) = (156.5 +/- 1.5) MeV",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, page 1, abstract and Section 1: aim, quark content, the quoted crossover temperature and its cosmological reading",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A pseudo-critical temperature of a crossover is defined by a criterion; the five criteria used here differ at finite lattice spacing and agree within errors only after the continuum extrapolation.",
+        "On the finest lattice, Nt=16, only three of the five criteria were evaluated, with about 4 thousand configurations against 100 to 500 thousand on the coarser lattices.",
+        "Staggered (HISQ) quarks, a spatial extent fixed at four times the temporal extent and one line of constant physics; the temperature scale rests on the kaon decay constant as set in earlier work of the collaboration.",
+        "A calculation at zero chemical potentials, not a measured temperature; the quoted error is the quadrature sum of the statistical errors of the five continuum extrapolations. Nothing is reproduced here.",
+        "The statement that this temperature marks the epoch at which massive hadrons were born is the source's introductory framing, not a result of the calculation."
+      ],
+      "contextIds": [
+        "hotqcd2019-chiral-observables"
+      ]
+    },
+    {
+      "id": "M-phys-hotqcd2019-crossover-temperature",
+      "kind": "method",
+      "statement": "The HISQ ensembles at four lattice spacings, the five criteria on chiral observables and their separate continuum extrapolations define the averaged pseudo-critical temperature; the source takes the crossover nature of the transition at physical quark masses as established by earlier work.",
+      "scope": "Publication-reported pseudo-critical temperature of the chiral crossover in one HISQ lattice calculation at physical quark masses and zero chemical potentials.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, pages 2-3, Sections 2.1 and 2.3, Equations 1-3 and 7: chiral order parameter, susceptibilities and the five criteria that define the pseudo-critical temperature",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, pages 3-4, Section 3: lattice actions, line of constant physics, lattice sizes, statistics, temperature interpolation and continuum extrapolation",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, page 4, Section 4.1 and caption of Figure 2: continuum extrapolation of the five criteria and the result Tc(0) = (156.5 +/- 1.5) MeV",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A pseudo-critical temperature of a crossover is defined by a criterion; the five criteria used here differ at finite lattice spacing and agree within errors only after the continuum extrapolation.",
+        "Staggered (HISQ) quarks, a spatial extent fixed at four times the temporal extent and one line of constant physics; the temperature scale rests on the kaon decay constant as set in earlier work of the collaboration.",
+        "A calculation at zero chemical potentials, not a measured temperature; the quoted error is the quadrature sum of the statistical errors of the five continuum extrapolations. Nothing is reproduced here."
+      ],
+      "contextIds": [
+        "hotqcd2019-chiral-observables"
+      ]
+    },
+    {
+      "id": "C-phys-yang2018-mass-decomposition",
+      "kind": "review-finding",
+      "statement": "At the physical point the quark energy and the glue field energy contribute 32(4)(4) percent and 36(5)(4) percent of the proton mass in the MS-bar scheme at 2 GeV. With the quark scalar condensate contribution of 9(2)(1) percent, a quarter of the trace anomaly contributes 23(1)(1) percent, for two light and one strange flavour. The source reports that the quark energy, glue energy and anomaly contributions are fairly insensitive to the pion mass up to 400 MeV, while the main quark-mass dependence comes from the condensate term.",
+      "scope": "Publication-reported decomposition of the proton mass in one lattice calculation, in the MS-bar scheme at 2 GeV.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, pages 4-5, Final proton mass decomposition and summary: the four contributions at the physical point in the MS-bar scheme at 2 GeV",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, page 1, abstract: quoted percentages of the four contributions",
+          "role": "limits",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The quark energy and the glue field energy separately depend on the renormalization scheme and scale; the values hold in the MS-bar scheme at 2 GeV. Only their sum, the condensate term and the anomaly term are scheme independent.",
+        "The quark scalar condensate term, 9(2)(1) percent, is taken from an earlier calculation of the same collaboration, and the anomaly term is obtained from the sum rule, not computed directly.",
+        "The abstract of the author version read here prints 33(4)(4) and 37(5)(4) percent for the quark and glue energies, the body 32(4)(4) and 36(5)(4) percent; the body values are recorded.",
+        "Overlap valence quarks on domain-wall sea-quark ensembles of one collaboration with a partially quenched global fit, whose proton mass is 0.960(13) GeV. A calculation, not a measurement, and nothing is reproduced here."
+      ],
+      "contextIds": [
+        "yang2018-decomposition"
+      ]
+    },
+    {
+      "id": "M-phys-yang2018-mass-decomposition",
+      "kind": "method",
+      "statement": "The stated decomposition, the momentum-fraction relations, the four ensembles with their global fit and the non-perturbative renormalization define the four percentages; the condensate term and the sum rule are inputs.",
+      "scope": "Publication-reported decomposition of the proton mass in one lattice calculation, in the MS-bar scheme at 2 GeV.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, pages 1-2, Introduction and Equations 1-6: decomposition of the proton mass into quark condensate, quark energy, glue field energy and trace anomaly, and the relation of the energies to momentum fractions",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, page 2, Numerical setup, caption of Table I, caption of Figure 1 and Equation 7: four ensembles, overlap valence quarks and the fit of the proton mass to the physical point",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, pages 4-5, Final proton mass decomposition and summary: the four contributions at the physical point in the MS-bar scheme at 2 GeV",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The quark energy and the glue field energy separately depend on the renormalization scheme and scale; the values hold in the MS-bar scheme at 2 GeV. Only their sum, the condensate term and the anomaly term are scheme independent.",
+        "The quark scalar condensate term, 9(2)(1) percent, is taken from an earlier calculation of the same collaboration, and the anomaly term is obtained from the sum rule, not computed directly.",
+        "Overlap valence quarks on domain-wall sea-quark ensembles of one collaboration with a partially quenched global fit, whose proton mass is 0.960(13) GeV. A calculation, not a measurement, and nothing is reproduced here."
+      ],
+      "contextIds": [
+        "yang2018-decomposition"
+      ]
+    },
+    {
+      "id": "C-phys-bess2012-null-count",
+      "kind": "review-finding",
+      "statement": "No antihelium candidate was found in the rigidity range 1.0 to 20 GV among 8.4 x 10^6 nuclei of charge magnitude two identified by BESS-Polar I, or in the range 1.0 to 14 GV among 4.0 x 10^7 such nuclei identified by BESS-Polar II. The search range is bounded at low rigidity by falling efficiency and at high rigidity by the loss of charge-sign identification.",
+      "scope": "Publication-reported null search for antihelium in the cosmic radiation by the BESS-Polar flights, with its rigidity ranges and spectrum assumptions.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 2-3, Data analysis and Results, Equation 1 and captions of Figures 2-3: single-track selection, identification of nuclei of charge magnitude two, rigidity ranges and the absence of antihelium candidates",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "BESS-Polar I kept 66 percent of its geometric acceptance after several photomultipliers were turned off. The two flights are separate exposures, and earlier BESS flights enter only through their published results."
+      ],
+      "contextIds": [
+        "bess2012-polar-search"
+      ]
+    },
+    {
+      "id": "M-phys-bess2012-null-count",
+      "kind": "method",
+      "statement": "The stated flights, single-track selection and identification by charge and mass define the sample of nuclei of charge magnitude two in which antihelium is sought.",
+      "scope": "Publication-reported null search for antihelium in the cosmic radiation by the BESS-Polar flights, with its rigidity ranges and spectrum assumptions.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 1-2, The BESS-Polar spectrometer and Flight conditions: detectors, field, resolution, trigger and the two flights",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 2-3, Data analysis and Results, Equation 1 and captions of Figures 2-3: single-track selection, identification of nuclei of charge magnitude two, rigidity ranges and the absence of antihelium candidates",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "BESS-Polar I kept 66 percent of its geometric acceptance after several photomultipliers were turned off. The two flights are separate exposures, and earlier BESS flights enter only through their published results."
+      ],
+      "contextIds": [
+        "bess2012-polar-search"
+      ]
+    },
+    {
+      "id": "C-phys-bess2012-antihelium-limit",
+      "kind": "review-finding",
+      "statement": "With 3.1 as the largest number of antihelium nuclei consistent at 95 percent confidence with a null detection and no background, and assuming for antihelium the energy spectrum of helium, the upper limit on the antihelium-to-helium ratio at the top of the atmosphere is 4.4 x 10^-7 for BESS-Polar I (1.0 to 20 GV) and 9.4 x 10^-8 for BESS-Polar II (1.0 to 14 GV); summing the null results of all BESS flights gives 6.9 x 10^-8 from 1.0 to 14 GV. Applying instead the lowest antihelium efficiency in the search range gives 5.3 x 10^-7 (1.5 to 20 GV) and 1.2 x 10^-7 (1.6 to 14 GV), and 1.0 x 10^-7 from 1.6 to 14 GV for the two BESS-Polar flights combined.",
+      "scope": "Publication-reported null search for antihelium in the cosmic radiation by the BESS-Polar flights, with its rigidity ranges and spectrum assumptions.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "The limit of 6.9 x 10^-8 assumes for antihelium the energy spectrum of helium and sums the null results of all BESS flights; without a spectrum assumption the combined BESS-Polar limit is 1.0 x 10^-7 from 1.6 to 14 GV.",
+        "Survival through the atmosphere and the single-track efficiency of antihelium are taken from a GEANT3/GHEISHA simulation, not measured."
+      ],
+      "contextIds": [
+        "bess2012-polar-search"
+      ]
+    },
+    {
+      "id": "M-phys-bess2012-antihelium-limit",
+      "kind": "method",
+      "statement": "The null counts, the simulated survival and efficiency corrections and the stated confidence construction define the upper limits under each spectrum assumption.",
+      "scope": "Publication-reported null search for antihelium in the cosmic radiation by the BESS-Polar flights, with its rigidity ranges and spectrum assumptions.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 2-3, Data analysis and Results, Equation 1 and captions of Figures 2-3: single-track selection, identification of nuclei of charge magnitude two, rigidity ranges and the absence of antihelium candidates",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The limit of 6.9 x 10^-8 assumes for antihelium the energy spectrum of helium and sums the null results of all BESS flights; without a spectrum assumption the combined BESS-Polar limit is 1.0 x 10^-7 from 1.6 to 14 GV.",
+        "Survival through the atmosphere and the single-track efficiency of antihelium are taken from a GEANT3/GHEISHA simulation, not measured."
+      ],
+      "contextIds": [
+        "bess2012-polar-search"
+      ]
+    },
+    {
+      "id": "C-phys-planck2018-baryon-density",
+      "kind": "review-finding",
+      "statement": "For TT,TE,EE+lowE in the base spatially flat six-parameter LambdaCDM model, Planck reports the baryon density Omega_b h^2 = 0.02236 +/- 0.00015 as a marginalized 68 percent interval in Table 2. The value is conditional on the specified model, likelihood and priors.",
+      "scope": "Selected Planck 2018 TT,TE,EE+lowE analysis in the base spatially flat six-parameter LambdaCDM model; no separate lensing-reconstruction likelihood or external dataset.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "planck2018-cosmological-parameters",
+          "locator": "Author v4 page 16, Table 2, TT,TE,EE+lowE column and caption: 68 percent base-parameter intervals and adopted BBN/reionization assumptions",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The baryon density is a parameter of the base LambdaCDM fit to the temperature and polarization spectra; it is not a count of baryons and does not by itself show that the baryons are matter and not antimatter.",
+        "The helium fraction used in the fit is the nucleosynthesis prediction for the fitted baryon density, and the selected column uses no lensing reconstruction or external data."
+      ],
+      "contextIds": [
+        "planck2018-primordial-inference"
+      ]
+    },
+    {
+      "id": "M-phys-planck2018-baryon-density",
+      "kind": "method",
+      "statement": "The selected Planck base-model analysis samples the baryon density as one of its six parameters with a flat prior; the tabulated interval is read from the same joint column as the other base parameters.",
+      "scope": "Selected Planck 2018 TT,TE,EE+lowE analysis in the base spatially flat six-parameter LambdaCDM model; no separate lensing-reconstruction likelihood or external dataset.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "planck2018-cosmological-parameters",
+          "locator": "Author v4 pages 4-5, Sections 2.1-2.2.1: base model, priors, CAMB/CosmoMC, map response and Plik cuts",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "planck2018-cosmological-parameters",
+          "locator": "Author v4 page 16, Table 2, TT,TE,EE+lowE column and caption: 68 percent base-parameter intervals and adopted BBN/reionization assumptions",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The baryon density is a parameter of the base LambdaCDM fit to the temperature and polarization spectra; it is not a count of baryons and does not by itself show that the baryons are matter and not antimatter.",
+        "The helium fraction used in the fit is the nucleosynthesis prediction for the fitted baryon density, and the selected column uses no lensing reconstruction or external data."
+      ],
+      "contextIds": [
+        "planck2018-primordial-inference"
+      ]
+    },
+    {
+      "id": "C-phys-matter-excess-evidence-boundary",
+      "kind": "review-finding",
+      "statement": "The BESS-Polar searches found no antihelium among 8.4 x 10^6 and 4.0 x 10^7 cosmic-ray nuclei of charge magnitude two, and all BESS flights together bound the antihelium-to-helium ratio near Earth below 6.9 x 10^-8 at 95 percent confidence; the source states that the discovery of a complex antinucleus in the cosmic radiation would indicate that antimatter domains still exist. Planck gives a baryon density Omega_b h^2 = 0.02236 +/- 0.00015 in its base model. Together they delimit the observational statement of a matter excess: baryons are present at the measured density, and antinuclei have not been found in the cosmic radiation at this sensitivity. They do not exclude antimatter beyond the region that cosmic rays sample, do not measure a baryon-to-photon ratio directly and do not identify the origin of the excess.",
+      "scope": "Bounded cross-study reading of the BESS antihelium limit and the Planck baryon density, preserving their separate preparations.",
+      "status": "literature-synthesis",
+      "citations": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, page 1, abstract and Introduction: aim, antimatter domains, gamma-ray limits and the meaning of an antinucleus detection",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "planck2018-cosmological-parameters",
+          "locator": "Author v4 page 16, Table 2, TT,TE,EE+lowE column and caption: 68 percent base-parameter intervals and adopted BBN/reionization assumptions",
+          "role": "supports",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "The limit of 6.9 x 10^-8 assumes for antihelium the energy spectrum of helium and sums the null results of all BESS flights; without a spectrum assumption the combined BESS-Polar limit is 1.0 x 10^-7 from 1.6 to 14 GV.",
+        "The baryon density is a parameter of the base LambdaCDM fit to the temperature and polarization spectra; it is not a count of baryons and does not by itself show that the baryons are matter and not antimatter.",
+        "A bounded reading of two separate studies; it is not a combined fit, and neither study tests the quantity of the other."
+      ],
+      "contextIds": [
+        "bess2012-polar-search",
+        "planck2018-primordial-inference"
+      ]
+    },
+    {
+      "id": "M-phys-matter-excess-evidence-boundary",
+      "kind": "method",
+      "statement": "Read the antihelium limit and the baryon density as two separate bounds on the same question, keeping the range, model and confidence statement of each study.",
+      "scope": "Bounded cross-study reading of the BESS antihelium limit and the Planck baryon density, preserving their separate preparations.",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        },
+        {
+          "sourceId": "planck2018-cosmological-parameters",
+          "locator": "Author v4 page 16, Table 2, TT,TE,EE+lowE column and caption: 68 percent base-parameter intervals and adopted BBN/reionization assumptions",
+          "role": "method",
+          "note": "Supports this simulation, search or conditional result only."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "The baryon density is a parameter of the base LambdaCDM fit to the temperature and polarization spectra; it is not a count of baryons and does not by itself show that the baryons are matter and not antimatter.",
+        "A bounded reading of two separate studies; it is not a combined fit, and neither study tests the quantity of the other."
+      ],
+      "contextIds": [
+        "bess2012-polar-search",
+        "planck2018-primordial-inference"
+      ]
     }
   ],
   "entities": [
@@ -210246,6 +211129,286 @@
         "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
       ],
       "level": 7
+    },
+    {
+      "id": "phys:aoki2006-simulation-context",
+      "name": "Aoki 2006 finite-temperature staggered simulation",
+      "kind": "context",
+      "description": "Simulate QCD with degenerate light quarks and a strange quark using a Symanzik-improved gauge action and stout-link improved staggered fermions with two smearing levels and the exact rational hybrid Monte Carlo algorithm. Fix the bare parameters along a line of constant physics defined by m_K/m_pi=3.689 and f_K/m_pi=1.185, so that the quark masses are physical. At finite temperature use temporal extents Nt=4, 6, 8 and 10 with aspect ratios Ns/Nt=3, 4 and 5 (also 6 at Nt=4), twelve lattice volumes from 4 x 12^3 to 10 x 48^3. Subtract the zero-temperature susceptibility, obtained on lattices from 24 x 12^3 to 56 x 28^3 at pion masses of about 235 to 405 MeV with chiral perturbation theory. Form m^2 Delta chi, the renormalized difference of the light-quark chiral susceptibility, and extrapolate T^4/(m^2 Delta chi) at its peak to zero lattice spacing at the fixed physical volumes V T_c^3 = 3^3, 4^3 and 5^3.",
+      "claimIds": [
+        "M-phys-aoki2006-simulation-context"
+      ],
+      "status": "definition",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, pages 1-2: cosmological setting, zero chemical potential, the two requirements of physical quark masses and a continuum limit, and the finite-size scaling criterion for the chiral susceptibility"
+        },
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, page 3, Methods, and page 7, Figure 4: action, algorithm, line of constant physics, lattice sizes, zero-temperature subtraction and renormalization of the susceptibility"
+        }
+      ],
+      "openObligations": [
+        "Staggered quarks with the fourth-root treatment of the fermion determinant; the source notes that the validity of this treatment is under discussion.",
+        "The conclusion is a finite-size scaling statement from three physical volumes with aspect ratios 3 to 5 and four lattice spacings; the Nt=4 points lie off the a^2 scaling, and three volumes were reached by interpolation or extrapolation in volume.",
+        "A calculation, not an observation of the cosmological transition: the source itself expects that observational evidence of a crossover will be difficult to find. Configurations, fits and extrapolations are not reproduced here."
+      ]
+    },
+    {
+      "id": "phys:hotqcd2019-simulation-context",
+      "name": "HotQCD 2019 chiral-observable simulation",
+      "kind": "context",
+      "description": "Simulate QCD with two degenerate light quarks and a strange quark, m_u=m_d=m_s/27, using highly improved staggered quarks (HISQ) and the tree-level improved Symanzik gauge action along the collaboration's line of constant physics, which gives the physical kaon mass and a pion mass of 138 MeV in the continuum limit. Use lattices of temporal extent Nt=6, 8, 12 and 16 with spatial extent 4 Nt, with about 100, 500, 100 and 4 thousand configurations. Form the chiral order parameter Sigma, its susceptibility chi_Sigma and the disconnected susceptibility chi in units of the kaon decay constant, and their leading Taylor coefficients in the baryon chemical potential. Define Tc(0) by five criteria: the inflection of the order parameter, the maxima of the two susceptibilities, the extremum in temperature of the second Taylor coefficient of the order parameter and the zero of the second Taylor coefficient of the disconnected susceptibility. Interpolate in temperature with Pade approximants weighted by the Akaike criterion and extrapolate each criterion to the continuum linearly in 1/Nt^2.",
+      "claimIds": [
+        "M-phys-hotqcd2019-simulation-context"
+      ],
+      "status": "definition",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, pages 2-3, Sections 2.1 and 2.3, Equations 1-3 and 7: chiral order parameter, susceptibilities and the five criteria that define the pseudo-critical temperature"
+        },
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, pages 3-4, Section 3: lattice actions, line of constant physics, lattice sizes, statistics, temperature interpolation and continuum extrapolation"
+        }
+      ],
+      "openObligations": [
+        "A pseudo-critical temperature of a crossover is defined by a criterion; the five criteria used here differ at finite lattice spacing and agree within errors only after the continuum extrapolation.",
+        "Staggered (HISQ) quarks, a spatial extent fixed at four times the temporal extent and one line of constant physics; the temperature scale rests on the kaon decay constant as set in earlier work of the collaboration.",
+        "A calculation at zero chemical potentials, not a measured temperature; the quoted error is the quadrature sum of the statistical errors of the five continuum extrapolations. Nothing is reproduced here."
+      ]
+    },
+    {
+      "id": "phys:yang2018-simulation-context",
+      "name": "Yang 2018 energy-momentum decomposition setup",
+      "kind": "context",
+      "description": "Decompose the proton mass in its rest frame as M = <H_m> + <H_E>(mu) + <H_g>(mu) + <H_a>/4, the quark scalar condensate, quark energy, glue field energy and trace anomaly terms, with M = <H_m> + <H_a> from the trace of the energy-momentum tensor. Obtain the renormalized quark and glue energies from the momentum fractions, <H_E> = (3/4) <x>_q M - (3/4) <H_m> and <H_g> = (3/4) <x>_g M. Compute the proton mass and the momentum fractions with overlap valence quarks on four RBC/UKQCD ensembles with two light and one strange domain-wall sea quark (24I, 32I, 32ID and 48I), which cover three lattice spacings, three volumes and pion masses down to the physical one. Renormalize non-perturbatively and convert to the MS-bar scheme at 2 GeV. Extrapolate to the physical pion mass, zero lattice spacing and infinite volume with a partially quenched chiral fit, whose proton mass is 0.960(13) GeV. Take <H_m> from the collaboration's earlier calculation and <H_a> from the sum rule.",
+      "claimIds": [
+        "M-phys-yang2018-simulation-context"
+      ],
+      "status": "definition",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, pages 1-2, Introduction and Equations 1-6: decomposition of the proton mass into quark condensate, quark energy, glue field energy and trace anomaly, and the relation of the energies to momentum fractions"
+        },
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, page 2, Numerical setup, caption of Table I, caption of Figure 1 and Equation 7: four ensembles, overlap valence quarks and the fit of the proton mass to the physical point"
+        }
+      ],
+      "openObligations": [
+        "The quark energy and the glue field energy separately depend on the renormalization scheme and scale; the values hold in the MS-bar scheme at 2 GeV. Only their sum, the condensate term and the anomaly term are scheme independent.",
+        "The quark scalar condensate term, 9(2)(1) percent, is taken from an earlier calculation of the same collaboration, and the anomaly term is obtained from the sum rule, not computed directly.",
+        "Overlap valence quarks on domain-wall sea-quark ensembles of one collaboration with a partially quenched global fit, whose proton mass is 0.960(13) GeV. A calculation, not a measurement, and nothing is reproduced here."
+      ]
+    },
+    {
+      "id": "phys:bess2012-search-context",
+      "name": "BESS-Polar flights and antihelium selection",
+      "kind": "context",
+      "description": "Fly the BESS-Polar superconducting magnetic-rigidity spectrometer on long-duration balloons over Antarctica: BESS-Polar I in December 2004, observing for 8.5 days at an average altitude of 38.5 km, and BESS-Polar II in 2007-2008, observing for 24.5 days. Measure rigidity in a 0.8 T solenoid with drift chambers, with a resolution of 0.4 percent at 1 GV, and velocity and energy loss with time-of-flight scintillators. Keep events with a single good track and one hit in each of the upper and lower time-of-flight layers, with selections that do not depend on the sign of the charge. Identify helium and antihelium by absolute charge from energy loss and by mass from rigidity and velocity, with band cuts in 1/beta and dE/dx; the sign of the rigidity separates the two.",
+      "claimIds": [
+        "M-phys-bess2012-search-context"
+      ],
+      "status": "definition",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 1-2, The BESS-Polar spectrometer and Flight conditions: detectors, field, resolution, trigger and the two flights"
+        },
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 2-3, Data analysis and Results, Equation 1 and captions of Figures 2-3: single-track selection, identification of nuclei of charge magnitude two, rigidity ranges and the absence of antihelium candidates"
+        }
+      ],
+      "openObligations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "BESS-Polar I kept 66 percent of its geometric acceptance after several photomultipliers were turned off. The two flights are separate exposures, and earlier BESS flights enter only through their published results."
+      ]
+    },
+    {
+      "id": "phys:aoki2006-analytic-crossover",
+      "name": "Aoki 2006 volume-independent susceptibility peak",
+      "kind": "scoped-process",
+      "description": "At Nt=4 and Nt=6 the light-quark susceptibility peaks of the three volumes coincide, although the largest volume is eight times the smallest. The continuum-extrapolated T^4/(m^2 Delta chi) shows no phase-transition-like volume dependence while the volume changes by a factor of five; its infinite-volume extrapolation is 22(2), 11 standard deviations from the zero expected for a true phase transition. Fits of the asymptotic behaviour expected for a first-order and for an O(4) second-order transition give chance probabilities of 10^-19 and 7 x 10^-13. The source concludes that the QCD transition at physical quark masses and zero chemical potential is an analytic crossover.",
+      "claimIds": [
+        "C-phys-aoki2006-analytic-crossover"
+      ],
+      "status": "evidence-scoped",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, pages 2-3 and 6-7, Figures 1-3: susceptibility peaks at Nt=4 and 6, continuum extrapolations at three physical volumes and the volume dependence of T^4/(m^2 Delta chi)"
+        },
+        {
+          "sourceId": "aoki2006-qcd-transition",
+          "locator": "Author report hep-lat/0611014v1, pages 1-2: cosmological setting, zero chemical potential, the two requirements of physical quark masses and a continuum limit, and the finite-size scaling criterion for the chiral susceptibility"
+        }
+      ],
+      "openObligations": [
+        "Staggered quarks with the fourth-root treatment of the fermion determinant; the source notes that the validity of this treatment is under discussion.",
+        "The conclusion is a finite-size scaling statement from three physical volumes with aspect ratios 3 to 5 and four lattice spacings; the Nt=4 points lie off the a^2 scaling, and three volumes were reached by interpolation or extrapolation in volume.",
+        "Zero chemical potential only. The source applies the result to the early universe and calls its relevance for heavy-ion collisions most probable; it reports no transition temperature here.",
+        "A calculation, not an observation of the cosmological transition: the source itself expects that observational evidence of a crossover will be difficult to find. Configurations, fits and extrapolations are not reproduced here."
+      ]
+    },
+    {
+      "id": "phys:hotqcd2019-crossover-temperature",
+      "name": "HotQCD 2019 chiral crossover temperature",
+      "kind": "scoped-process",
+      "description": "On the coarser lattices the five criteria give different values of Tc(0); the differences shrink as the lattice spacing decreases, and the five continuum-extrapolated values agree within errors. Their unweighted average, with the statistical errors of the five extrapolations added in quadrature, is Tc(0) = (156.5 +/- 1.5) MeV for the chiral crossover at zero chemical potentials. The source describes this temperature as marking the epoch at which massive hadrons were born in the early universe.",
+      "claimIds": [
+        "C-phys-hotqcd2019-crossover-temperature"
+      ],
+      "status": "evidence-scoped",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, page 4, Section 4.1 and caption of Figure 2: continuum extrapolation of the five criteria and the result Tc(0) = (156.5 +/- 1.5) MeV"
+        },
+        {
+          "sourceId": "hotqcd2019-chiral-crossover",
+          "locator": "Author version 1812.08235v2, page 1, abstract and Section 1: aim, quark content, the quoted crossover temperature and its cosmological reading"
+        }
+      ],
+      "openObligations": [
+        "A pseudo-critical temperature of a crossover is defined by a criterion; the five criteria used here differ at finite lattice spacing and agree within errors only after the continuum extrapolation.",
+        "On the finest lattice, Nt=16, only three of the five criteria were evaluated, with about 4 thousand configurations against 100 to 500 thousand on the coarser lattices.",
+        "Staggered (HISQ) quarks, a spatial extent fixed at four times the temporal extent and one line of constant physics; the temperature scale rests on the kaon decay constant as set in earlier work of the collaboration.",
+        "A calculation at zero chemical potentials, not a measured temperature; the quoted error is the quadrature sum of the statistical errors of the five continuum extrapolations. Nothing is reproduced here.",
+        "The statement that this temperature marks the epoch at which massive hadrons were born is the source's introductory framing, not a result of the calculation."
+      ]
+    },
+    {
+      "id": "phys:yang2018-mass-decomposition",
+      "name": "Yang 2018 proton mass decomposition",
+      "kind": "scoped-process",
+      "description": "At the physical point the quark energy and the glue field energy contribute 32(4)(4) percent and 36(5)(4) percent of the proton mass in the MS-bar scheme at 2 GeV. With the quark scalar condensate contribution of 9(2)(1) percent, a quarter of the trace anomaly contributes 23(1)(1) percent, for two light and one strange flavour. The source reports that the quark energy, glue energy and anomaly contributions are fairly insensitive to the pion mass up to 400 MeV, while the main quark-mass dependence comes from the condensate term.",
+      "claimIds": [
+        "C-phys-yang2018-mass-decomposition"
+      ],
+      "status": "evidence-scoped",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, pages 4-5, Final proton mass decomposition and summary: the four contributions at the physical point in the MS-bar scheme at 2 GeV"
+        },
+        {
+          "sourceId": "yang2018-proton-mass",
+          "locator": "Author version 1808.08677v2, page 1, abstract: quoted percentages of the four contributions"
+        }
+      ],
+      "openObligations": [
+        "The quark energy and the glue field energy separately depend on the renormalization scheme and scale; the values hold in the MS-bar scheme at 2 GeV. Only their sum, the condensate term and the anomaly term are scheme independent.",
+        "The quark scalar condensate term, 9(2)(1) percent, is taken from an earlier calculation of the same collaboration, and the anomaly term is obtained from the sum rule, not computed directly.",
+        "The abstract of the author version read here prints 33(4)(4) and 37(5)(4) percent for the quark and glue energies, the body 32(4)(4) and 36(5)(4) percent; the body values are recorded.",
+        "Overlap valence quarks on domain-wall sea-quark ensembles of one collaboration with a partially quenched global fit, whose proton mass is 0.960(13) GeV. A calculation, not a measurement, and nothing is reproduced here."
+      ]
+    },
+    {
+      "id": "phys:bess2012-null-count",
+      "name": "BESS-Polar absence of antihelium candidates",
+      "kind": "scoped-process",
+      "description": "No antihelium candidate was found in the rigidity range 1.0 to 20 GV among 8.4 x 10^6 nuclei of charge magnitude two identified by BESS-Polar I, or in the range 1.0 to 14 GV among 4.0 x 10^7 such nuclei identified by BESS-Polar II. The search range is bounded at low rigidity by falling efficiency and at high rigidity by the loss of charge-sign identification.",
+      "claimIds": [
+        "C-phys-bess2012-null-count"
+      ],
+      "status": "evidence-scoped",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 2-3, Data analysis and Results, Equation 1 and captions of Figures 2-3: single-track selection, identification of nuclei of charge magnitude two, rigidity ranges and the absence of antihelium candidates"
+        }
+      ],
+      "openObligations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "BESS-Polar I kept 66 percent of its geometric acceptance after several photomultipliers were turned off. The two flights are separate exposures, and earlier BESS flights enter only through their published results."
+      ]
+    },
+    {
+      "id": "phys:bess2012-antihelium-limit",
+      "name": "BESS antihelium-to-helium upper limits",
+      "kind": "scoped-process",
+      "description": "With 3.1 as the largest number of antihelium nuclei consistent at 95 percent confidence with a null detection and no background, and assuming for antihelium the energy spectrum of helium, the upper limit on the antihelium-to-helium ratio at the top of the atmosphere is 4.4 x 10^-7 for BESS-Polar I (1.0 to 20 GV) and 9.4 x 10^-8 for BESS-Polar II (1.0 to 14 GV); summing the null results of all BESS flights gives 6.9 x 10^-8 from 1.0 to 14 GV. Applying instead the lowest antihelium efficiency in the search range gives 5.3 x 10^-7 (1.5 to 20 GV) and 1.2 x 10^-7 (1.6 to 14 GV), and 1.0 x 10^-7 from 1.6 to 14 GV for the two BESS-Polar flights combined.",
+      "claimIds": [
+        "C-phys-bess2012-antihelium-limit"
+      ],
+      "status": "evidence-scoped",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits"
+        }
+      ],
+      "openObligations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "The limit of 6.9 x 10^-8 assumes for antihelium the energy spectrum of helium and sums the null results of all BESS flights; without a spectrum assumption the combined BESS-Polar limit is 1.0 x 10^-7 from 1.6 to 14 GV.",
+        "Survival through the atmosphere and the single-track efficiency of antihelium are taken from a GEANT3/GHEISHA simulation, not measured."
+      ]
+    },
+    {
+      "id": "phys:planck2018-baryon-density",
+      "name": "Planck conditional baryon density",
+      "kind": "scoped-process",
+      "description": "For TT,TE,EE+lowE in the base spatially flat six-parameter LambdaCDM model, Planck reports the baryon density Omega_b h^2 = 0.02236 +/- 0.00015 as a marginalized 68 percent interval in Table 2. The value is conditional on the specified model, likelihood and priors.",
+      "claimIds": [
+        "C-phys-planck2018-baryon-density"
+      ],
+      "status": "evidence-scoped",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "planck2018-cosmological-parameters",
+          "locator": "Author v4 page 16, Table 2, TT,TE,EE+lowE column and caption: 68 percent base-parameter intervals and adopted BBN/reionization assumptions"
+        }
+      ],
+      "openObligations": [
+        "The baryon density is a parameter of the base LambdaCDM fit to the temperature and polarization spectra; it is not a count of baryons and does not by itself show that the baryons are matter and not antimatter.",
+        "The helium fraction used in the fit is the nucleosynthesis prediction for the fitted baryon density, and the selected column uses no lensing reconstruction or external data."
+      ]
+    },
+    {
+      "id": "phys:matter-excess-evidence-boundary",
+      "name": "Matter excess: antihelium limit and baryon density",
+      "kind": "scoped-process",
+      "description": "The BESS-Polar searches found no antihelium among 8.4 x 10^6 and 4.0 x 10^7 cosmic-ray nuclei of charge magnitude two, and all BESS flights together bound the antihelium-to-helium ratio near Earth below 6.9 x 10^-8 at 95 percent confidence; the source states that the discovery of a complex antinucleus in the cosmic radiation would indicate that antimatter domains still exist. Planck gives a baryon density Omega_b h^2 = 0.02236 +/- 0.00015 in its base model. Together they delimit the observational statement of a matter excess: baryons are present at the measured density, and antinuclei have not been found in the cosmic radiation at this sensitivity. They do not exclude antimatter beyond the region that cosmic rays sample, do not measure a baryon-to-photon ratio directly and do not identify the origin of the excess.",
+      "claimIds": [
+        "C-phys-matter-excess-evidence-boundary"
+      ],
+      "status": "evidence-scoped",
+      "level": 1,
+      "sourceCoordinates": [
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits"
+        },
+        {
+          "sourceId": "bess2012-antihelium",
+          "locator": "Author version 1201.2967v1, page 1, abstract and Introduction: aim, antimatter domains, gamma-ray limits and the meaning of an antinucleus detection"
+        },
+        {
+          "sourceId": "planck2018-cosmological-parameters",
+          "locator": "Author v4 page 16, Table 2, TT,TE,EE+lowE column and caption: 68 percent base-parameter intervals and adopted BBN/reionization assumptions"
+        }
+      ],
+      "openObligations": [
+        "A null search in a stated rigidity range near Earth: 1.0 to 20 GV for BESS-Polar I and 1.0 to 14 GV for BESS-Polar II. The limits bound antihelium among the cosmic-ray helium that reaches the instrument, not antimatter in distant regions of the universe.",
+        "The limit of 6.9 x 10^-8 assumes for antihelium the energy spectrum of helium and sums the null results of all BESS flights; without a spectrum assumption the combined BESS-Polar limit is 1.0 x 10^-7 from 1.6 to 14 GV.",
+        "The baryon density is a parameter of the base LambdaCDM fit to the temperature and polarization spectra; it is not a count of baryons and does not by itself show that the baryons are matter and not antimatter.",
+        "A bounded reading of two separate studies; it is not a combined fit, and neither study tests the quantity of the other."
+      ]
     }
   ],
   "rules": [
@@ -263512,6 +264675,204 @@
       "claimIds": [
         "B-gibbs-equilibrium-capn-sequential-binding"
       ]
+    },
+    {
+      "id": "physics:aoki2006-simulation-context-aoki2006-analytic-crossover",
+      "source": "phys:aoki2006-simulation-context",
+      "target": "phys:aoki2006-analytic-crossover",
+      "kind": "descriptive",
+      "role": "computation-context",
+      "assertion": "The declared action, quark masses, lattice sizes and subtraction supply the susceptibility peaks of this finding.",
+      "claimIds": [
+        "M-phys-aoki2006-analytic-crossover"
+      ],
+      "contextIds": [
+        "aoki2006-susceptibility"
+      ]
+    },
+    {
+      "id": "physics:lattice-continuum-limit-aoki2006-analytic-crossover",
+      "source": "phys:lattice-continuum-limit",
+      "target": "phys:aoki2006-analytic-crossover",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The finding is stated for peaks extrapolated to zero lattice spacing at fixed physical quantities, as the continuum-limit prescription requires.",
+      "claimIds": [
+        "M-phys-aoki2006-analytic-crossover"
+      ],
+      "contextIds": [
+        "aoki2006-susceptibility"
+      ]
+    },
+    {
+      "id": "physics:hotqcd2019-simulation-context-hotqcd2019-crossover-temperature",
+      "source": "phys:hotqcd2019-simulation-context",
+      "target": "phys:hotqcd2019-crossover-temperature",
+      "kind": "descriptive",
+      "role": "computation-context",
+      "assertion": "The declared ensembles, observables and criteria supply the values that are extrapolated and averaged.",
+      "claimIds": [
+        "M-phys-hotqcd2019-crossover-temperature"
+      ],
+      "contextIds": [
+        "hotqcd2019-chiral-observables"
+      ]
+    },
+    {
+      "id": "physics:lattice-continuum-limit-hotqcd2019-crossover-temperature",
+      "source": "phys:lattice-continuum-limit",
+      "target": "phys:hotqcd2019-crossover-temperature",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The quoted temperature is the value extrapolated to zero lattice spacing at fixed physical quark masses.",
+      "claimIds": [
+        "M-phys-hotqcd2019-crossover-temperature"
+      ],
+      "contextIds": [
+        "hotqcd2019-chiral-observables"
+      ]
+    },
+    {
+      "id": "physics:aoki2006-analytic-crossover-hotqcd2019-crossover-temperature",
+      "source": "phys:aoki2006-analytic-crossover",
+      "target": "phys:hotqcd2019-crossover-temperature",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "Because the transition at physical quark masses is a crossover, which the source takes from earlier work including this finding, the temperature is a pseudo-critical one that depends on its defining criterion.",
+      "claimIds": [
+        "M-phys-hotqcd2019-crossover-temperature"
+      ],
+      "contextIds": [
+        "hotqcd2019-chiral-observables"
+      ]
+    },
+    {
+      "id": "physics:yang2018-simulation-context-yang2018-mass-decomposition",
+      "source": "phys:yang2018-simulation-context",
+      "target": "phys:yang2018-mass-decomposition",
+      "kind": "descriptive",
+      "role": "computation-context",
+      "assertion": "The declared decomposition, ensembles, renormalization and fit supply the four percentages.",
+      "claimIds": [
+        "M-phys-yang2018-mass-decomposition"
+      ],
+      "contextIds": [
+        "yang2018-decomposition"
+      ]
+    },
+    {
+      "id": "physics:lattice-continuum-limit-yang2018-mass-decomposition",
+      "source": "phys:lattice-continuum-limit",
+      "target": "phys:yang2018-mass-decomposition",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The percentages are quoted at the physical point after a fit that removes lattice-spacing and finite-volume effects.",
+      "claimIds": [
+        "M-phys-yang2018-mass-decomposition"
+      ],
+      "contextIds": [
+        "yang2018-decomposition"
+      ]
+    },
+    {
+      "id": "physics:hadron-correlator-mass-yang2018-mass-decomposition",
+      "source": "phys:hadron-correlator-mass",
+      "target": "phys:yang2018-mass-decomposition",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The proton mass that normalizes the percentages is obtained from the nucleon two-point function on the same ensembles.",
+      "claimIds": [
+        "M-phys-yang2018-mass-decomposition"
+      ],
+      "contextIds": [
+        "yang2018-decomposition"
+      ]
+    },
+    {
+      "id": "physics:bess2012-search-context-bess2012-null-count",
+      "source": "phys:bess2012-search-context",
+      "target": "phys:bess2012-null-count",
+      "kind": "descriptive",
+      "role": "measurement-context",
+      "assertion": "The stated flights, instrument and selection delimit the sample in which no antihelium candidate was found.",
+      "claimIds": [
+        "M-phys-bess2012-null-count"
+      ],
+      "contextIds": [
+        "bess2012-polar-search"
+      ]
+    },
+    {
+      "id": "physics:bess2012-null-count-bess2012-antihelium-limit",
+      "source": "phys:bess2012-null-count",
+      "target": "phys:bess2012-antihelium-limit",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The limits follow from the null counts in the stated rigidity ranges.",
+      "claimIds": [
+        "M-phys-bess2012-antihelium-limit"
+      ],
+      "contextIds": [
+        "bess2012-polar-search"
+      ]
+    },
+    {
+      "id": "physics:bess2012-search-context-bess2012-antihelium-limit",
+      "source": "phys:bess2012-search-context",
+      "target": "phys:bess2012-antihelium-limit",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The flights and the selection fix the exposure and the efficiencies that enter the limits.",
+      "claimIds": [
+        "M-phys-bess2012-antihelium-limit"
+      ],
+      "contextIds": [
+        "bess2012-polar-search"
+      ]
+    },
+    {
+      "id": "physics:planck2018-primordial-inference-context-planck2018-baryon-density",
+      "source": "phys:planck2018-primordial-inference-context",
+      "target": "phys:planck2018-baryon-density",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The base model, priors and sampling that define the six parameters supply the baryon-density interval.",
+      "claimIds": [
+        "M-phys-planck2018-baryon-density"
+      ],
+      "contextIds": [
+        "planck2018-primordial-inference"
+      ]
+    },
+    {
+      "id": "physics:bess2012-antihelium-limit-matter-excess-evidence-boundary",
+      "source": "phys:bess2012-antihelium-limit",
+      "target": "phys:matter-excess-evidence-boundary",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The null search contributes its upper limit with its rigidity range and spectrum assumptions.",
+      "claimIds": [
+        "M-phys-matter-excess-evidence-boundary"
+      ],
+      "contextIds": [
+        "bess2012-polar-search",
+        "planck2018-primordial-inference"
+      ]
+    },
+    {
+      "id": "physics:planck2018-baryon-density-matter-excess-evidence-boundary",
+      "source": "phys:planck2018-baryon-density",
+      "target": "phys:matter-excess-evidence-boundary",
+      "kind": "descriptive",
+      "role": "interpretation-dependency",
+      "assertion": "The base-model fit contributes the baryon density with its model dependence.",
+      "claimIds": [
+        "M-phys-matter-excess-evidence-boundary"
+      ],
+      "contextIds": [
+        "bess2012-polar-search",
+        "planck2018-primordial-inference"
+      ]
     }
   ],
   "interactionCases": [
@@ -270562,6 +271923,136 @@
         "phys:atlas2012-inference-context",
         "phys:atlas2012-response-context",
         "phys:atlas2012-ww-candidates"
+      ],
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "openObligations": []
+    },
+    {
+      "id": "arising:1.38",
+      "code": "1.38",
+      "name": "Quark-Gluon Plasma",
+      "summary": "Collective regime of strongly interacting matter at very high energy density in which quarks and gluons are not bound into separate hadrons, and from which hadronic matter forms on cooling.",
+      "description": "Quark-Gluon Plasma denotes the admissible pattern in which strongly interacting matter, at energy densities far above that of a nucleon, is organized as a dense medium of quarks and gluons rather than as separate color-neutral hadrons. It is not a single particle and not a lasting state of ordinary matter: it exists only while the energy density stays high, and it passes into hadronic matter as it expands and cools. Collisions of heavy nuclei produce such matter briefly. They show a medium in which energetic partons lose energy, with a density of color charge about ten times that of a nucleon, and in which baryons and mesons form in proportions not seen in proton collisions; the first assessments of these collisions did not yet claim a direct demonstration of deconfinement. Lattice calculations of quantum chromodynamics at physical quark masses find that the passage between the two regimes is a smooth crossover rather than a sharp transition, at a temperature of 156.5 +/- 1.5 MeV. In the standard thermal history all strongly interacting matter of the early universe was in this regime until it cooled through the crossover within the first tens of microseconds, so the protons and neutrons of present matter trace back to that passage. Within SOMA this arising is classified as a pattern because it expresses a reproducible collective regime of many quarks and gluons rather than a bounded carrier or a single event. This arising complements confinement: it marks the conditions under which color is not locked into hadrons, and it sets the thermal regime in which the first hadronic matter formed.",
+      "level": 1,
+      "phase": 2,
+      "typeRole": 2,
+      "cluster": "l1-strong-interaction",
+      "domain": "physical-matter",
+      "disciplines": [
+        0,
+        1
+      ],
+      "status": "well-supported",
+      "evidenceCoverage": "published-findings",
+      "requirements": {
+        "mustCover": [
+          10
+        ],
+        "shouldCover": [
+          0
+        ],
+        "optionalCover": []
+      },
+      "anchorIds": [
+        "phys:aoki2006-analytic-crossover",
+        "phys:hotqcd2019-crossover-temperature"
+      ],
+      "memberIds": [
+        "phys:aoki2006-analytic-crossover",
+        "phys:aoki2006-simulation-context",
+        "phys:hotqcd2019-crossover-temperature",
+        "phys:hotqcd2019-simulation-context"
+      ],
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "openObligations": []
+    },
+    {
+      "id": "arising:1.39",
+      "code": "1.39",
+      "name": "Hadron Masses via Strong-Interaction Dynamics",
+      "summary": "System-level property by which hadrons take nearly all of their mass from the energy of the quark and gluon fields confined in them rather than from the Higgs-coupling masses of their quarks.",
+      "description": "Hadron Masses via Strong-Interaction Dynamics denotes the admissible property by which hadrons, and protons and neutrons in particular, take nearly all of their mass from the nonperturbative dynamics of the quarks and gluons confined in them. It is not the Higgs-coupling mass of the constituent quarks and not a separate particle or field. Lattice calculations of quantum chromodynamics that take only the light and strange quark masses and the coupling as inputs reproduce the measured masses of the light hadrons, with a nucleon mass of 0.936 +/- 0.025 +/- 0.022 GeV against 0.939 GeV measured, and their authors attribute about 95 percent of the nucleon mass to the energy of the confined fields. A lattice calculation of the composition of the proton mass attributes 32 percent to the energy of the quarks, 36 percent to the energy of the gluon field, 23 percent to the trace anomaly and 9 percent to the quark scalar condensate, the term that carries the quark masses, in the MS-bar scheme at 2 GeV. The masses of the up and down quarks enter as small corrections: in one calculation their difference contributes 2.52 MeV to the neutron-proton mass difference of 1.51 MeV, against -1.00 MeV from electromagnetism. Within SOMA this arising is classified as a property because it characterizes composite hadrons through a derived attribute rather than constituting a bounded object or a formation pattern. This arising complements Elementary Particle Masses via Higgs Coupling: the Higgs coupling gives the elementary particles their masses, and the strong interaction gives protons and neutrons, which carry almost all the mass of ordinary matter, theirs.",
+      "level": 1,
+      "phase": 1,
+      "typeRole": 3,
+      "cluster": "l1-hadronic-matter",
+      "domain": "physical-matter",
+      "disciplines": [
+        0,
+        1
+      ],
+      "status": "established",
+      "evidenceCoverage": "published-findings",
+      "requirements": {
+        "mustCover": [
+          10
+        ],
+        "shouldCover": [],
+        "optionalCover": []
+      },
+      "anchorIds": [
+        "phys:yang2018-mass-decomposition"
+      ],
+      "memberIds": [
+        "phys:yang2018-mass-decomposition",
+        "phys:yang2018-simulation-context"
+      ],
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "openObligations": []
+    },
+    {
+      "id": "arising:1.40",
+      "code": "1.40",
+      "name": "Matter-Antimatter Asymmetry",
+      "summary": "Cosmological effect in which baryons outnumber antibaryons by a small net number per photon, so that matter remained after the early annihilation; its origin is not established.",
+      "description": "Matter-Antimatter Asymmetry denotes the admissible effect by which the observable universe holds a net excess of baryons over antibaryons instead of equal amounts of matter and antimatter. It is not a particle and not an identified mechanism: it is the measured outcome of early-universe processes that are not yet known. Its size is fixed by two independent observations. The primordial deuterium abundance, read through nucleosynthesis, gives a baryon-to-photon ratio of 5.931 +/- 0.051 parts in ten billion, and the microwave background gives a baryon density that agrees with it to within a few percent. Antimatter is detected only in accelerators and as a product of cosmic-ray collisions; balloon searches found no antihelium among tens of millions of cosmic-ray helium nuclei and bound its share below 6.9 parts in a hundred million. Producing an excess requires interactions that change baryon number, violation of charge-conjugation and charge-parity symmetry, and a departure from thermal equilibrium; several mechanisms have been proposed, among them the decay of heavy particles out of equilibrium, and none is established. Within SOMA this arising is classified as an effect because it expresses a produced outcome of particle-level processes that becomes operative in the cosmological domain. This arising fixes how much matter remained for nucleosynthesis and for all later atomic organization.",
+      "level": 1,
+      "phase": 2,
+      "typeRole": 4,
+      "cluster": "l1-hadronic-matter",
+      "domain": "physical-matter",
+      "disciplines": [
+        0,
+        1
+      ],
+      "status": "established",
+      "evidenceCoverage": "published-findings",
+      "requirements": {
+        "mustCover": [
+          10
+        ],
+        "shouldCover": [],
+        "optionalCover": []
+      },
+      "anchorIds": [
+        "phys:matter-excess-evidence-boundary",
+        "phys:bess2012-antihelium-limit",
+        "phys:planck2018-baryon-density"
+      ],
+      "memberIds": [
+        "phys:bess2012-antihelium-limit",
+        "phys:bess2012-null-count",
+        "phys:bess2012-search-context",
+        "phys:matter-excess-evidence-boundary",
+        "phys:planck2018-baryon-density"
       ],
       "sourceCoordinates": [
         {
@@ -285906,6 +287397,43 @@
       ]
     },
     {
+      "id": "cause:1.38>1.10",
+      "parent": "arising:1.38",
+      "child": "arising:1.10",
+      "causalDirections": [
+        1
+      ],
+      "interactionModes": [
+        1
+      ],
+      "dependencyType": 12,
+      "necessity": "contextual",
+      "ontologicalRole": "modulation",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-1.38-1.10-baryon-excess-in-central-collisions-absent-in-proton-collisions"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
+    },
+    {
       "id": "cause:1.10>1.11",
       "parent": "arising:1.10",
       "child": "arising:1.11",
@@ -285977,6 +287505,44 @@
       },
       "openObligations": [
         "Show that arising 1.11, once formed, does not persist without arising 1.7."
+      ]
+    },
+    {
+      "id": "cause:1.40>1.11",
+      "parent": "arising:1.40",
+      "child": "arising:1.11",
+      "causalDirections": [
+        1
+      ],
+      "interactionModes": [
+        1
+      ],
+      "dependencyType": 10,
+      "necessity": "enabling",
+      "ontologicalRole": "maintenance",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 1.11, once formed, does not persist without arising 1.40.",
+        "That nucleons and antinucleons would have annihilated almost completely without an excess is a result of the standard thermal history, not an observation recorded here; the recorded antihelium limit bounds antimatter near Earth only. Record that calculation before testing this cause."
       ]
     },
     {
@@ -288303,6 +289869,232 @@
       ]
     },
     {
+      "id": "cause:1.1>1.38",
+      "parent": "arising:1.1",
+      "child": "arising:1.38",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        0
+      ],
+      "dependencyType": 0,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 1.38 does not first form without arising 1.1.",
+        "The 2005 RHIC assessments report hadron yields and elliptic flow at intermediate transverse momentum that appear to follow the number of valence quarks, and the STAR assessment calls the role of collectively flowing constituent quarks not yet well established. Read the later measurements of this scaling before testing this cause."
+      ]
+    },
+    {
+      "id": "cause:1.3>1.38",
+      "parent": "arising:1.3",
+      "child": "arising:1.38",
+      "causalDirections": [
+        2
+      ],
+      "interactionModes": [
+        0
+      ],
+      "dependencyType": 0,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-1.3-1.38-hard-partons-lose-energy-in-matter-of-high-gluon-density"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
+    },
+    {
+      "id": "cause:1.6>1.38",
+      "parent": "arising:1.6",
+      "child": "arising:1.38",
+      "causalDirections": [
+        1
+      ],
+      "interactionModes": [
+        1,
+        4
+      ],
+      "dependencyType": 10,
+      "necessity": "enabling",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 1.38 does not first form without arising 1.6.",
+        "That matter at very high energy density consists of quarks and gluons is expected from the weakening of the coupling. The recorded lattice calculation of the crossover states this as its premise, not as a result, and no measurement read so far ties the formation of the dense matter to the running of the coupling. State what would test this cause."
+      ]
+    },
+    {
+      "id": "cause:1.31>1.39",
+      "parent": "arising:1.31",
+      "child": "arising:1.39",
+      "causalDirections": [
+        1
+      ],
+      "interactionModes": [
+        4
+      ],
+      "dependencyType": 10,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-1.31-1.39-light-hadron-masses-computed-in-lattice-qcd-from-three-inputs"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
+    },
+    {
+      "id": "cause:1.14>1.39",
+      "parent": "arising:1.14",
+      "child": "arising:1.39",
+      "causalDirections": [
+        2
+      ],
+      "interactionModes": [
+        1
+      ],
+      "dependencyType": 4,
+      "necessity": "contextual",
+      "ontologicalRole": "modulation",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-1.14-1.39-light-quark-mass-difference-shifts-the-neutron-proton-splitting"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
+    },
+    {
+      "id": "cause:1.12>1.40",
+      "parent": "arising:1.12",
+      "child": "arising:1.40",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        3
+      ],
+      "dependencyType": 10,
+      "necessity": "enabling",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 1.40 does not first form without arising 1.12.",
+        "No mechanism of the excess is established. A mechanism needs interactions that change baryon number, violation of charge-conjugation and charge-parity symmetry and a departure from thermal equilibrium; decays of heavy particles out of equilibrium are one proposed class. State which processes this cause refers to before testing it."
+      ]
+    },
+    {
       "id": "cause:1.7>2.0",
       "parent": "arising:1.7",
       "child": "arising:2.0",
@@ -288486,6 +290278,43 @@
       "openObligations": [
         "Show that arising 1.12 changes the operating regime of arising 2.0 without being required for its formation or persistence."
       ]
+    },
+    {
+      "id": "cause:1.40>2.0",
+      "parent": "arising:1.40",
+      "child": "arising:2.0",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        1
+      ],
+      "dependencyType": 9,
+      "necessity": "contextual",
+      "ontologicalRole": "modulation",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-1.40-2.0-primordial-deuterium-set-by-the-baryon-to-photon-ratio"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
     },
     {
       "id": "cause:1.5>2.1",

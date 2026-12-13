@@ -55,6 +55,8 @@
     "case:level-0:two-dimensions": "node cases/level-0-oscillator/run-two-dimensions.mjs",
     "case:level-0:two-dimensions:verify": "node cases/level-0-oscillator/run-two-dimensions.mjs --verify",
     "case:level-0:two-dimensions:drops": "node cases/level-0-oscillator/drops-two-dimensions.mjs",
+    "case:level-1:confinement": "node cases/level-1-confinement/run-confinement.mjs",
+    "case:level-1:confinement:verify": "node cases/level-1-confinement/run-confinement.mjs --verify",
     "case:live-bootstrap": "node cases/live-bootstrap-provenance/extract.mjs",
     "case:live-bootstrap:analysis": "node cases/live-bootstrap-provenance/analyze.mjs",
     "case:live-bootstrap:analysis:verify": "node cases/live-bootstrap-provenance/analyze.mjs --verify",

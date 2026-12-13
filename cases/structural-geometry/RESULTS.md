@@ -1,6 +1,6 @@
 # Causal Emergence: descriptive geometry of the canonical graph
 
-Source: complete verified `causal-emergence@2026.12.04.0`, the canonical graph,
+Source: complete verified `causal-emergence@2026.12.13.0`, the canonical graph,
 pinned by [source-lock.json](causal-emergence/source-lock.json).
 The release has two layers ([arising model](../../docs/architecture/ARISING_MODEL.md)).
 The outer layer holds the arisings of the author's catalogue, joined by their
@@ -17,17 +17,17 @@ a cause, directed from the cause to the arising it conditions.
 
 | Quantity | Frozen result |
 |---|---:|
-| Nodes | 260 |
-| Edges | 1089 |
-| Negative-curvature edges | 1059 |
-| Zero-curvature edges | 26 |
+| Nodes | 263 |
+| Edges | 1098 |
+| Negative-curvature edges | 1071 |
+| Zero-curvature edges | 23 |
 | Positive-curvature edges | 4 |
 | Minimum | -38 |
 | Maximum | 1 |
-| Exact mean | -7842 / 1089 |
+| Exact mean | -7886 / 1098 |
 
 The [artifact](causal-emergence/artifact.json) has hash
-`sha256:cde879785665917c5d38dafd8b3c04cd438386fe503a4dfa1cc79262b8c7a52d`.
+`sha256:6aa76fb507f5e2c0d16271b8370e2e33a8e99416ef267b508fb82114eae7838c`.
 It includes:
 
 - every edge and node value;
@@ -37,7 +37,7 @@ It includes:
 
 No edge was sampled or filtered out.
 
-Of the 1089 causes, 441 are supported by primary studies and 15 inside a declared
+Of the 1098 causes, 446 are supported by primary studies and 15 inside a declared
 model, and the rest remain author hypotheses. The census weighs every cause alike. It therefore describes the
 shape of the proposed causal structure, not its support.
 
@@ -62,19 +62,19 @@ causes enter its source, and 29 causes leave its target.
 
 | Ontological role | Causes | Curvature sum | Minimum | Maximum |
 |---|---:|---:|---:|---:|
-| `arising` | 670 | -4599 | -31 | 1 |
-| `maintenance` | 109 | -921 | -38 | 0 |
-| `modulation` | 310 | -2322 | -26 | 0 |
+| `arising` | 675 | -4628 | -31 | 1 |
+| `maintenance` | 110 | -932 | -38 | 0 |
+| `modulation` | 313 | -2326 | -26 | 0 |
 
 | Necessity | Causes | Curvature sum |
 |---|---:|---:|
-| `necessary` | 608 | -4173 |
-| `enabling` | 317 | -2358 |
-| `contextual` | 150 | -1216 |
+| `necessary` | 611 | -4195 |
+| `enabling` | 320 | -2377 |
+| `contextual` | 153 | -1219 |
 | `optional` | 14 | -95 |
 
 Causes leaving Level 4 sum to -1855 over 202 causes, and causes leaving Level 3
-sum to -1641 over 210. Causes leaving Level 1 sum to only -302 over 106. Two kinds
+sum to -1641 over 210. Causes leaving Level 1 sum to only -345 over 115. Two kinds
 of arising stand out:
 
 - **Hubs.** Cellular Signaling and Communication (4.3) has the largest balance,
@@ -95,17 +95,17 @@ premise to dependent.
 
 | Quantity | Frozen result |
 |---|---:|
-| Nodes | 2538 |
-| Edges | 3685 |
+| Nodes | 2549 |
+| Edges | 3699 |
 | Negative-curvature edges | 836 |
-| Zero-curvature edges | 892 |
-| Positive-curvature edges | 1957 |
+| Zero-curvature edges | 897 |
+| Positive-curvature edges | 1966 |
 | Minimum | -17 |
 | Maximum | 2 |
-| Exact mean | 920 / 3685 |
+| Exact mean | 926 / 3699 |
 
 The [technical artifact](causal-emergence/technical-artifact.json) has hash
-`sha256:9c72d029992f839b31c35eca0399fe2628808f52eaf3f0d61d195e18bbc2589f`.
+`sha256:b4cc922621a439593e97704dcefcd0d4155cd1b35875b952971519446be849da`.
 It includes:
 
 - every edge and node value;
@@ -119,15 +119,15 @@ edge ID and the projection's source record hash to the exact Model Pack.
 
 | Relation role | Edges | Curvature sum | Minimum | Maximum |
 |---|---:|---:|---:|---:|
-| `interpretation-dependency` | 1429 | -141 | -9 | 2 |
-| `definition-dependency` | 1290 | 814 | -17 | 2 |
-| `measurement-context` | 605 | 226 | -6 | 2 |
+| `interpretation-dependency` | 1439 | -136 | -9 | 2 |
+| `definition-dependency` | 1290 | 809 | -17 | 2 |
+| `measurement-context` | 606 | 227 | -6 | 2 |
 | `scoped-operating-support` (functional) | 305 | 32 | -4 | 1 |
-| `computation-context` | 30 | 16 | -1 | 2 |
+| `computation-context` | 33 | 21 | -1 | 2 |
 | `rule-premise` | 20 | -10 | -3 | 1 |
 | `rule-conclusion` | 6 | -17 | -7 | -1 |
 
-Edges leaving Level 1 sum to -646 over 1063 edges. Edges leaving Level 6 sum to
+Edges leaving Level 1 sum to -640 over 1077 edges. Edges leaving Level 6 sum to
 +1298 over 890 edges. The difference follows how the evidence is built:
 
 - **Level 1.** Physical definitions form chains through hubs with many

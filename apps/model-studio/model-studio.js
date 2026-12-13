@@ -1,42 +1,42 @@
 import {
   loadModelPackBundle,
   loadModelPackHttpDirectory
-} from "../../packages/model-pack/src/browser.js?v=20261204.1";
+} from "../../packages/model-pack/src/browser.js?v=20261213.2";
 import {
   createIndexedDbModelPackCacheStorage,
   createVerifiedModelPackCache
-} from "../../packages/model-pack/src/cache.js?v=20261204.1";
+} from "../../packages/model-pack/src/cache.js?v=20261213.2";
 import {
   loadModelPackRegistryHttp,
   matchModelPackRegistryResolution,
   resolveModelPackRegistry
-} from "../../packages/model-pack/src/registry.js?v=20261204.1";
-import { createModelPackWorkerClient } from "../../packages/model-pack/src/worker.js?v=20261204.1";
-import { RDF_IMPORT_LIMITS, importNTriples } from "../../packages/rdf-import/src/index.js?v=20261204.1";
+} from "../../packages/model-pack/src/registry.js?v=20261213.2";
+import { createModelPackWorkerClient } from "../../packages/model-pack/src/worker.js?v=20261213.2";
+import { RDF_IMPORT_LIMITS, importNTriples } from "../../packages/rdf-import/src/index.js?v=20261213.2";
 import {
   buildRdfMappedModelPack,
   verifyRdfMappingPolicy
-} from "../../packages/rdf-mapping/src/index.js?v=20261204.1";
-import { validateShacl } from "../../packages/shacl-validation/src/index.js?v=20261204.1";
-import { createVerifiedModelPresentation } from "../../packages/engine/src/presentation.js?v=20261204.1";
-import { wrapGraphNodeLabel } from "../../packages/view/src/index.js?v=20261204.1";
+} from "../../packages/rdf-mapping/src/index.js?v=20261213.2";
+import { validateShacl } from "../../packages/shacl-validation/src/index.js?v=20261213.2";
+import { createVerifiedModelPresentation } from "../../packages/engine/src/presentation.js?v=20261213.2";
+import { wrapGraphNodeLabel } from "../../packages/view/src/index.js?v=20261213.2";
 import { createLazyModelPresentation } from "@onto2d/view/lazy";
-import { graphHighlight } from "./graph-interactions.js?v=20261204.1";
-import { causalOrderLayers, columnHeadingY, layoutLayeredGraph, longestPathLayers, neighbourhoodLayers } from "./graph-layout.js?v=20261204.1";
-import { PAPER_CLASS, buildExportSvg, downloadBlob, exportFileName, pngScale, svgToPngBlob } from "./graph-export.js?v=20261204.1";
-import { EXPANSION_LIMITS, expandGraph, reachableWithin, relationToFocus } from "./graph-expansion.js?v=20261204.1";
-import { connection, matchNames } from "./graph-paths.js?v=20261204.1";
-import { createGraphViewport } from "./graph-viewport.js?v=20261204.1";
-import { interactionViewCatalog, selectInteractionGraph, interactionCaseOverview, layoutIsolatedCaseCards, casesByArising } from "./interaction-views.js?v=20261204.1";
-import { citationLinks, resolveClaimCitations } from "./evidence-links.js?v=20261204.1";
-import { recordEvidenceContext, resolveRecordEvidence } from "./record-evidence.js?v=20261204.1";
-import { plainFailure, plainLocator, plainProse, plainSlug, readingExtent, recordCatalogEntry, recordDisplayName, slugWords } from "./plain-text.js?v=20261204.1";
-import { arisingFactsFromNodes, carrierReading, termDefinition, termDefinitions, typeRoleDefinition, usedDisciplines } from "./arising-facts.js?v=20261204.1";
-import { evidenceTint, fitNamesColumns, fitTableMap, levelRangeText, shortDomainName, tableMapRows, tileGap } from "./table-map.js?v=20261204.1";
-import { citesEvidence, openWork } from "./open-work.js?v=20261204.1";
-import { arrowDirection, firstCard, nearestInDirection, nextInCycle, orderedCardLines, rovingEntry, rovingStep, treeKeyAction } from "./keyboard-nav.js?v=20261204.1";
-import { holdInspectorOpen, inspectorHeldOpen, loadPreferences, savePreference } from "./preferences.js?v=20261204.1";
-import { loadBrowseModel } from "./browse-data.js?v=20261204.1";
+import { graphHighlight } from "./graph-interactions.js?v=20261213.2";
+import { causalOrderLayers, columnHeadingY, layoutLayeredGraph, longestPathLayers, neighbourhoodLayers } from "./graph-layout.js?v=20261213.2";
+import { PAPER_CLASS, buildExportSvg, downloadBlob, exportFileName, pngScale, svgToPngBlob } from "./graph-export.js?v=20261213.2";
+import { EXPANSION_LIMITS, expandGraph, reachableWithin, relationToFocus } from "./graph-expansion.js?v=20261213.2";
+import { connection, matchNames } from "./graph-paths.js?v=20261213.2";
+import { createGraphViewport } from "./graph-viewport.js?v=20261213.2";
+import { interactionViewCatalog, selectInteractionGraph, interactionCaseOverview, layoutIsolatedCaseCards, casesByArising } from "./interaction-views.js?v=20261213.2";
+import { citationLinks, resolveClaimCitations } from "./evidence-links.js?v=20261213.2";
+import { recordEvidenceContext, resolveRecordEvidence } from "./record-evidence.js?v=20261213.2";
+import { plainFailure, plainLocator, plainProse, plainSlug, readingExtent, recordCatalogEntry, recordDisplayName, slugWords } from "./plain-text.js?v=20261213.2";
+import { arisingFactsFromNodes, carrierReading, termDefinition, termDefinitions, typeRoleDefinition, usedDisciplines } from "./arising-facts.js?v=20261213.2";
+import { evidenceTint, fitNamesColumns, fitTableMap, levelRangeText, shortDomainName, tableMapRows, tileGap } from "./table-map.js?v=20261213.2";
+import { citesEvidence, openWork } from "./open-work.js?v=20261213.2";
+import { arrowDirection, firstCard, nearestInDirection, nextInCycle, orderedCardLines, rovingEntry, rovingStep, treeKeyAction } from "./keyboard-nav.js?v=20261213.2";
+import { holdInspectorOpen, inspectorHeldOpen, loadPreferences, savePreference } from "./preferences.js?v=20261213.2";
+import { loadBrowseModel } from "./browse-data.js?v=20261213.2";
 import {
   addressNeedsVersion,
   modelSelectionKey,
@@ -45,15 +45,15 @@ import {
   registryEntryForKey,
   requestedRegistryEntry,
   requestedWorkspaceState
-} from "./model-selection.js?v=20261204.1";
+} from "./model-selection.js?v=20261213.2";
 
 const MODEL_REGISTRY_URL = new URL("../../models/registry.json", import.meta.url);
-const DEFAULT_MODEL_SELECTION = Object.freeze({ modelId: "causal-emergence", version: "2026.12.04.0" });
+const DEFAULT_MODEL_SELECTION = Object.freeze({ modelId: "causal-emergence", version: "2026.12.13.0" });
 const MODEL_PACK_WORKER_URL = new URL(
-  "../../assets/js/model-pack-worker.js?v=20261204.1",
+  "../../assets/js/model-pack-worker.js?v=20261213.2",
   import.meta.url
 );
-const EXPECTED_REGISTRY_HASH = "sha256:c4e7a44a7c372c39f6c69908865ff0eed256e7bcf6661b78ba1510598c443347";
+const EXPECTED_REGISTRY_HASH = "sha256:8e011be361a242f2abcf1d4ee5f064eadcb97e100ce149f68c5351338a47bd95";
 const MODEL_CACHE_OPTIONS = Object.freeze({
   databaseName: "onto2d-model-studio-cache-v1",
   maxEntries: 4,

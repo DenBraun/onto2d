@@ -77,7 +77,7 @@ test("the Discipline filter narrows the flat list of an ontology on the client",
     assert.equal(activeFilterCount(query({ disciplines: [neuroscience], levels: [5] })), 2);
     assert.equal(showsOntologyTree(query()), true);
     assert.equal(showsOntologyTree(query({ disciplines: [neuroscience] })), false, "The tree gives way to the flat list");
-    assert.equal(catalogPage(query({ disciplines: [neuroscience], layers: ["arising"] }), 0, 500).matching, 260, "The catalogue itself is not asked for a facet it lacks");
+    assert.equal(catalogPage(query({ disciplines: [neuroscience], layers: ["arising"] }), 0, 500).matching, 263, "The catalogue itself is not asked for a facet it lacks");
     const all = disciplineArisings(query({ disciplines: [neuroscience] }));
     assert.equal(all.matching, 35);
     assert.equal(all.items.length, 35);

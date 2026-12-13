@@ -33,11 +33,11 @@ test("facts keep what a reader can use of an arising and leave out whatever is e
 
 test("the browse graph holds the facts of every arising of the release, as its records state them", () => {
   const arisings = records.filter((record) => record.layer === "arising");
-  assert.equal(arisings.length, 260);
-  assert.equal(records.length - arisings.length, 2538);
+  assert.equal(arisings.length, 263);
+  assert.equal(records.length - arisings.length, 2549);
   assert.deepEqual(graph.arisingFacts, arisingFactsFromNodes(records, "arising"));
   const facts = Object.values(graph.arisingFacts);
-  assert.equal(facts.filter((fact) => fact.disciplines).length, 260);
+  assert.equal(facts.filter((fact) => fact.disciplines).length, 263);
   assert.equal(facts.filter((fact) => fact.openSlots).length, 88);
   assert.equal(facts.flatMap((fact) => fact.openSlots ?? []).length, 103);
   assert.equal(facts.filter((fact) => fact.openObligations).length, 38);
@@ -101,7 +101,7 @@ test("a cause's carrier shows by name, with its definitions, or not at all", () 
   assert.equal(carrierReading({ group: 77, type: 88 }, graph.vocabulary), null, "A number nothing can name is left out");
   assert.equal(carrierReading({ group: 2, type: 88 }, graph.vocabulary).label, "Functional material carriers");
   let named = 0;
-  assert.equal(causes.length, 1089);
+  assert.equal(causes.length, 1098);
   for (const cause of causes) {
     const value = carrierReading(cause.carrier, graph.vocabulary);
     if (value === null) {
@@ -113,5 +113,5 @@ test("a cause's carrier shows by name, with its definitions, or not at all", () 
     assert.ok(value.definition.length > 0);
   }
   assert.equal(named, 684);
-  assert.equal(causes.length - named, 405);
+  assert.equal(causes.length - named, 414);
 });

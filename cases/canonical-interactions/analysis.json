@@ -13,7 +13,7 @@
     },
     {
       "path": "references/canonical/graph.json",
-      "sha256": "49130ac96ad875cfff13cb9756491c0584a446be95e09ef48794695349f72b82"
+      "sha256": "1b4f93feeb1f33699011253a5aa20066e1b337c98cc8ac5b9e7bdc30fbdb8d97"
     },
     {
       "path": "references/canonical/retinal-review.json",
@@ -37,7 +37,7 @@
     },
     {
       "path": "references/canonical/physics-review.json",
-      "sha256": "01f4ba564ba5b65a2d23feacc6445f180009c6a5772733ac2a67da964875e561"
+      "sha256": "9be6130f6ef62db3514230ee85adc2b93cd58b078cc803d57e256d8f6ff99ba1"
     },
     {
       "path": "references/canonical/biochemistry-review.json",
