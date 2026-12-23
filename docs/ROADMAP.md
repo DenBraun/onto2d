@@ -62,7 +62,7 @@ prediction and failure criterion before reading new source outcomes.
 [CETCH issue #32](https://github.com/DenBraun/onto2d/issues/32) covers deeper main/supplement
 failure analysis and a later evidence-backed case page.
 
-The current graph contains 263 arisings and 1098 causes in its outer layer, 446 of the causes supported by primary studies and 15 Level-0 causes inside a declared model. Its technical layer holds 2549 records and 3699 connections. Overall the graph holds 3408 claims and 891 sources. The evidence review of the other 637 causes is in progress; see the [arising model](architecture/ARISING_MODEL.md).
+The current graph contains 264 arisings and 1105 causes in its outer layer, 447 of the causes supported by primary studies and 15 Level-0 causes inside a declared model. Its technical layer holds 2558 records and 3708 connections. Overall the graph holds 3418 claims and 894 sources. The evidence review of the other 643 causes is in progress; see the [arising model](architecture/ARISING_MODEL.md).
 The Level-4 cellular scope has 70 study contexts from 44 publications.
 Model-inferred flux, measured response,
 cell-fate interpretation and cross-system mechanism transfer remain distinct.

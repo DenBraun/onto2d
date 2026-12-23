@@ -12943,6 +12943,19 @@
         "relationLayer": "causal",
         "status": "author-hypothesis"
       },
+      "id": "cause:7.10>7.26",
+      "source": "arising:7.10",
+      "sourceRecordHash": "sha256:08289dbb18447ea56899ec3ee16aafcb588bd4940ce83b93dd7ac5fff26972b7",
+      "target": "arising:7.26"
+    },
+    {
+      "attributes": {
+        "dependencyType": 10,
+        "necessity": "contextual",
+        "ontologicalRole": "modulation",
+        "relationLayer": "causal",
+        "status": "author-hypothesis"
+      },
       "id": "cause:7.11>7.12",
       "source": "arising:7.11",
       "sourceRecordHash": "sha256:ff5aa983af239f4955dffff2e95d9ad871de9d31c574086ce366ac4cb9ad5ed7",
@@ -13038,6 +13051,19 @@
       "source": "arising:7.12",
       "sourceRecordHash": "sha256:1c38d98a787a418f9fcf9568f0f3e84f8b241350fe06818f09ec7e410fe2f710",
       "target": "arising:7.22"
+    },
+    {
+      "attributes": {
+        "dependencyType": 7,
+        "necessity": "necessary",
+        "ontologicalRole": "arising",
+        "relationLayer": "causal",
+        "status": "author-hypothesis"
+      },
+      "id": "cause:7.12>7.26",
+      "source": "arising:7.12",
+      "sourceRecordHash": "sha256:a97227abee308f4deca3ba2120c9fa1a1f0a1923233d3458dfcc3d17cd2c18f3",
+      "target": "arising:7.26"
     },
     {
       "attributes": {
@@ -13314,6 +13340,19 @@
     },
     {
       "attributes": {
+        "dependencyType": 7,
+        "necessity": "contextual",
+        "ontologicalRole": "modulation",
+        "relationLayer": "causal",
+        "status": "author-hypothesis"
+      },
+      "id": "cause:7.19>7.26",
+      "source": "arising:7.19",
+      "sourceRecordHash": "sha256:022a05c11aa80cebb45aaed262cd503fe1c444b841008c9254e1ca8fedc8346a",
+      "target": "arising:7.26"
+    },
+    {
+      "attributes": {
         "dependencyType": 10,
         "necessity": "necessary",
         "ontologicalRole": "maintenance",
@@ -13509,6 +13548,32 @@
     },
     {
       "attributes": {
+        "dependencyType": 4,
+        "necessity": "contextual",
+        "ontologicalRole": "modulation",
+        "relationLayer": "causal",
+        "status": "supported"
+      },
+      "id": "cause:7.26>6.6",
+      "source": "arising:7.26",
+      "sourceRecordHash": "sha256:82ef1e354f0c7aebe5902c4557f83bc7a985ca6be5c656cca5930ba32a310351",
+      "target": "arising:6.6"
+    },
+    {
+      "attributes": {
+        "dependencyType": 4,
+        "necessity": "enabling",
+        "ontologicalRole": "modulation",
+        "relationLayer": "causal",
+        "status": "author-hypothesis"
+      },
+      "id": "cause:7.26>7.19",
+      "source": "arising:7.26",
+      "sourceRecordHash": "sha256:5c7020d1b40792170f8763f1f94d0e0352f175adfd58cd4ed7fa8deef8a8adb6",
+      "target": "arising:7.19"
+    },
+    {
+      "attributes": {
         "dependencyType": 10,
         "necessity": "enabling",
         "ontologicalRole": "maintenance",
@@ -13545,6 +13610,19 @@
       "source": "arising:7.2",
       "sourceRecordHash": "sha256:c310ee3d4bb06aa89610c111982f87f87cba2d222b6d6ead677c88b6ebf77966",
       "target": "arising:7.13"
+    },
+    {
+      "attributes": {
+        "dependencyType": 0,
+        "necessity": "necessary",
+        "ontologicalRole": "arising",
+        "relationLayer": "causal",
+        "status": "author-hypothesis"
+      },
+      "id": "cause:7.2>7.26",
+      "source": "arising:7.2",
+      "sourceRecordHash": "sha256:6fa2c5e098170d0ec8db7e062f27afb5986ecf933b7fd2e07479c7fcd5c7182d",
+      "target": "arising:7.26"
     },
     {
       "attributes": {
@@ -14217,6 +14295,19 @@
         "relationLayer": "causal",
         "status": "author-hypothesis"
       },
+      "id": "cause:7.8>7.26",
+      "source": "arising:7.8",
+      "sourceRecordHash": "sha256:3c6e5437bfbfe8c1e4229d2914e0062d4a5453550fcfab2056e0214887af037f",
+      "target": "arising:7.26"
+    },
+    {
+      "attributes": {
+        "dependencyType": 4,
+        "necessity": "necessary",
+        "ontologicalRole": "maintenance",
+        "relationLayer": "causal",
+        "status": "author-hypothesis"
+      },
       "id": "cause:7.8>7.9",
       "source": "arising:7.8",
       "sourceRecordHash": "sha256:0dddfe6fa8b8d111d9dc5fe3bea185b8b66439be4080b6ed144cc9eb6017eda7",
@@ -14276,10 +14367,10 @@
     }
   ],
   "model": {
-    "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
+    "manifestHash": "sha256:4ef5d8b13ff457968a6e4736e0d01a7610d7021cf0f209e600d587947a09192b",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
-    "modelVersion": "2026.12.13.0"
+    "modelRootHash": "sha256:0fc15d429e8c4e58905212ae1649ec461652d24ef645f2f840159fbf2b8fd53a",
+    "modelVersion": "2026.12.23.0"
   },
   "nodes": [
     {
@@ -16845,6 +16936,16 @@
     {
       "attributes": {
         "level": 7,
+        "phase": 2,
+        "scientificStatus": "hypothesized",
+        "typeRole": "pattern"
+      },
+      "id": "arising:7.26",
+      "sourceRecordHash": "sha256:94b6f4146e91f8341bfe765d8409b849e847985a1a338278eea534d536f2118b"
+    },
+    {
+      "attributes": {
+        "level": 7,
         "phase": 1,
         "scientificStatus": "established",
         "typeRole": "process"
@@ -16948,6 +17049,6 @@
     "version": "1"
   },
   "policyHash": "sha256:c2c8db6c900596588cc39192ca41989a6d429cce623d865b9760061fb624a4d9",
-  "projectionHash": "sha256:32423ad70e61c8161ca2b4acd67eb6917ef4c925e794a43baaa53a7097c79bfa",
+  "projectionHash": "sha256:b91bbd4adf6ff980a00f62b0663d7ddd9dcd629de1cb7e21a24278af6389b4c5",
   "schemaVersion": "1"
 }

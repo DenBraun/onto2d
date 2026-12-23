@@ -15,8 +15,8 @@ const reject = (mutate, pattern) => {
   assert.throws(() => validateCanonicalSource(changed), pattern);
 };
 
-test("all 25 Level-7 topic scopes name their scope node, claims and open questions", () => {
-  assert.equal(SOCIAL_SYSTEMS_SCOPES.length, 25);
+test("all 26 Level-7 topic scopes name their scope node, claims and open questions", () => {
+  assert.equal(SOCIAL_SYSTEMS_SCOPES.length, 26);
   assert.deepEqual(data.socialSystems.scopes, socialSystemsScopes(data.graph));
   const entities = new Map(data.graph.entities.map((entity) => [entity.id, entity]));
   for (const scope of data.socialSystems.scopes) {
@@ -199,4 +199,15 @@ test("ordered social-exclusion imaging is not a selective neural intervention or
   assert.ok(ids.size);
   assert.ok(!SOCIAL_SYSTEMS_RECORDS.relations.some((relation) => relation.kind === "functional-support" && relation.contextIds.some((id) => ids.has(id))));
   assert.match(sources.get("vosoughi2018-news-diffusion").review.limit, /Sharing.*does not itself measure belief/);
+});
+
+test("the holiday keeps its open origin, and only the measured shift of mood is supported", () => {
+  const holiday = "arising:7.26";
+  const causes = data.graph.causes.filter((cause) => [cause.parent, cause.child].includes(holiday));
+  assert.deepEqual(causes.filter((cause) => cause.status !== "author-hypothesis").map((cause) => cause.id), ["cause:7.26>6.6"]);
+  const scope = data.socialSystems.scopes.find((record) => record.id === "soc:holidays-scope");
+  assert.match(scope.scope, /none of them observes a holiday arising/);
+  assert.equal(scope.unresolved.length, 2);
+  const shift = claims.get("C-soc-holiday-mood-shift");
+  assert.match(shift.statement, /not of the feelings of individuals/);
 });

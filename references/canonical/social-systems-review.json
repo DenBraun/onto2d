@@ -287,6 +287,38 @@
       ]
     },
     {
+      "id": "soc:holidays-scope",
+      "name": "Holidays and Collective Observances",
+      "scope": "A holiday is an observance that a group keeps together on a date its members expect one another to keep. Christmas and New Year are instances of it, not separate arisings. The scope is represented here by the unwritten rules of one town's Christmas, the public mood and searches of holiday weeks in many countries, and well-being before and after one yearly festival. A replaceable naming convention from a laboratory stands beside them as the simplest form of a shared agreement. These sources describe how holidays are kept and what goes with them; none of them observes a holiday arising.",
+      "nodeIds": [
+        "soc:holidays-scope",
+        "soc:christmas-unwritten-rules",
+        "soc:holiday-interest-follows-calendar",
+        "soc:holiday-mood-shift",
+        "soc:festival-wellbeing-rise",
+        "soc:naming-convention-transition"
+      ],
+      "claimIds": [
+        "D-soc-holidays-scope-scope",
+        "C-soc-christmas-unwritten-rules",
+        "C-soc-holiday-interest-follows-calendar",
+        "C-soc-holiday-mood-shift",
+        "C-soc-festival-wellbeing-rise",
+        "C-soc-naming-convention-transition"
+      ],
+      "unresolved": [
+        "Find a holiday that lost its shared date and record whether it lasted; the known reforms of the working week and the surveys of weekends concern ordinary days off, not holidays.",
+        "Keep the origin of a particular date, such as 25 December or 1 January, open until its historical sources are read."
+      ],
+      "sourceIds": [
+        "caplow1984-christmas-rules",
+        "centola2018-convention-tipping",
+        "social-systems-review",
+        "tewari2012-mela-wellbeing",
+        "wood2017-holiday-moods"
+      ]
+    },
+    {
       "id": "soc:human-societal-structures-scope",
       "name": "Structures of Human Society",
       "scope": "Human societal structures are a representation of specified relations, institutions and spatial aggregations, not one experimentally isolated ordering substance. Historical constitutive rules and observational urban indicators offer different evidence. Persistence across office holders, generations, territories and social strata needs its own longitudinal sampling; none is proved merely by calling society a pattern.",
@@ -1765,6 +1797,122 @@
       "metadataCheckedAt": "2026-11-04",
       "metadataUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140520/",
       "correctionCheck": "The declared accessible primary record was checked within the stated reading boundary. This is not exhaustive correction surveillance; unread supplements and unreplayed original data remain outside the admitted evidence."
+    },
+    {
+      "id": "wood2017-holiday-searches",
+      "sourceId": "wood2017-holiday-moods",
+      "studyType": "primary-observation",
+      "doi": "10.1038/s41598-017-18262-5",
+      "journal": "Scientific Reports",
+      "volume": "7",
+      "issue": "",
+      "pages": "17973",
+      "system": "Weekly Google searches in 129 countries from 2004 to 2014, with monthly birth records where they exist",
+      "preparation": "Take the weekly share of searches for the word 'sex' in each country, normalized by all searches. Group countries by majority religion and hemisphere. Average the years centered on Christmas week, on the week of Eid al-Fitr, which moves through the solar year, and on each solstice; compare the deviation of each of these weeks from the yearly mean. Compare with births shifted by nine months where monthly records exist.",
+      "observable": "Deviation of the search share in the holiday and solstice weeks from the country's yearly mean, and monthly birth rates",
+      "finding": "Of 80 majority-Christian countries 80% deviate upward (z > 1) in Christmas week, in both hemispheres; of 30 majority-Muslim countries 77% do so in the week of Eid al-Fitr. The northern countries that keep Christmas in early January show no rise around 25 December, and 14% of southern countries rise at the June solstice.",
+      "limitations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "Search volume stands for interest, not behaviour; birth records exist for only four southern countries, all majority Christian, and are unreliable for most majority-Muslim ones.",
+        "Free time, travel and media vary with the holiday week and are not separated from the holiday itself; other holidays, such as Easter and Thanksgiving, show no comparable rise.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "readExtent": "main-text-figures-legends-and-data-methods-supplement-unread",
+      "reviewedLocators": [
+        "Abstract and Results, Worldwide Variations in Sexual Interest, with Figures 1-3: country groups, hemispheres, solstice weeks and moving holidays",
+        "Discussion: cultural hypothesis, mood correlation and the stated limit on causality",
+        "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data"
+      ],
+      "metadataCheckedAt": "2026-11-04",
+      "metadataUrl": "https://www.nature.com/articles/s41598-017-18262-5",
+      "correctionCheck": "Crossref lists one correction (10.1038/s41598-018-22522-3, 2018). Its notice was read: one country is coloured wrongly in Figure 3 and the acknowledgements are incomplete; no number used here changes."
+    },
+    {
+      "id": "wood2017-holiday-tweets",
+      "sourceId": "wood2017-holiday-moods",
+      "studyType": "primary-observation",
+      "doi": "10.1038/s41598-017-18262-5",
+      "journal": "Scientific Reports",
+      "volume": "7",
+      "issue": "",
+      "pages": "17973",
+      "system": "A 10% sample of public tweets from Argentina, Australia, Brazil, Chile, Indonesia, Turkey and the USA, 2010-2014",
+      "preparation": "Score tweets with a word list rated for valence, arousal and dominance, leaving out the words of holiday greetings. Describe each week by the two components of the sentiment distribution that best characterize the holiday in that country, chosen without the search data, and compare every week of the year with the holiday week.",
+      "observable": "Weekly distribution of tweet sentiment and its similarity to the week of Christmas or Eid al-Fitr",
+      "finding": "In the three countries shown in the main text, the United States and Brazil at Christmas and Indonesia at Eid al-Fitr, the distribution shifts toward happier words and away from sad ones in the holiday week; in Brazil it also shifts toward calmer words. The holiday weeks of different years lie close together. In all seven countries, weeks whose mood resembles the holiday week have more of the searches studied in the same article (R2 of at least 0.38 for Christmas and 0.34 for Eid al-Fitr).",
+      "limitations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "The shift itself is shown for three countries; the other four are in the unread supplement. Words in public posts stand for mood, and the word list was translated only into Spanish and Portuguese.",
+        "The components are chosen to characterize the holiday, so the test is their repetition across years and countries, not a prediction made in advance. The authors state that causality needs further study.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "readExtent": "main-text-figures-legends-and-data-methods-supplement-unread",
+      "reviewedLocators": [
+        "Results, Trends in Holiday Moods, with Figure 4: Twitter sentiment in seven countries",
+        "Discussion: cultural hypothesis, mood correlation and the stated limit on causality",
+        "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data"
+      ],
+      "metadataCheckedAt": "2026-11-04",
+      "metadataUrl": "https://www.nature.com/articles/s41598-017-18262-5",
+      "correctionCheck": "Crossref lists one correction (10.1038/s41598-018-22522-3, 2018). Its notice was read: one country is coloured wrongly in Figure 3 and the acknowledgements are incomplete; no number used here changes."
+    },
+    {
+      "id": "caplow1984-middletown-christmas",
+      "sourceId": "caplow1984-christmas-rules",
+      "studyType": "primary-observation",
+      "doi": "10.1086/228017",
+      "journal": "American Journal of Sociology",
+      "volume": "89",
+      "issue": "6",
+      "pages": "1306-1323",
+      "system": "A random sample of 110 adults in Muncie, Indiana (Middletown), interviewed early in 1979 about Christmas 1978",
+      "preparation": "Ask each respondent how the household kept the previous Christmas and list every gift given and received. Infer from the uniformities which rules are followed, and look for any statement, authority or sanction that would enforce them.",
+      "observable": "Share of households and gifts that conform to each inferred rule, and the respondents' own awareness of the rule",
+      "finding": "Of 77 married respondents with children who were at home for Christmas, 76 put up a tree. Gifts to parents, children, spouses and the spouses of parents and children were given in about 90% of cases. More than nine-tenths of the gifts were handed over at gatherings. Respondents took these acts for voluntary, and the study found no agent that enforces the rules and no customary disapproval of those who neglect them.",
+      "limitations": [
+        "The complete text was read in an archived copy of the journal pages; the cells of Table 1 are only partly legible there and are used only as the text reports them. The interviews and the gift inventory were not reanalysed.",
+        "One American town and one Christmas, reported from memory; the rules are inferred by the author from uniform behaviour.",
+        "Nobody in the sample kept the holiday without these rules, so the study does not show whether the holiday would last without them.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "readExtent": "main-text-tables-partly-legible",
+      "reviewedLocators": [
+        "Pages 1306-1307: survey of 110 adults on Christmas 1978 and the inventory of gifts",
+        "Pages 1308-1316: the unwritten rules and the conformity with each of them, with Table 1",
+        "Pages 1316-1322: discussion of enforcement without visible means"
+      ],
+      "metadataCheckedAt": "2026-11-04",
+      "metadataUrl": "https://www.journals.uchicago.edu/doi/10.1086/228017",
+      "correctionCheck": "The declared accessible primary record was checked within the stated reading boundary. This is not exhaustive correction surveillance; unread supplements and unreplayed original data remain outside the admitted evidence."
+    },
+    {
+      "id": "tewari2012-magh-mela",
+      "sourceId": "tewari2012-mela-wellbeing",
+      "studyType": "primary-observation",
+      "doi": "10.1371/journal.pone.0047291",
+      "journal": "PLoS ONE",
+      "volume": "7",
+      "issue": "10",
+      "pages": "e47291",
+      "system": "416 pilgrims who stayed for the whole month of the 2011 Magh Mela at Allahabad and 127 comparable villagers who did not attend",
+      "preparation": "Interview both groups orally at home one month before the yearly festival and one month after it, with the same five-point questions on well-being and symptoms of ill-health. Compare the change between the groups, with age, gender, caste, marital status and education as covariates.",
+      "observable": "Self-reported well-being and symptoms of ill-health before and after the festival",
+      "finding": "Mean well-being rose from 3.35 to 3.62 among the pilgrims and stayed at 3.30 among the others (interaction F(1,533) = 6.23, p = .013). Symptoms of ill-health fell from 2.04 to 1.66 among the pilgrims and from 2.16 to 1.96 among the others (interaction p = .04).",
+      "limitations": [
+        "The abstract, introduction, methods and results were read in the publisher's PDF; the discussion was not used and the questionnaire data were not reanalysed.",
+        "Attendance was chosen, not assigned, so the pilgrims may differ from the others in ways that were not measured; 31% of the first sample was lost.",
+        "One festival, one year and self-report; belief, company, travel and the shared date are not separated.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "readExtent": "abstract-introduction-methods-and-results-of-the-publisher-pdf",
+      "reviewedLocators": [
+        "Abstract and Setting: the Magh Mela and its month-long pilgrims",
+        "Methods: participants, attrition, procedure and measures",
+        "Results: well-being and symptoms of ill-health, Table 1 and Figure 2"
+      ],
+      "metadataCheckedAt": "2026-11-04",
+      "metadataUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0047291",
+      "correctionCheck": "The declared accessible primary record was checked within the stated reading boundary. This is not exhaustive correction surveillance; unread supplements and unreplayed original data remain outside the admitted evidence."
     }
   ],
   "comparisons": [
@@ -2091,6 +2239,24 @@
       "claimIds": [
         "C-soc-social-exclusion-bold-association",
         "C-soc-social-exclusion-mechanism-boundary"
+      ]
+    },
+    {
+      "id": "soc:holiday-date-versus-season",
+      "candidate": "The yearly peak follows the holiday that a population keeps.",
+      "alternative": "The yearly peak follows the season, so it moves by half a year between the hemispheres and does not depend on religion.",
+      "sourceIds": [
+        "wood2017-holiday-moods"
+      ],
+      "discriminator": "Compare hemispheres that share a holiday, countries that keep Christmas in December or in January, and a holiday that moves through the solar year.",
+      "result": "specified-alternative-disfavored",
+      "limit": "The comparison concerns searches and, in few countries, births. It does not show which part of the holiday acts, and it says nothing on how the date of a holiday was first chosen.",
+      "assumptions": [
+        "Majority religion stands for the holiday that a country keeps.",
+        "The search share is comparable between weeks of one country."
+      ],
+      "claimIds": [
+        "C-soc-holiday-interest-follows-calendar"
       ]
     }
   ],

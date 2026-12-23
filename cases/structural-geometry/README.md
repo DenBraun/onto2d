@@ -58,16 +58,16 @@ authored in this milestone, not independent reviewer approval.
 ## Full Causal Emergence snapshot
 
 [source-lock.json](causal-emergence/source-lock.json) pins model ID, version,
-semantic root and manifest of the canonical 2026.12.13.0 release. The release
+semantic root and manifest of the canonical 2026.12.23.0 release. The release
 has two layers, and each layer has its own census with exact source record traces:
 
 - **Arising layer.** The [projection](causal-emergence/projection.json) includes
-  all 263 arisings and their 1098 causes. The
+  all 264 arisings and their 1105 causes. The
   [artifact](causal-emergence/artifact.json) holds the unit curvature census with
   dependency-type, necessity, ontological-role and level summaries.
 - **Technical layer.** The
   [technical projection](causal-emergence/technical-projection.json) includes all
-  2549 technical records and their 3699 descriptive and functional-support
+  2558 technical records and their 3708 descriptive and functional-support
   relations. The [technical artifact](causal-emergence/technical-artifact.json)
   holds level, relation-layer and relation-role summaries.
 

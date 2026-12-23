@@ -3,7 +3,7 @@
   "model": {
     "id": "causal-emergence",
     "name": "Causal Emergence — Canonical Reconstruction",
-    "version": "2026.12.13.0",
+    "version": "2026.12.23.0",
     "status": "research-reconstruction-partial"
   },
   "scope": {
@@ -782,7 +782,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/source-readiness.json",
-      "sha256": "54f699e1a286dc612fe7483fbd1fc5440a892bbb93836172c39dbb9a8dcb6a41",
+      "sha256": "e0cfd1226e1689d42ccd90c23b5149b7f94d811bf794ab26eab2200300e68f0d",
       "review": {
         "extent": "complete-internal-record",
         "locators": [
@@ -17023,7 +17023,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/social-systems-review.json",
-      "sha256": "c58ee96263eb31ae4ebb30418c2d0f1713d848159bc92e95451260b8e02f2026",
+      "sha256": "1075627b81e00f8bdfa2eecb83aecd8388bfffef6360db6d7a74c8b8cb2b491c",
       "review": {
         "extent": "complete-internal-source-contract",
         "locators": [
@@ -17055,7 +17055,8 @@
           "Scope contract: Sociogenesis of Shared Information Environments",
           "Scope contract: Transculturation and Hybridization of Traditions",
           "Scope contract: Mass Cognitive Distortion Regimes",
-          "Scope contract: Global Governance and Supranational Institutions"
+          "Scope contract: Global Governance and Supranational Institutions",
+          "Scope contract: Holidays and Collective Observances"
         ],
         "limit": "Current internal topic definitions and scope decisions; primary observations, interventions, model results and constitutive documents retain their declared reading limits. No independent scientific review, raw-data reproduction or universal construction sequence is claimed."
       }
@@ -17135,7 +17136,7 @@
       "doi": null,
       "url": null,
       "path": "references/canonical/arising-catalogue.json",
-      "sha256": "71d83fc8256d096a3c63ccca8f191c27248199e1b1189c9e5a4a30316c9303cb",
+      "sha256": "a0373dda8ef4fa2fc43ce84cff2d532a228aaf5888f191ebd5f8efdb5cabe692",
       "review": {
         "extent": "complete-author-catalogue",
         "locators": [
@@ -24415,6 +24416,81 @@
           "Author version 1201.2967v1, pages 3-4, Equations 2-4 and caption of Figure 4: efficiency corrections, the two spectrum assumptions and the 95 percent confidence upper limits"
         ],
         "limit": "Read the complete text and the figure captions of the four-page author version 1201.2967v1 from the text layer of the PDF. The figure images, the reference list and the published Physical Review Letters text were not reviewed. Earlier BESS flights enter the combined limit through their published results, which were not read. Efficiencies and survival probabilities come from the collaboration's simulation; no event data are reproduced here."
+      }
+    },
+    {
+      "id": "wood2017-holiday-moods",
+      "kind": "research-publication",
+      "title": "Human Sexual Cycles are Driven by Culture and Match Collective Moods",
+      "authors": [
+        "Ian B. Wood",
+        "Pedro L. Varela",
+        "Johan Bollen",
+        "Luis M. Rocha",
+        "Joana Gonçalves-Sá"
+      ],
+      "year": 2017,
+      "doi": "10.1038/s41598-017-18262-5",
+      "url": "https://www.nature.com/articles/s41598-017-18262-5",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "main-text-figures-legends-and-data-methods-supplement-unread",
+        "locators": [
+          "Abstract and Results, Worldwide Variations in Sexual Interest, with Figures 1-3: country groups, hemispheres, solstice weeks and moving holidays",
+          "Results, Trends in Holiday Moods, with Figure 4: Twitter sentiment in seven countries",
+          "Discussion: cultural hypothesis, mood correlation and the stated limit on causality",
+          "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data"
+        ],
+        "limit": "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed."
+      }
+    },
+    {
+      "id": "caplow1984-christmas-rules",
+      "kind": "research-publication",
+      "title": "Rule Enforcement Without Visible Means: Christmas Gift Giving in Middletown",
+      "authors": [
+        "Theodore Caplow"
+      ],
+      "year": 1984,
+      "doi": "10.1086/228017",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/228017",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "main-text-tables-partly-legible",
+        "locators": [
+          "Pages 1306-1307: survey of 110 adults on Christmas 1978 and the inventory of gifts",
+          "Pages 1308-1316: the unwritten rules and the conformity with each of them, with Table 1",
+          "Pages 1316-1322: discussion of enforcement without visible means"
+        ],
+        "limit": "The complete text was read in an archived copy of the journal pages; the cells of Table 1 are only partly legible there and are used only as the text reports them. The interviews and the gift inventory were not reanalysed."
+      }
+    },
+    {
+      "id": "tewari2012-mela-wellbeing",
+      "kind": "research-publication",
+      "title": "Participation in Mass Gatherings Can Benefit Well-Being: Longitudinal and Control Data from a North Indian Hindu Pilgrimage Event",
+      "authors": [
+        "Shruti Tewari",
+        "Sammyh Khan",
+        "Nick Hopkins",
+        "Narayanan Srinivasan",
+        "Stephen Reicher"
+      ],
+      "year": 2012,
+      "doi": "10.1371/journal.pone.0047291",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0047291",
+      "path": null,
+      "sha256": null,
+      "review": {
+        "extent": "abstract-introduction-methods-and-results-of-the-publisher-pdf",
+        "locators": [
+          "Abstract and Setting: the Magh Mela and its month-long pilgrims",
+          "Methods: participants, attrition, procedure and measures",
+          "Results: well-being and symptoms of ill-health, Table 1 and Figure 2"
+        ],
+        "limit": "The abstract, introduction, methods and results were read in the publisher's PDF; the discussion was not used and the questionnaire data were not reanalysed."
       }
     }
   ],
@@ -139738,6 +139814,359 @@
         "bess2012-polar-search",
         "planck2018-primordial-inference"
       ]
+    },
+    {
+      "id": "M-soc-wood2017-holiday-searches",
+      "kind": "method",
+      "statement": "Take the weekly share of searches for the word 'sex' in each country, normalized by all searches. Group countries by majority religion and hemisphere. Average the years centered on Christmas week, on the week of Eid al-Fitr, which moves through the solar year, and on each solstice; compare the deviation of each of these weeks from the yearly mean. Compare with births shifted by nine months where monthly records exist.",
+      "scope": "Weekly Google searches in 129 countries from 2004 to 2014, with monthly birth records where they exist",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Abstract and Results, Worldwide Variations in Sexual Interest, with Figures 1-3: country groups, hemispheres, solstice weeks and moving holidays",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "Search volume stands for interest, not behaviour; birth records exist for only four southern countries, all majority Christian, and are unreliable for most majority-Muslim ones.",
+        "Free time, travel and media vary with the holiday week and are not separated from the holiday itself; other holidays, such as Easter and Thanksgiving, show no comparable rise.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "contextIds": [
+        "wood2017-holiday-searches"
+      ]
+    },
+    {
+      "id": "M-soc-wood2017-holiday-tweets",
+      "kind": "method",
+      "statement": "Score tweets with a word list rated for valence, arousal and dominance, leaving out the words of holiday greetings. Describe each week by the two components of the sentiment distribution that best characterize the holiday in that country, chosen without the search data, and compare every week of the year with the holiday week.",
+      "scope": "A 10% sample of public tweets from Argentina, Australia, Brazil, Chile, Indonesia, Turkey and the USA, 2010-2014",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Results, Trends in Holiday Moods, with Figure 4: Twitter sentiment in seven countries",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "The shift itself is shown for three countries; the other four are in the unread supplement. Words in public posts stand for mood, and the word list was translated only into Spanish and Portuguese.",
+        "The components are chosen to characterize the holiday, so the test is their repetition across years and countries, not a prediction made in advance. The authors state that causality needs further study.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "contextIds": [
+        "wood2017-holiday-tweets"
+      ]
+    },
+    {
+      "id": "C-soc-holiday-interest-follows-calendar",
+      "kind": "review-finding",
+      "statement": "The yearly peak in the searches studied falls in Christmas week in most majority-Christian countries north and south of the equator, and in the week of Eid al-Fitr in most majority-Muslim countries, although that week moves through the seasons. Countries that keep Christmas in January show no peak in late December. The peak follows the date that a population keeps, not the season.",
+      "scope": "Weekly Google searches in 129 countries from 2004 to 2014, with monthly birth records where they exist",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Abstract and Results, Worldwide Variations in Sexual Interest, with Figures 1-3: country groups, hemispheres, solstice weeks and moving holidays",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "Search volume stands for interest, not behaviour; birth records exist for only four southern countries, all majority Christian, and are unreliable for most majority-Muslim ones.",
+        "Free time, travel and media vary with the holiday week and are not separated from the holiday itself; other holidays, such as Easter and Thanksgiving, show no comparable rise.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "contextIds": [
+        "wood2017-holiday-searches"
+      ]
+    },
+    {
+      "id": "C-soc-holiday-mood-shift",
+      "kind": "review-finding",
+      "statement": "In the week of Christmas in the United States and Brazil, and of Eid al-Fitr in Indonesia, public posts shift toward happier words, and the same shift returns with the holiday from year to year. The measurement is of words in public posts, not of the feelings of individuals.",
+      "scope": "A 10% sample of public tweets from Argentina, Australia, Brazil, Chile, Indonesia, Turkey and the USA, 2010-2014",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Results, Trends in Holiday Moods, with Figure 4: Twitter sentiment in seven countries",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "The shift itself is shown for three countries; the other four are in the unread supplement. Words in public posts stand for mood, and the word list was translated only into Spanish and Portuguese.",
+        "The components are chosen to characterize the holiday, so the test is their repetition across years and countries, not a prediction made in advance. The authors state that causality needs further study.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "contextIds": [
+        "wood2017-holiday-tweets"
+      ]
+    },
+    {
+      "id": "M-soc-caplow1984-middletown-christmas",
+      "kind": "method",
+      "statement": "Ask each respondent how the household kept the previous Christmas and list every gift given and received. Infer from the uniformities which rules are followed, and look for any statement, authority or sanction that would enforce them.",
+      "scope": "A random sample of 110 adults in Muncie, Indiana (Middletown), interviewed early in 1979 about Christmas 1978",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1306-1307: survey of 110 adults on Christmas 1978 and the inventory of gifts",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1308-1316: the unwritten rules and the conformity with each of them, with Table 1",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1316-1322: discussion of enforcement without visible means",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The complete text was read in an archived copy of the journal pages; the cells of Table 1 are only partly legible there and are used only as the text reports them. The interviews and the gift inventory were not reanalysed.",
+        "One American town and one Christmas, reported from memory; the rules are inferred by the author from uniform behaviour.",
+        "Nobody in the sample kept the holiday without these rules, so the study does not show whether the holiday would last without them.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "contextIds": [
+        "caplow1984-middletown-christmas"
+      ]
+    },
+    {
+      "id": "C-soc-christmas-unwritten-rules",
+      "kind": "review-finding",
+      "statement": "In one American town almost everyone kept the same unwritten rules of Christmas, such as who puts up a tree and who must receive a gift, although nobody enforced them and few knew that they were following rules. The author compares them with the rules of a language.",
+      "scope": "A random sample of 110 adults in Muncie, Indiana (Middletown), interviewed early in 1979 about Christmas 1978",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1306-1307: survey of 110 adults on Christmas 1978 and the inventory of gifts",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1308-1316: the unwritten rules and the conformity with each of them, with Table 1",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1316-1322: discussion of enforcement without visible means",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The complete text was read in an archived copy of the journal pages; the cells of Table 1 are only partly legible there and are used only as the text reports them. The interviews and the gift inventory were not reanalysed.",
+        "One American town and one Christmas, reported from memory; the rules are inferred by the author from uniform behaviour.",
+        "Nobody in the sample kept the holiday without these rules, so the study does not show whether the holiday would last without them.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "contextIds": [
+        "caplow1984-middletown-christmas"
+      ]
+    },
+    {
+      "id": "M-soc-tewari2012-magh-mela",
+      "kind": "method",
+      "statement": "Interview both groups orally at home one month before the yearly festival and one month after it, with the same five-point questions on well-being and symptoms of ill-health. Compare the change between the groups, with age, gender, caste, marital status and education as covariates.",
+      "scope": "416 pilgrims who stayed for the whole month of the 2011 Magh Mela at Allahabad and 127 comparable villagers who did not attend",
+      "status": "method-contract",
+      "citations": [
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Abstract and Setting: the Magh Mela and its month-long pilgrims",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Methods: participants, attrition, procedure and measures",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Results: well-being and symptoms of ill-health, Table 1 and Figure 2",
+          "role": "method",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The abstract, introduction, methods and results were read in the publisher's PDF; the discussion was not used and the questionnaire data were not reanalysed.",
+        "Attendance was chosen, not assigned, so the pilgrims may differ from the others in ways that were not measured; 31% of the first sample was lost.",
+        "One festival, one year and self-report; belief, company, travel and the shared date are not separated.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "contextIds": [
+        "tewari2012-magh-mela"
+      ]
+    },
+    {
+      "id": "C-soc-festival-wellbeing-rise",
+      "kind": "review-finding",
+      "statement": "People who spent the month of a yearly Hindu festival together reported higher well-being a month after it than a month before it, while comparable villagers who stayed at home reported no change. The comparison is not a randomized one.",
+      "scope": "416 pilgrims who stayed for the whole month of the 2011 Magh Mela at Allahabad and 127 comparable villagers who did not attend",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Abstract and Setting: the Magh Mela and its month-long pilgrims",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Methods: participants, attrition, procedure and measures",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        },
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Results: well-being and symptoms of ill-health, Table 1 and Figure 2",
+          "role": "supports",
+          "note": "Only the declared passage, population, preparation and observable support this statement; interpretation and extrapolation remain distinct."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "The abstract, introduction, methods and results were read in the publisher's PDF; the discussion was not used and the questionnaire data were not reanalysed.",
+        "Attendance was chosen, not assigned, so the pilgrims may differ from the others in ways that were not measured; 31% of the first sample was lost.",
+        "One festival, one year and self-report; belief, company, travel and the shared date are not separated.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "contextIds": [
+        "tewari2012-magh-mela"
+      ]
+    },
+    {
+      "id": "D-soc-holidays-scope-scope",
+      "kind": "author-definition",
+      "statement": "A holiday is an observance that a group keeps together on a date its members expect one another to keep. Christmas and New Year are instances of it, not separate arisings. The scope is represented here by the unwritten rules of one town's Christmas, the public mood and searches of holiday weeks in many countries, and well-being before and after one yearly festival. A replaceable naming convention from a laboratory stands beside them as the simplest form of a shared agreement. These sources describe how holidays are kept and what goes with them; none of them observes a holiday arising.",
+      "scope": "Declared definition and preparation-specific evidence, not a universal level or construction mechanism.",
+      "status": "definition",
+      "citations": [
+        {
+          "sourceId": "social-systems-review",
+          "locator": "Scope contract: Holidays and Collective Observances",
+          "role": "supports",
+          "note": "Internal topic representation and scoped decisions; empirical findings retain their original publication and preparation identities."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "Find a holiday that lost its shared date and record whether it lasted; the known reforms of the working week and the surveys of weekends concern ordinary days off, not holidays.",
+        "Keep the origin of a particular date, such as 25 December or 1 January, open until its historical sources are read.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ]
+    },
+    {
+      "id": "CE-7.26-6.6-public-mood-shifts-in-the-holiday-week",
+      "kind": "review-finding",
+      "statement": "Wood et al. scored a 10% sample of public tweets from seven countries between 2010 and 2014 for valence, arousal and dominance, leaving out the words of holiday greetings. In the week of Christmas in the United States and Brazil, and of Eid al-Fitr in Indonesia, the distribution shifts toward happier words and away from sad ones, and the weeks of the same holiday in different years lie close together. The shift goes with the date that the country keeps, not with a season: Christmas falls in winter in one of these countries and in summer in another, and Eid al-Fitr moves through the year. This is evidence for Holidays and Collective Observances → Emotional and Affective Processing in the modulation role: affect exists throughout the year, and its public expression changes in the week of the holiday.",
+      "scope": "Cause 7.26 > 6.6 (modulation): sentiment of words in public tweets by week, shown for three of the seven countries studied; it shows a change that returns with the holiday, not the feelings of individuals and not which part of the holiday produces the change.",
+      "status": "publication-supported",
+      "citations": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Results, Trends in Holiday Moods, with Figure 4: Twitter sentiment in seven countries",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data",
+          "role": "supports",
+          "note": "Support is restricted to the recorded preparation, read extent and observable."
+        }
+      ],
+      "checkIds": [],
+      "limitations": [
+        "An observation without a manipulated holiday; free time, travel and media vary with the same week. The authors state that causality needs further study.",
+        "Words in public posts stand for mood, and the sentiment components were chosen to characterize the holiday.",
+        "The supplementary methods and the raw series were not read or reanalysed."
+      ],
+      "contextIds": [
+        "wood2017-holiday-tweets"
+      ]
     }
   ],
   "entities": [
@@ -211409,6 +211838,285 @@
         "The baryon density is a parameter of the base LambdaCDM fit to the temperature and polarization spectra; it is not a count of baryons and does not by itself show that the baryons are matter and not antimatter.",
         "A bounded reading of two separate studies; it is not a combined fit, and neither study tests the quantity of the other."
       ]
+    },
+    {
+      "id": "soc:wood2017-holiday-searches-context",
+      "name": "wood2017-holiday-searches: acquisition context",
+      "kind": "context",
+      "description": "Take the weekly share of searches for the word 'sex' in each country, normalized by all searches. Group countries by majority religion and hemisphere. Average the years centered on Christmas week, on the week of Eid al-Fitr, which moves through the solar year, and on each solstice; compare the deviation of each of these weeks from the yearly mean. Compare with births shifted by nine months where monthly records exist.",
+      "claimIds": [
+        "M-soc-wood2017-holiday-searches"
+      ],
+      "status": "definition",
+      "sourceCoordinates": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Abstract and Results, Worldwide Variations in Sexual Interest, with Figures 1-3: country groups, hemispheres, solstice weeks and moving holidays"
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality"
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data"
+        }
+      ],
+      "openObligations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "Search volume stands for interest, not behaviour; birth records exist for only four southern countries, all majority Christian, and are unreliable for most majority-Muslim ones.",
+        "Free time, travel and media vary with the holiday week and are not separated from the holiday itself; other holidays, such as Easter and Thanksgiving, show no comparable rise.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
+    },
+    {
+      "id": "soc:wood2017-holiday-tweets-context",
+      "name": "wood2017-holiday-tweets: acquisition context",
+      "kind": "context",
+      "description": "Score tweets with a word list rated for valence, arousal and dominance, leaving out the words of holiday greetings. Describe each week by the two components of the sentiment distribution that best characterize the holiday in that country, chosen without the search data, and compare every week of the year with the holiday week.",
+      "claimIds": [
+        "M-soc-wood2017-holiday-tweets"
+      ],
+      "status": "definition",
+      "sourceCoordinates": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Results, Trends in Holiday Moods, with Figure 4: Twitter sentiment in seven countries"
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality"
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data"
+        }
+      ],
+      "openObligations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "The shift itself is shown for three countries; the other four are in the unread supplement. Words in public posts stand for mood, and the word list was translated only into Spanish and Portuguese.",
+        "The components are chosen to characterize the holiday, so the test is their repetition across years and countries, not a prediction made in advance. The authors state that causality needs further study.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
+    },
+    {
+      "id": "soc:holiday-interest-follows-calendar",
+      "name": "The yearly peak follows the holiday, not the season",
+      "kind": "scoped-process",
+      "description": "The yearly peak in the searches studied falls in Christmas week in most majority-Christian countries north and south of the equator, and in the week of Eid al-Fitr in most majority-Muslim countries, although that week moves through the seasons. Countries that keep Christmas in January show no peak in late December. The peak follows the date that a population keeps, not the season.",
+      "claimIds": [
+        "C-soc-holiday-interest-follows-calendar",
+        "M-soc-wood2017-holiday-searches"
+      ],
+      "status": "evidence-scoped",
+      "sourceCoordinates": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Abstract and Results, Worldwide Variations in Sexual Interest, with Figures 1-3: country groups, hemispheres, solstice weeks and moving holidays"
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality"
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data"
+        }
+      ],
+      "openObligations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "Search volume stands for interest, not behaviour; birth records exist for only four southern countries, all majority Christian, and are unreliable for most majority-Muslim ones.",
+        "Free time, travel and media vary with the holiday week and are not separated from the holiday itself; other holidays, such as Easter and Thanksgiving, show no comparable rise.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
+    },
+    {
+      "id": "soc:holiday-mood-shift",
+      "name": "Shift of public mood in the holiday week",
+      "kind": "scoped-process",
+      "description": "In the week of Christmas in the United States and Brazil, and of Eid al-Fitr in Indonesia, public posts shift toward happier words, and the same shift returns with the holiday from year to year. The measurement is of words in public posts, not of the feelings of individuals.",
+      "claimIds": [
+        "C-soc-holiday-mood-shift",
+        "M-soc-wood2017-holiday-tweets"
+      ],
+      "status": "evidence-scoped",
+      "sourceCoordinates": [
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Results, Trends in Holiday Moods, with Figure 4: Twitter sentiment in seven countries"
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Discussion: cultural hypothesis, mood correlation and the stated limit on causality"
+        },
+        {
+          "sourceId": "wood2017-holiday-moods",
+          "locator": "Methods: Google Trends data, country selection, centered calendars, birth data, ANEW scores and Twitter data"
+        }
+      ],
+      "openObligations": [
+        "The main text, the figure legends and the data sections of the Methods were read in the publisher's PDF. The supplementary tables, figures and methods, the raw search and tweet series and the eigenmood computation were not read or replayed.",
+        "The shift itself is shown for three countries; the other four are in the unread supplement. Words in public posts stand for mood, and the word list was translated only into Spanish and Portuguese.",
+        "The components are chosen to characterize the holiday, so the test is their repetition across years and countries, not a prediction made in advance. The authors state that causality needs further study.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
+    },
+    {
+      "id": "soc:caplow1984-middletown-christmas-context",
+      "name": "caplow1984-middletown-christmas: acquisition context",
+      "kind": "context",
+      "description": "Ask each respondent how the household kept the previous Christmas and list every gift given and received. Infer from the uniformities which rules are followed, and look for any statement, authority or sanction that would enforce them.",
+      "claimIds": [
+        "M-soc-caplow1984-middletown-christmas"
+      ],
+      "status": "definition",
+      "sourceCoordinates": [
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1306-1307: survey of 110 adults on Christmas 1978 and the inventory of gifts"
+        },
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1308-1316: the unwritten rules and the conformity with each of them, with Table 1"
+        },
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1316-1322: discussion of enforcement without visible means"
+        }
+      ],
+      "openObligations": [
+        "The complete text was read in an archived copy of the journal pages; the cells of Table 1 are only partly legible there and are used only as the text reports them. The interviews and the gift inventory were not reanalysed.",
+        "One American town and one Christmas, reported from memory; the rules are inferred by the author from uniform behaviour.",
+        "Nobody in the sample kept the holiday without these rules, so the study does not show whether the holiday would last without them.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
+    },
+    {
+      "id": "soc:christmas-unwritten-rules",
+      "name": "Christmas rules kept without enforcement",
+      "kind": "scoped-process",
+      "description": "In one American town almost everyone kept the same unwritten rules of Christmas, such as who puts up a tree and who must receive a gift, although nobody enforced them and few knew that they were following rules. The author compares them with the rules of a language.",
+      "claimIds": [
+        "C-soc-christmas-unwritten-rules",
+        "M-soc-caplow1984-middletown-christmas"
+      ],
+      "status": "evidence-scoped",
+      "sourceCoordinates": [
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1306-1307: survey of 110 adults on Christmas 1978 and the inventory of gifts"
+        },
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1308-1316: the unwritten rules and the conformity with each of them, with Table 1"
+        },
+        {
+          "sourceId": "caplow1984-christmas-rules",
+          "locator": "Pages 1316-1322: discussion of enforcement without visible means"
+        }
+      ],
+      "openObligations": [
+        "The complete text was read in an archived copy of the journal pages; the cells of Table 1 are only partly legible there and are used only as the text reports them. The interviews and the gift inventory were not reanalysed.",
+        "One American town and one Christmas, reported from memory; the rules are inferred by the author from uniform behaviour.",
+        "Nobody in the sample kept the holiday without these rules, so the study does not show whether the holiday would last without them.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
+    },
+    {
+      "id": "soc:tewari2012-magh-mela-context",
+      "name": "tewari2012-magh-mela: acquisition context",
+      "kind": "context",
+      "description": "Interview both groups orally at home one month before the yearly festival and one month after it, with the same five-point questions on well-being and symptoms of ill-health. Compare the change between the groups, with age, gender, caste, marital status and education as covariates.",
+      "claimIds": [
+        "M-soc-tewari2012-magh-mela"
+      ],
+      "status": "definition",
+      "sourceCoordinates": [
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Abstract and Setting: the Magh Mela and its month-long pilgrims"
+        },
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Methods: participants, attrition, procedure and measures"
+        },
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Results: well-being and symptoms of ill-health, Table 1 and Figure 2"
+        }
+      ],
+      "openObligations": [
+        "The abstract, introduction, methods and results were read in the publisher's PDF; the discussion was not used and the questionnaire data were not reanalysed.",
+        "Attendance was chosen, not assigned, so the pilgrims may differ from the others in ways that were not measured; 31% of the first sample was lost.",
+        "One festival, one year and self-report; belief, company, travel and the shared date are not separated.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
+    },
+    {
+      "id": "soc:festival-wellbeing-rise",
+      "name": "Well-being before and after a yearly festival",
+      "kind": "scoped-process",
+      "description": "People who spent the month of a yearly Hindu festival together reported higher well-being a month after it than a month before it, while comparable villagers who stayed at home reported no change. The comparison is not a randomized one.",
+      "claimIds": [
+        "C-soc-festival-wellbeing-rise",
+        "M-soc-tewari2012-magh-mela"
+      ],
+      "status": "evidence-scoped",
+      "sourceCoordinates": [
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Abstract and Setting: the Magh Mela and its month-long pilgrims"
+        },
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Methods: participants, attrition, procedure and measures"
+        },
+        {
+          "sourceId": "tewari2012-mela-wellbeing",
+          "locator": "Results: well-being and symptoms of ill-health, Table 1 and Figure 2"
+        }
+      ],
+      "openObligations": [
+        "The abstract, introduction, methods and results were read in the publisher's PDF; the discussion was not used and the questionnaire data were not reanalysed.",
+        "Attendance was chosen, not assigned, so the pilgrims may differ from the others in ways that were not measured; 31% of the first sample was lost.",
+        "One festival, one year and self-report; belief, company, travel and the shared date are not separated.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
+    },
+    {
+      "id": "soc:holidays-scope",
+      "name": "Holidays and Collective Observances: reviewed scope",
+      "kind": "definition",
+      "description": "A holiday is an observance that a group keeps together on a date its members expect one another to keep. Christmas and New Year are instances of it, not separate arisings. The scope is represented here by the unwritten rules of one town's Christmas, the public mood and searches of holiday weeks in many countries, and well-being before and after one yearly festival. A replaceable naming convention from a laboratory stands beside them as the simplest form of a shared agreement. These sources describe how holidays are kept and what goes with them; none of them observes a holiday arising.",
+      "claimIds": [
+        "D-soc-holidays-scope-scope",
+        "C-soc-christmas-unwritten-rules",
+        "C-soc-holiday-interest-follows-calendar",
+        "C-soc-holiday-mood-shift",
+        "C-soc-festival-wellbeing-rise",
+        "C-soc-naming-convention-transition"
+      ],
+      "status": "definition",
+      "sourceCoordinates": [
+        {
+          "sourceId": "social-systems-review",
+          "locator": "Scope contract: Holidays and Collective Observances"
+        }
+      ],
+      "openObligations": [
+        "Find a holiday that lost its shared date and record whether it lasted; the known reforms of the working week and the surveys of weekends concern ordinary days off, not holidays.",
+        "Keep the origin of a particular date, such as 25 December or 1 January, open until its historical sources are read.",
+        "Source reconstruction is not independent scientific review, raw-data replay or experimental reproduction. Irreducibility and a unique social construction sequence are not established."
+      ],
+      "level": 7
     }
   ],
   "rules": [
@@ -264873,6 +265581,126 @@
         "bess2012-polar-search",
         "planck2018-primordial-inference"
       ]
+    },
+    {
+      "id": "social-systems:wood2017-holiday-searches-measures-holiday-interest-follows-calendar",
+      "source": "soc:wood2017-holiday-searches-context",
+      "target": "soc:holiday-interest-follows-calendar",
+      "kind": "descriptive",
+      "role": "measurement-context",
+      "assertion": "This preparation fixes the sampled units, conditions, manipulation or observation and measured endpoint; the link is representational, not a physical prerequisite.",
+      "claimIds": [
+        "M-soc-wood2017-holiday-searches",
+        "C-soc-holiday-interest-follows-calendar"
+      ],
+      "contextIds": [
+        "wood2017-holiday-searches"
+      ]
+    },
+    {
+      "id": "social-systems:wood2017-holiday-tweets-measures-holiday-mood-shift",
+      "source": "soc:wood2017-holiday-tweets-context",
+      "target": "soc:holiday-mood-shift",
+      "kind": "descriptive",
+      "role": "measurement-context",
+      "assertion": "This preparation fixes the sampled units, conditions, manipulation or observation and measured endpoint; the link is representational, not a physical prerequisite.",
+      "claimIds": [
+        "M-soc-wood2017-holiday-tweets",
+        "C-soc-holiday-mood-shift"
+      ],
+      "contextIds": [
+        "wood2017-holiday-tweets"
+      ]
+    },
+    {
+      "id": "social-systems:caplow1984-middletown-christmas-measures-christmas-unwritten-rules",
+      "source": "soc:caplow1984-middletown-christmas-context",
+      "target": "soc:christmas-unwritten-rules",
+      "kind": "descriptive",
+      "role": "measurement-context",
+      "assertion": "This preparation fixes the sampled units, conditions, manipulation or observation and measured endpoint; the link is representational, not a physical prerequisite.",
+      "claimIds": [
+        "M-soc-caplow1984-middletown-christmas",
+        "C-soc-christmas-unwritten-rules"
+      ],
+      "contextIds": [
+        "caplow1984-middletown-christmas"
+      ]
+    },
+    {
+      "id": "social-systems:tewari2012-magh-mela-measures-festival-wellbeing-rise",
+      "source": "soc:tewari2012-magh-mela-context",
+      "target": "soc:festival-wellbeing-rise",
+      "kind": "descriptive",
+      "role": "measurement-context",
+      "assertion": "This preparation fixes the sampled units, conditions, manipulation or observation and measured endpoint; the link is representational, not a physical prerequisite.",
+      "claimIds": [
+        "M-soc-tewari2012-magh-mela",
+        "C-soc-festival-wellbeing-rise"
+      ],
+      "contextIds": [
+        "tewari2012-magh-mela"
+      ]
+    },
+    {
+      "id": "social-systems:soc-christmas-unwritten-rules-qualifies-holidays-scope",
+      "source": "soc:christmas-unwritten-rules",
+      "target": "soc:holidays-scope",
+      "kind": "descriptive",
+      "role": "definition-dependency",
+      "assertion": "This source-bound record qualifies the topic scope without converting a finding, null, model or hypothesis into a necessary physical dependency.",
+      "claimIds": [
+        "D-soc-holidays-scope-scope",
+        "C-soc-christmas-unwritten-rules"
+      ]
+    },
+    {
+      "id": "social-systems:soc-holiday-interest-follows-calendar-qualifies-holidays-scope",
+      "source": "soc:holiday-interest-follows-calendar",
+      "target": "soc:holidays-scope",
+      "kind": "descriptive",
+      "role": "definition-dependency",
+      "assertion": "This source-bound record qualifies the topic scope without converting a finding, null, model or hypothesis into a necessary physical dependency.",
+      "claimIds": [
+        "D-soc-holidays-scope-scope",
+        "C-soc-holiday-interest-follows-calendar"
+      ]
+    },
+    {
+      "id": "social-systems:soc-holiday-mood-shift-qualifies-holidays-scope",
+      "source": "soc:holiday-mood-shift",
+      "target": "soc:holidays-scope",
+      "kind": "descriptive",
+      "role": "definition-dependency",
+      "assertion": "This source-bound record qualifies the topic scope without converting a finding, null, model or hypothesis into a necessary physical dependency.",
+      "claimIds": [
+        "D-soc-holidays-scope-scope",
+        "C-soc-holiday-mood-shift"
+      ]
+    },
+    {
+      "id": "social-systems:soc-festival-wellbeing-rise-qualifies-holidays-scope",
+      "source": "soc:festival-wellbeing-rise",
+      "target": "soc:holidays-scope",
+      "kind": "descriptive",
+      "role": "definition-dependency",
+      "assertion": "This source-bound record qualifies the topic scope without converting a finding, null, model or hypothesis into a necessary physical dependency.",
+      "claimIds": [
+        "D-soc-holidays-scope-scope",
+        "C-soc-festival-wellbeing-rise"
+      ]
+    },
+    {
+      "id": "social-systems:soc-naming-convention-transition-qualifies-holidays-scope",
+      "source": "soc:naming-convention-transition",
+      "target": "soc:holidays-scope",
+      "kind": "descriptive",
+      "role": "definition-dependency",
+      "assertion": "This source-bound record qualifies the topic scope without converting a finding, null, model or hypothesis into a necessary physical dependency.",
+      "claimIds": [
+        "D-soc-holidays-scope-scope",
+        "C-soc-naming-convention-transition"
+      ]
     }
   ],
   "interactionCases": [
@@ -282858,6 +283686,62 @@
         "soc:opposing-view-democratic-null",
         "soc:opposing-view-exposure-input",
         "soc:opposing-view-republican-shift"
+      ],
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "openObligations": []
+    },
+    {
+      "id": "arising:7.26",
+      "code": "7.26",
+      "name": "Holidays and Collective Observances",
+      "summary": "Pattern-level observance that a group keeps together on a shared date because its members expect it of one another.",
+      "description": "Holidays and Collective Observances denotes the admissible pattern-level recurrence of occasions that a group sets apart from ordinary time and keeps together. Within Level 7 this arising consists of a shared practice, a shared occasion that gives it meaning, and a shared date on which each member keeps the observance because the others are expected to keep it. It is not one celebration, not the belief or story that first motivated it, and not an institution that decrees a day off: any of these may change while the observance goes on. Within SOMA this arising is classified as a pattern because its identity lies in the return of the same coordinated occasion across years and generations of participants rather than in one episode, one bounded object or a property of single individuals. Christmas and New Year are instances of this arising. Many observances take their rhythm from the year or the moon, which lie outside the group; this dependency is mandatory and its cause is not yet in the graph. Once established, the observance acts back on the people who keep it, on their mood and on their sense of belonging.",
+      "level": 7,
+      "phase": 2,
+      "typeRole": 2,
+      "cluster": "l7-norms-culture",
+      "domain": "behaviour-society",
+      "disciplines": [
+        10,
+        36,
+        7,
+        15
+      ],
+      "status": "hypothesized",
+      "evidenceCoverage": "published-findings",
+      "requirements": {
+        "mustCover": [
+          0,
+          4,
+          7,
+          12
+        ],
+        "shouldCover": [
+          10
+        ],
+        "optionalCover": [
+          9
+        ]
+      },
+      "anchorIds": [
+        "soc:holidays-scope"
+      ],
+      "memberIds": [
+        "soc:caplow1984-middletown-christmas-context",
+        "soc:christmas-unwritten-rules",
+        "soc:festival-wellbeing-rise",
+        "soc:holiday-interest-follows-calendar",
+        "soc:holiday-mood-shift",
+        "soc:holidays-scope",
+        "soc:tewari2012-magh-mela-context",
+        "soc:wood2017-holiday-searches-context",
+        "soc:wood2017-holiday-tweets-context"
       ],
       "sourceCoordinates": [
         {
@@ -316127,6 +317011,43 @@
       ]
     },
     {
+      "id": "cause:7.26>6.6",
+      "parent": "arising:7.26",
+      "child": "arising:6.6",
+      "causalDirections": [
+        1
+      ],
+      "interactionModes": [
+        3
+      ],
+      "dependencyType": 4,
+      "necessity": "contextual",
+      "ontologicalRole": "modulation",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "supported",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [
+        "CE-7.26-6.6-public-mood-shifts-in-the-holiday-week"
+      ],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": []
+    },
+    {
       "id": "cause:6.0>6.7",
       "parent": "arising:6.0",
       "child": "arising:6.7",
@@ -322876,6 +323797,44 @@
       ]
     },
     {
+      "id": "cause:7.26>7.19",
+      "parent": "arising:7.26",
+      "child": "arising:7.19",
+      "causalDirections": [
+        2
+      ],
+      "interactionModes": [
+        2
+      ],
+      "dependencyType": 4,
+      "necessity": "enabling",
+      "ontologicalRole": "modulation",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 7.26 changes the operating regime of arising 7.19 without being required for its formation or persistence.",
+        "Read the full text of Khan et al. 2016 (10.1111/pops.12260), a before-and-after study of pilgrims and comparable people who stayed at home, before citing it for this cause."
+      ]
+    },
+    {
       "id": "cause:7.5>7.20",
       "parent": "arising:7.5",
       "child": "arising:7.20",
@@ -324151,6 +325110,195 @@
         "contextIds": []
       },
       "openObligations": []
+    },
+    {
+      "id": "cause:7.2>7.26",
+      "parent": "arising:7.2",
+      "child": "arising:7.26",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        0,
+        4
+      ],
+      "dependencyType": 0,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 7.26 does not first form without arising 7.2."
+      ]
+    },
+    {
+      "id": "cause:7.12>7.26",
+      "parent": "arising:7.12",
+      "child": "arising:7.26",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        3,
+        4
+      ],
+      "dependencyType": 7,
+      "necessity": "necessary",
+      "ontologicalRole": "arising",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 7.26 does not first form without arising 7.12."
+      ]
+    },
+    {
+      "id": "cause:7.8>7.26",
+      "parent": "arising:7.8",
+      "child": "arising:7.26",
+      "causalDirections": [
+        0
+      ],
+      "interactionModes": [
+        1,
+        2
+      ],
+      "dependencyType": 4,
+      "necessity": "necessary",
+      "ontologicalRole": "maintenance",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 7.26, once formed, does not persist without arising 7.8.",
+        "Find an observance that lost its shared date or the mutual expectation to keep it, and record whether it lasted."
+      ]
+    },
+    {
+      "id": "cause:7.19>7.26",
+      "parent": "arising:7.19",
+      "child": "arising:7.26",
+      "causalDirections": [
+        2
+      ],
+      "interactionModes": [
+        2
+      ],
+      "dependencyType": 7,
+      "necessity": "contextual",
+      "ontologicalRole": "modulation",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 7.19 changes the operating regime of arising 7.26 without being required for its formation or persistence."
+      ]
+    },
+    {
+      "id": "cause:7.10>7.26",
+      "parent": "arising:7.10",
+      "child": "arising:7.26",
+      "causalDirections": [
+        2
+      ],
+      "interactionModes": [
+        1
+      ],
+      "dependencyType": 10,
+      "necessity": "contextual",
+      "ontologicalRole": "modulation",
+      "carrier": {
+        "group": null,
+        "type": null,
+        "nMin": null,
+        "nCrit": null,
+        "nSat": null
+      },
+      "weight": null,
+      "status": "author-hypothesis",
+      "sourceCoordinates": [
+        {
+          "sourceId": "arising-catalogue",
+          "locator": "Complete catalogue"
+        }
+      ],
+      "claimIds": [],
+      "evidence": {
+        "relationIds": [],
+        "contextIds": []
+      },
+      "openObligations": [
+        "Show that arising 7.10 changes the operating regime of arising 7.26 without being required for its formation or persistence."
+      ]
     }
   ]
 }

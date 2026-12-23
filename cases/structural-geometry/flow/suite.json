@@ -1,5 +1,5 @@
 {
-  "artifactHash": "sha256:f94963a74c07c7e5719315951eaea8038b5d76bcf8a26ff994d2c082a8dfb3c1",
+  "artifactHash": "sha256:6dbeda01442828e1fd5373e3994e0ba935fccf1cf492c66daf6b1ec9b35c5373",
   "edgeCalculations": 1299,
   "runs": [
     {
@@ -653,7 +653,7 @@
       ]
     },
     {
-      "artifactHash": "sha256:83ead3a7b810762e229d660a76f9ff360105dd3a326c7aa1ae17676c34cdd89f",
+      "artifactHash": "sha256:17302da98981d7f59013891bd3402890070ee7a392d26031f8ee6335d0fa29e5",
       "boundaryEdgeCount": 41,
       "edgeCount": 23,
       "file": "artifacts/causal-emergence-level-zero-definitions.json",
@@ -704,7 +704,7 @@
       "id": "causal-emergence-level-zero-definitions",
       "nodeCount": 29,
       "removedEdgeIds": [],
-      "requestHash": "sha256:c2fe0a37ad5b5c7307e2b763fbd5eb25d0ffd66da11f21aa445746300e179b0d",
+      "requestHash": "sha256:2f45b626ce6243c0ad1e62e99e6e3382a9e0126714b3a93d88678108bbdf0ce4",
       "stateCount": 7,
       "termination": {
         "cyclePeriod": null,
@@ -768,7 +768,7 @@
       ]
     },
     {
-      "artifactHash": "sha256:72bbffb1492f7b3339fa1096ef76fe64cb182b885d56e53a14ef2484b5acce07",
+      "artifactHash": "sha256:db3fd04eae6a24be04029d49ba7635500949a273df647da8c00ae0b663118f23",
       "boundaryEdgeCount": 15,
       "edgeCount": 49,
       "file": "artifacts/causal-emergence-level-zero-rules.json",
@@ -818,7 +818,7 @@
       "id": "causal-emergence-level-zero-rules",
       "nodeCount": 35,
       "removedEdgeIds": [],
-      "requestHash": "sha256:2181cfac54609df99fd1c46dc0b2fe04463cdc683e4556bd741b2d9cb8f0bfff",
+      "requestHash": "sha256:46f3967008b706ea05eff4604050c5e793605315e983b0d2f8f3a05e42e50dd4",
       "stateCount": 6,
       "termination": {
         "cyclePeriod": null,

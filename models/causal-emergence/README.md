@@ -1,8 +1,8 @@
 # Causal Emergence
 
-The current canonical graph is `2026.12.13.0`: 263 arisings and 1098 causes in
-the outer layer, 2549 technical records and 3699 connections, 3408 claims and
-891 sources.
+The current canonical graph is `2026.12.23.0`: 264 arisings and 1105 causes in
+the outer layer, 2558 technical records and 3708 connections, 3418 claims and
+894 sources.
 It is a partial research reconstruction with explicit evidence limits, not a
 validated universal emergence hierarchy.
 

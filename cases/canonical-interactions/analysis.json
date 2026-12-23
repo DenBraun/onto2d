@@ -13,7 +13,7 @@
     },
     {
       "path": "references/canonical/graph.json",
-      "sha256": "1b4f93feeb1f33699011253a5aa20066e1b337c98cc8ac5b9e7bdc30fbdb8d97"
+      "sha256": "ba7ed18c5849129194bc18a7691847c14239be54beb286ccadb1b96edae9fff2"
     },
     {
       "path": "references/canonical/retinal-review.json",
@@ -57,11 +57,11 @@
     },
     {
       "path": "references/canonical/social-systems-review.json",
-      "sha256": "c58ee96263eb31ae4ebb30418c2d0f1713d848159bc92e95451260b8e02f2026"
+      "sha256": "1075627b81e00f8bdfa2eecb83aecd8388bfffef6360db6d7a74c8b8cb2b491c"
     },
     {
       "path": "references/canonical/schema.json",
-      "sha256": "9e13d33df772d31663e8513045264104c7e8fb0be66bc88b78bff1701b7588cb"
+      "sha256": "b9737b5a03ceb11477c6e298b7c4968840c064c8cd05964c8a3fa68494f2fead"
     },
     {
       "path": "models/causal-emergence/canonical/interactions.mjs",

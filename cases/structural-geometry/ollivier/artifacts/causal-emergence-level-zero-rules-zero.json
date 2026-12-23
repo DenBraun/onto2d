@@ -3,12 +3,12 @@
     "id": "structural-ollivier",
     "version": "1"
   },
-  "artifactHash": "sha256:78a85a3985472a02586cecdced1856eefa110290f75f6fd3164b7e91c3ff5c90",
+  "artifactHash": "sha256:07725542a721beaf1ca7a934a761eb7f0cbc085d4f7970a4d97deb426476dcdb",
   "model": {
-    "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
+    "manifestHash": "sha256:4ef5d8b13ff457968a6e4736e0d01a7610d7021cf0f209e600d587947a09192b",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
-    "modelVersion": "2026.12.13.0"
+    "modelRootHash": "sha256:0fc15d429e8c4e58905212ae1649ec461652d24ef645f2f840159fbf2b8fd53a",
+    "modelVersion": "2026.12.23.0"
   },
   "request": {
     "analysis": {
@@ -456,10 +456,10 @@
       ]
     },
     "model": {
-      "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
+      "manifestHash": "sha256:4ef5d8b13ff457968a6e4736e0d01a7610d7021cf0f209e600d587947a09192b",
       "modelId": "causal-emergence",
-      "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
-      "modelVersion": "2026.12.13.0"
+      "modelRootHash": "sha256:0fc15d429e8c4e58905212ae1649ec461652d24ef645f2f840159fbf2b8fd53a",
+      "modelVersion": "2026.12.23.0"
     },
     "parameters": {
       "edgeIds": [
@@ -1380,13 +1380,13 @@
         ]
       }
     ],
-    "projectionHash": "sha256:ff8f23be3136f24588f2b82b9335a49ed727d735d80a156c0d9b60b3dde13427",
-    "requestHash": "sha256:7f303bd344bdd4e7e4dfca8cdfe2bec88144844bf60c99467b60cade2017bd6a",
+    "projectionHash": "sha256:03eee28d5cb1e685376a1936af895a8906a75bc7f757e555d82a3d6e13c21de1",
+    "requestHash": "sha256:7ca0ee633553150819cfaaeb2ce7ceddf048477380a7941b2ff4171fe9b94cc8",
     "schemaVersion": "1",
     "scope": {
       "boundaryEdgeCount": 15,
-      "excludedEdgeCount": 3650,
-      "excludedNodeCount": 2514,
+      "excludedEdgeCount": 3659,
+      "excludedNodeCount": 2523,
       "kind": "induced",
       "nodeIds": [
         "R-ensemble",
@@ -1431,10 +1431,10 @@
       "method": "integer-successive-shortest-path-primal-dual-v1",
       "version": "1"
     },
-    "sourceProjectionHash": "sha256:a4805be2917e310a6ddc9a8f806892e8d8100a0d89f8bd1f66869b6f92374073"
+    "sourceProjectionHash": "sha256:d554ae3ddf928f9e7923ad2b8cdf55fe853ceb212d06ed88214c556173fd07af"
   },
   "response": {
-    "requestHash": "sha256:7f303bd344bdd4e7e4dfca8cdfe2bec88144844bf60c99467b60cade2017bd6a",
+    "requestHash": "sha256:7ca0ee633553150819cfaaeb2ce7ceddf048477380a7941b2ff4171fe9b94cc8",
     "schemaVersion": "1",
     "solutions": [
       {

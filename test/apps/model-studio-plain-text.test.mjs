@@ -210,9 +210,9 @@ test("a name that is no study key stays byte-identical", () => {
 });
 
 test("over the release's names, only study keys change and they all read as words", () => {
-  assert.equal(technicalNames.length, 2549);
+  assert.equal(technicalNames.length, 2558);
   const changed = technicalNames.filter((name) => recordDisplayName(name) !== name);
-  assert.equal(changed.length, 216);
+  assert.equal(changed.length, 220);
   for (const node of graph.nodes.filter((candidate) => candidate.layer === "arising")) assert.equal(recordDisplayName(node.name), node.name, "No arising is touched");
   const key = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)+: /;
   assert.deepEqual([...technicalNames].filter((name) => !key.test(name) && /^[a-z0-9]+-/.test(name) && recordDisplayName(name) !== name), [], "A name that does not open with a key stays");
@@ -231,7 +231,7 @@ test("over the release's names, only study keys change and they all read as word
   assert.equal(new Set(technicalNames.map(recordDisplayName)).size, new Set(technicalNames).size, "Two records keep two names");
   const suffixes = new Map();
   for (const name of changed) suffixes.set(name.slice(name.lastIndexOf(": ") + 2), (suffixes.get(name.slice(name.lastIndexOf(": ") + 2)) ?? 0) + 1);
-  assert.deepEqual(Object.fromEntries(suffixes), { "acquisition context": 176, preparation: 19, "bounded result": 19, "fitted task-performance structure": 2 });
+  assert.deepEqual(Object.fromEntries(suffixes), { "acquisition context": 180, preparation: 19, "bounded result": 19, "fitted task-performance structure": 2 });
 });
 
 test("the study a name opens with is one the record cites, by the name of an author or of the trial", async () => {
@@ -250,7 +250,7 @@ test("the study a name opens with is one the record cites, by the name of an aut
       checked += 1;
     }
   }
-  assert.equal(checked, 216 - 3, "Every study lead is checked; three names of one study open with what was aged");
+  assert.equal(checked, 220 - 3, "Every study lead is checked; three names of one study open with what was aged");
 });
 
 test("a record id before a colon still reads as its name, and a longer id does not", () => {
@@ -282,7 +282,7 @@ test("the flat list finds a record by the name a reader sees and by its declared
       ordered.push(...page.items.map((node) => node.name.toLowerCase()));
       offset = page.nextOffset;
     }
-    assert.equal(ordered.length, 2549);
+    assert.equal(ordered.length, 2558);
     assert.deepEqual(ordered, [...ordered].sort((left, right) => (left < right ? -1 : left > right ? 1 : 0)));
     assert.ok(ordered.indexOf("aged peritonitis: acquisition context") < ordered.indexOf("albring 2012, four re-exposures: acquisition context"), "A dropped prefix does not decide the order");
   } finally { presentation.close(); }

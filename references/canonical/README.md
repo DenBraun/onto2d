@@ -10,7 +10,7 @@ A mathematical definition, an observation, an intervention and a hypothesis
 have separate roles. Published results are not independent reproductions.
 
 The outer layer is the [arising model](../../docs/architecture/ARISING_MODEL.md): the
-263 arisings of the author's catalogue, on levels 0-7, joined by 1098 causes. 446
+264 arisings of the author's catalogue, on levels 0-7, joined by 1105 causes. 447
 causes are supported by primary studies of the cause evidence ledger, and 15
 Level-0 causes hold inside a declared model; the others remain author hypotheses
 until evidence supports them. The
@@ -18,11 +18,11 @@ until evidence supports them. The
 are bound author sources. Every technical record below belongs to the subgraph of
 exactly one arising on its own level.
 
-The technical layer contains 2549 records and 3699 connections. The graph holds
-3408 claims, 466 of them cause evidence, and 891 sources. Of the connections, 194
+The technical layer contains 2558 records and 3708 connections. The graph holds
+3418 claims, 467 of them cause evidence, and 894 sources. Of the connections, 194
 are [reviewed bridges](BRIDGES.md) that join evidence
 islands inside a level and across levels, including Level 0 and Level 1. With them the
-graph forms two weakly connected components: one with 2543 records on all eight levels
+graph forms two weakly connected components: one with 2552 records on all eight levels
 and a six-record redox-reporter island for which no supported bridge was found.
 Bridges state shared definitions, measurement principles, interpretation boundaries
 and topic scopes; they establish no construction, causation or level order.
@@ -43,6 +43,9 @@ hormonal, immune, airway and subjective outcomes.
 In the social-systems review, experiments, observations, simulations and
 constitutive documents retain separate roles. Open empirical questions and
 unread materials remain attached to their sources.
+Holidays have a topic scope of their own: published studies describe how they are
+kept and how public mood shifts in the holiday week, while the causes of their
+arising stay author hypotheses and the dependency on the year stays open.
 Level-2 surface radiometry and propagation retain their finite model and
 measurement boundaries.
 The Level-3 biochemical scopes include existing retinal photochemistry.

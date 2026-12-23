@@ -414,7 +414,7 @@
       "level": 7,
       "domain": "behaviour-society",
       "name": "Norms, identity and cultural evolution",
-      "definition": "Social norms, social identity, cultural and linguistic evolution, cultural transmission, the hybridization of traditions, and the feedback through which social environments shape individual neural regimes."
+      "definition": "Social norms, social identity, cultural and linguistic evolution, cultural transmission, the hybridization of traditions, holidays, and the feedback through which social environments shape individual neural regimes."
     },
     {
       "id": "l7-information-environments",
@@ -22595,6 +22595,19 @@
           "Necessity": "contextual",
           "DependencyType": 4,
           "OntologicalRole": "modulation"
+        },
+        {
+          "ParentCode": "7.26",
+          "CausalDirections": [
+            1
+          ],
+          "InteractionModes": [
+            3
+          ],
+          "Weight": null,
+          "Necessity": "contextual",
+          "DependencyType": 4,
+          "OntologicalRole": "modulation"
         }
       ]
     },
@@ -27202,6 +27215,19 @@
             "N_crit": 1,
             "N_sat": null
           }
+        },
+        {
+          "ParentCode": "7.26",
+          "CausalDirections": [
+            2
+          ],
+          "InteractionModes": [
+            2
+          ],
+          "Weight": null,
+          "Necessity": "enabling",
+          "DependencyType": 4,
+          "OntologicalRole": "modulation"
         }
       ]
     },
@@ -28050,6 +28076,107 @@
           "Weight": null,
           "Necessity": "contextual",
           "DependencyType": 11,
+          "OntologicalRole": "modulation"
+        }
+      ]
+    },
+    {
+      "Code": "7.26",
+      "Name": "Holidays and Collective Observances",
+      "ShortDescription": "Pattern-level observance that a group keeps together on a shared date because its members expect it of one another.",
+      "Description": "Holidays and Collective Observances denotes the admissible pattern-level recurrence of occasions that a group sets apart from ordinary time and keeps together. Within Level 7 this arising consists of a shared practice, a shared occasion that gives it meaning, and a shared date on which each member keeps the observance because the others are expected to keep it. It is not one celebration, not the belief or story that first motivated it, and not an institution that decrees a day off: any of these may change while the observance goes on. Within SOMA this arising is classified as a pattern because its identity lies in the return of the same coordinated occasion across years and generations of participants rather than in one episode, one bounded object or a property of single individuals. Christmas and New Year are instances of this arising. Many observances take their rhythm from the year or the moon, which lie outside the group; this dependency is mandatory and its cause is not yet in the graph. Once established, the observance acts back on the people who keep it, on their mood and on their sense of belonging.",
+      "Level": 7,
+      "Phase": 2,
+      "TypeRole": 2,
+      "Science": [
+        10,
+        36,
+        7,
+        15
+      ],
+      "ScientificStatus": "hypothesized",
+      "Requirements": {
+        "MustCover": [
+          0,
+          4,
+          7,
+          12
+        ],
+        "ShouldCover": [
+          10
+        ],
+        "OptionalCover": [
+          9
+        ]
+      },
+      "Cluster": "l7-norms-culture",
+      "Parents": [
+        {
+          "ParentCode": "7.2",
+          "CausalDirections": [
+            0
+          ],
+          "InteractionModes": [
+            0,
+            4
+          ],
+          "Weight": null,
+          "Necessity": "necessary",
+          "DependencyType": 0,
+          "OntologicalRole": "arising"
+        },
+        {
+          "ParentCode": "7.12",
+          "CausalDirections": [
+            0
+          ],
+          "InteractionModes": [
+            3,
+            4
+          ],
+          "Weight": null,
+          "Necessity": "necessary",
+          "DependencyType": 7,
+          "OntologicalRole": "arising"
+        },
+        {
+          "ParentCode": "7.8",
+          "CausalDirections": [
+            0
+          ],
+          "InteractionModes": [
+            1,
+            2
+          ],
+          "Weight": null,
+          "Necessity": "necessary",
+          "DependencyType": 4,
+          "OntologicalRole": "maintenance"
+        },
+        {
+          "ParentCode": "7.19",
+          "CausalDirections": [
+            2
+          ],
+          "InteractionModes": [
+            2
+          ],
+          "Weight": null,
+          "Necessity": "contextual",
+          "DependencyType": 7,
+          "OntologicalRole": "modulation"
+        },
+        {
+          "ParentCode": "7.10",
+          "CausalDirections": [
+            2
+          ],
+          "InteractionModes": [
+            1
+          ],
+          "Weight": null,
+          "Necessity": "contextual",
+          "DependencyType": 10,
           "OntologicalRole": "modulation"
         }
       ]

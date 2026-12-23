@@ -35185,6 +35185,16 @@
         "relationLayer": "descriptive",
         "role": "measurement-context"
       },
+      "id": "social-systems:caplow1984-middletown-christmas-measures-christmas-unwritten-rules",
+      "source": "soc:caplow1984-middletown-christmas-context",
+      "sourceRecordHash": "sha256:6f31927491dcec42988431f0309aeaf02a1714b9efdd58f0d5bf5d9a7192b659",
+      "target": "soc:christmas-unwritten-rules"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "measurement-context"
+      },
       "id": "social-systems:carter2013-social-sharing-measures-bat-generalized-sharing-null",
       "source": "soc:carter2013-social-sharing-context",
       "sourceRecordHash": "sha256:feba82129ee5753ff8d934a84f64165a56936cda0dbc47c4a9899f0f4f1f88b3",
@@ -36075,6 +36085,16 @@
         "relationLayer": "descriptive",
         "role": "definition-dependency"
       },
+      "id": "social-systems:soc-christmas-unwritten-rules-qualifies-holidays-scope",
+      "source": "soc:christmas-unwritten-rules",
+      "sourceRecordHash": "sha256:49bbd91966c1db2cfc7b6a6d33546303719c81f68f0e9d12863b32fd851b410e",
+      "target": "soc:holidays-scope"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "definition-dependency"
+      },
       "id": "social-systems:soc-collective-choice-model-qualifies-collective-decision-scope",
       "source": "soc:collective-choice-model",
       "sourceRecordHash": "sha256:0b78ed06c523e62a325bb6aac75a7aa862d2c826cd04ca03b8577bb06001fa77",
@@ -36215,6 +36235,16 @@
         "relationLayer": "descriptive",
         "role": "definition-dependency"
       },
+      "id": "social-systems:soc-festival-wellbeing-rise-qualifies-holidays-scope",
+      "source": "soc:festival-wellbeing-rise",
+      "sourceRecordHash": "sha256:f8abc829d55fceea014c6f60b3653d6aed426ff32f41961f616733dd18a61a0d",
+      "target": "soc:holidays-scope"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "definition-dependency"
+      },
       "id": "social-systems:soc-fish-hierarchy-context-qualifies-animal-social-organization-scope",
       "source": "soc:fish-hierarchy-context",
       "sourceRecordHash": "sha256:c4d27f389c6e9f164233c87b299c89ae0908d6b358e107658d97e53272e5c4e1",
@@ -36299,6 +36329,26 @@
       "source": "soc:fish-untrained-input",
       "sourceRecordHash": "sha256:14d7178c0111ed888fb3fc86bd25534187937cf474f4b27af235084a03c09f46",
       "target": "soc:collective-decision-scope"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "definition-dependency"
+      },
+      "id": "social-systems:soc-holiday-interest-follows-calendar-qualifies-holidays-scope",
+      "source": "soc:holiday-interest-follows-calendar",
+      "sourceRecordHash": "sha256:44c11737c528b0524613cbc8ef68bf11f0ecf60b87999e5d1ce83e9dcd8e16ba",
+      "target": "soc:holidays-scope"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "definition-dependency"
+      },
+      "id": "social-systems:soc-holiday-mood-shift-qualifies-holidays-scope",
+      "source": "soc:holiday-mood-shift",
+      "sourceRecordHash": "sha256:170599997660157aa54607d7611630a6f16c20a9e1b6a3ff708ec3adc38ab8e9",
+      "target": "soc:holidays-scope"
     },
     {
       "attributes": {
@@ -36459,6 +36509,16 @@
       "source": "soc:minimal-group-allocation",
       "sourceRecordHash": "sha256:88a914904b4ef4db34393ac8a2e626f7c55ee54b706fb06e0c03569f26749f91",
       "target": "soc:social-identity-scope"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "definition-dependency"
+      },
+      "id": "social-systems:soc-naming-convention-transition-qualifies-holidays-scope",
+      "source": "soc:naming-convention-transition",
+      "sourceRecordHash": "sha256:2293bfeb740fed70d12e469d2203258c7838817f2ea3279b9369b4a6e9726281",
+      "target": "soc:holidays-scope"
     },
     {
       "attributes": {
@@ -36895,6 +36955,16 @@
         "relationLayer": "descriptive",
         "role": "measurement-context"
       },
+      "id": "social-systems:tewari2012-magh-mela-measures-festival-wellbeing-rise",
+      "source": "soc:tewari2012-magh-mela-context",
+      "sourceRecordHash": "sha256:e580a51ef2142676b5ad9661ec612c19ac66c5292cc660dc23cd49b59795d9b8",
+      "target": "soc:festival-wellbeing-rise"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "measurement-context"
+      },
       "id": "social-systems:vosoughi2018-factchecked-cascades-measures-diffusion-belief-mechanism-boundary",
       "source": "soc:vosoughi2018-factchecked-cascades-context",
       "sourceRecordHash": "sha256:24055760d376f314438d04c9ef65be61117189e83b58a6a583166308e9b15a8c",
@@ -36929,6 +36999,26 @@
       "source": "soc:watts2007-diffusion-model-scope-context",
       "sourceRecordHash": "sha256:507285b19c0c460a3898f9167928468128c63f851489fe949e8d4eec4cddc38e",
       "target": "soc:influentials-model-boundary"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "measurement-context"
+      },
+      "id": "social-systems:wood2017-holiday-searches-measures-holiday-interest-follows-calendar",
+      "source": "soc:wood2017-holiday-searches-context",
+      "sourceRecordHash": "sha256:48b52d9b2ec7f5016c42568aa5dce41a6171100af14ad4b96d65bc23981afa90",
+      "target": "soc:holiday-interest-follows-calendar"
+    },
+    {
+      "attributes": {
+        "relationLayer": "descriptive",
+        "role": "measurement-context"
+      },
+      "id": "social-systems:wood2017-holiday-tweets-measures-holiday-mood-shift",
+      "source": "soc:wood2017-holiday-tweets-context",
+      "sourceRecordHash": "sha256:c131f324d6ec080a22c9ec2fb6015e84e43a1921fff71e8fa9199f77a2ddd7e5",
+      "target": "soc:holiday-mood-shift"
     },
     {
       "attributes": {
@@ -36992,10 +37082,10 @@
     }
   ],
   "model": {
-    "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
+    "manifestHash": "sha256:4ef5d8b13ff457968a6e4736e0d01a7610d7021cf0f209e600d587947a09192b",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
-    "modelVersion": "2026.12.13.0"
+    "modelRootHash": "sha256:0fc15d429e8c4e58905212ae1649ec461652d24ef645f2f840159fbf2b8fd53a",
+    "modelVersion": "2026.12.23.0"
   },
   "nodes": [
     {
@@ -59000,6 +59090,15 @@
         "scientificStatus": "definition",
         "typeRole": "context"
       },
+      "id": "soc:caplow1984-middletown-christmas-context",
+      "sourceRecordHash": "sha256:432d1bf1c1370604f0208836e53d0e20e0b9c4c76f202e52d0db8d756289e39e"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "definition",
+        "typeRole": "context"
+      },
       "id": "soc:carter2013-social-sharing-context",
       "sourceRecordHash": "sha256:1930419cc59533073d234a87b85067350157da1f6e635a750a5ecc5871dd3324"
     },
@@ -59029,6 +59128,15 @@
       },
       "id": "soc:chase2002-social-protocol-context",
       "sourceRecordHash": "sha256:9e8ba055905cf2bb603e7a33ef4903ba0bb8bf1cc0567331cbefd314974008e3"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
+      "id": "soc:christmas-unwritten-rules",
+      "sourceRecordHash": "sha256:c66f9338031ad8afd6ff08bd59bed83e65213d66ba34ec3b0176cf123be7850c"
     },
     {
       "attributes": {
@@ -59198,6 +59306,15 @@
         "scientificStatus": "evidence-scoped",
         "typeRole": "scoped-process"
       },
+      "id": "soc:festival-wellbeing-rise",
+      "sourceRecordHash": "sha256:4983b0268f24c1116c2a766ef110a4e404f274f47c9254284bfde4726d322dbc"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
       "id": "soc:fish-hierarchy-context",
       "sourceRecordHash": "sha256:7a19a5d8a9cc714d7e92c2ab0f949297bed52908606993b14148f4dcf4a28b59"
     },
@@ -59281,6 +59398,33 @@
       },
       "id": "soc:herrmann2008-fixed-group-games-context",
       "sourceRecordHash": "sha256:19907d81dc5584ac463ab9ba3badb6e01d4e5c531b5ec67c50b6c3ad43f0da67"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
+      "id": "soc:holiday-interest-follows-calendar",
+      "sourceRecordHash": "sha256:c3d6e107625f9896108d5a5d235a438ff2b3591ca30e5338a35c4c41927fee88"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "evidence-scoped",
+        "typeRole": "scoped-process"
+      },
+      "id": "soc:holiday-mood-shift",
+      "sourceRecordHash": "sha256:c7cc8823056f42e1ec6886e15c103a012b8a71cbdbf5f18e4f56e3cb30bc34f5"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "definition",
+        "typeRole": "definition"
+      },
+      "id": "soc:holidays-scope",
+      "sourceRecordHash": "sha256:8d3955c001a57f2713629daeb802aec2b3a4e18ea2445f8c16fae4a054bc7ce7"
     },
     {
       "attributes": {
@@ -59700,6 +59844,15 @@
       "attributes": {
         "level": 7,
         "scientificStatus": "definition",
+        "typeRole": "context"
+      },
+      "id": "soc:tewari2012-magh-mela-context",
+      "sourceRecordHash": "sha256:e95fb8cbec5c706688af2833ff57a26042dc7125bca6f70efd065fa6e03cf9fd"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "definition",
         "typeRole": "definition"
       },
       "id": "soc:transculturation-scope",
@@ -59812,6 +59965,24 @@
       },
       "id": "soc:watts2007-diffusion-model-scope-context",
       "sourceRecordHash": "sha256:eb7a50411fd250f50376b45b85321f963eb2d81f5cb84a25795474c0c7cc8ab6"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "definition",
+        "typeRole": "context"
+      },
+      "id": "soc:wood2017-holiday-searches-context",
+      "sourceRecordHash": "sha256:506236f76ecaf1242566f80e5b08db8ee72338a307a64f356e6fb67f06775203"
+    },
+    {
+      "attributes": {
+        "level": 7,
+        "scientificStatus": "definition",
+        "typeRole": "context"
+      },
+      "id": "soc:wood2017-holiday-tweets-context",
+      "sourceRecordHash": "sha256:0c2cfb6dbd5fc7b9e77a8f8cf31d2ce91c8cd812974bbb786af021b1e7e49d91"
     },
     {
       "attributes": {
@@ -59971,6 +60142,6 @@
     "version": "1"
   },
   "policyHash": "sha256:5fdcca9c8f1e3094f577c0959a9313dc58249de0c078907d780966446dc503e5",
-  "projectionHash": "sha256:a4805be2917e310a6ddc9a8f806892e8d8100a0d89f8bd1f66869b6f92374073",
+  "projectionHash": "sha256:d554ae3ddf928f9e7923ad2b8cdf55fe853ceb212d06ed88214c556173fd07af",
   "schemaVersion": "1"
 }
