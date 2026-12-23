@@ -3,8 +3,8 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { evidenceTint, fitNamesColumns, fitTableMap, levelRangeText, shortDomainName, tableMapRows, tileGap } from "../../apps/model-studio/table-map.js";
 
-// The real counts of the release causal-emergence@2026.12.13.0: phases of levels 0 to 7.
-const ROWS = [[5, 7, 10, 3], [15, 15, 9, 1], [3, 9, 14, 0], [3, 4, 35, 6], [1, 3, 27, 4], [0, 4, 29, 1], [1, 6, 19, 2], [1, 4, 14, 7]];
+// The real counts of the release causal-emergence@2026.12.23.0: phases of levels 0 to 7.
+const ROWS = [[5, 7, 10, 3], [15, 15, 9, 1], [3, 9, 14, 0], [3, 4, 35, 6], [1, 3, 27, 4], [0, 4, 29, 1], [1, 6, 19, 2], [1, 4, 15, 7]];
 const settings = { rows: ROWS, gap: tileGap, labelWidth: 112, headHeight: 22, minColumn: [122, 94, 132, 148] };
 
 // Room for the grid at each viewport: the stage less its panels and the chrome around the grid.

@@ -229,7 +229,7 @@ test("the views where lines crossed the headings, in the real release, now keep 
     return isJsonValueTable(value) ? decodeJsonValueTable(value) : value;
   };
   const view = createModelView({ nodes: await json("nodes.json"), edges: await json("edges.json") });
-  for (const focusId of ["arising:7.8", "arising:7.6"]) {
+  for (const focusId of ["arising:6.19", "arising:7.10"]) {
     const projection = view.neighborhood({ focusId, depth: 3, direction: "both", maxNodes: 72, maxEdges: 260 });
     const layers = neighbourhoodLayers(projection);
     const layout = layoutLayeredGraph({

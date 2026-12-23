@@ -68,9 +68,9 @@ const direct = (filters = {}) => openWork({ arisings, causesOf: (id) => byChild.
 
 test("each tab counts its own section of the release", () => {
   const { panel } = openWorkPage();
-  assert.deepEqual(["causes", "categories", "unsupported", "obligations"].map((key) => tabCount(panel, key)), ["637", "103", "72", "45"]);
+  assert.deepEqual(["causes", "categories", "unsupported", "obligations"].map((key) => tabCount(panel, key)), ["643", "104", "73", "45"]);
   const { counts } = direct();
-  assert.deepEqual([counts.causes, counts.categories, counts.unsupported, counts.obligations], [637, 103, 72, 45]);
+  assert.deepEqual([counts.causes, counts.categories, counts.unsupported, counts.obligations], [643, 104, 73, 45]);
 });
 
 test("every section the page lists is one openWork computes", () => {
@@ -95,7 +95,7 @@ test("each section draws its own rows, a page at a time", async () => {
   const { panel } = openWorkPage({ section: "causes" });
   assert.deepEqual(rows(panel).map((row) => Boolean(row.dataset.edgeId)).slice(0, 2), [true, true], "A cause row names its cause in the data, not on screen");
   const more = panel.querySelector(".work-more").querySelector("button");
-  assert.match(more.textContent, /^Show 100 more100 of 637$/);
+  assert.match(more.textContent, /^Show 100 more100 of 643$/);
   await more.fire("click");
   assert.equal(rows(panel).length, 200, "Show more adds the next page");
   assert.equal(new Set(rows(panel).map((row) => row.dataset.edgeId)).size, 200, "and no line twice");
@@ -127,7 +127,7 @@ test("the Domain filter narrows them too, and the filters' own controls say what
   const domain = table.domains[0].value;
   const { panel, elements, state, addressed } = openWorkPage({ section: "unsupported", domain });
   const narrowed = direct({ domain });
-  assert.ok(narrowed.counts.causes < 637);
+  assert.ok(narrowed.counts.causes < 643);
   assert.equal(tabCount(panel, "causes"), String(narrowed.counts.causes));
   assert.equal(rows(panel).length, Math.min(100, narrowed.counts.unsupported));
   assert.equal(elements["graph-subtitle"].textContent, table.domains[0].name);

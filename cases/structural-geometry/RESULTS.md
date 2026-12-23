@@ -1,6 +1,6 @@
 # Causal Emergence: descriptive geometry of the canonical graph
 
-Source: complete verified `causal-emergence@2026.12.13.0`, the canonical graph,
+Source: complete verified `causal-emergence@2026.12.23.0`, the canonical graph,
 pinned by [source-lock.json](causal-emergence/source-lock.json).
 The release has two layers ([arising model](../../docs/architecture/ARISING_MODEL.md)).
 The outer layer holds the arisings of the author's catalogue, joined by their
@@ -17,17 +17,17 @@ a cause, directed from the cause to the arising it conditions.
 
 | Quantity | Frozen result |
 |---|---:|
-| Nodes | 263 |
-| Edges | 1098 |
-| Negative-curvature edges | 1071 |
+| Nodes | 264 |
+| Edges | 1105 |
+| Negative-curvature edges | 1078 |
 | Zero-curvature edges | 23 |
 | Positive-curvature edges | 4 |
 | Minimum | -38 |
 | Maximum | 1 |
-| Exact mean | -7886 / 1098 |
+| Exact mean | -7960 / 1105 |
 
 The [artifact](causal-emergence/artifact.json) has hash
-`sha256:6aa76fb507f5e2c0d16271b8370e2e33a8e99416ef267b508fb82114eae7838c`.
+`sha256:e4d0e53000f8910cf4326ee3b565b42298fe46466380e345ee1e5b460f3304b6`.
 It includes:
 
 - every edge and node value;
@@ -37,7 +37,7 @@ It includes:
 
 No edge was sampled or filtered out.
 
-Of the 1098 causes, 446 are supported by primary studies and 15 inside a declared
+Of the 1105 causes, 447 are supported by primary studies and 15 inside a declared
 model, and the rest remain author hypotheses. The census weighs every cause alike. It therefore describes the
 shape of the proposed causal structure, not its support.
 
@@ -62,15 +62,15 @@ causes enter its source, and 29 causes leave its target.
 
 | Ontological role | Causes | Curvature sum | Minimum | Maximum |
 |---|---:|---:|---:|---:|
-| `arising` | 675 | -4628 | -31 | 1 |
-| `maintenance` | 110 | -932 | -38 | 0 |
-| `modulation` | 313 | -2326 | -26 | 0 |
+| `arising` | 677 | -4647 | -31 | 1 |
+| `maintenance` | 111 | -942 | -38 | 0 |
+| `modulation` | 317 | -2371 | -26 | 0 |
 
 | Necessity | Causes | Curvature sum |
 |---|---:|---:|
-| `necessary` | 611 | -4195 |
-| `enabling` | 320 | -2377 |
-| `contextual` | 153 | -1219 |
+| `necessary` | 614 | -4226 |
+| `enabling` | 321 | -2400 |
+| `contextual` | 156 | -1239 |
 | `optional` | 14 | -95 |
 
 Causes leaving Level 4 sum to -1855 over 202 causes, and causes leaving Level 3
@@ -81,8 +81,8 @@ of arising stand out:
   +98: it has 4 causes and 29 dependents. Next are Chemical Bonding and Molecular
   Formation (2.3, +96) and Hydrogen Bonds (2.7, +82).
 - **Sinks.** Neuro–Immune Interactions (6.15) has the smallest balance, -63: it
-  has 13 causes and 2 dependents. Next are Immune Resilience vs Immune Constraint
-  Trade-off (5.25, -44) and Emotional and Affective Processing (6.6, -42).
+  has 13 causes and 2 dependents. Next are Emotional and Affective Processing
+  (6.6, -45) and Immune Resilience vs Immune Constraint Trade-off (5.25, -44).
 
 These values describe how the catalogue distributes causes. They are not causal
 or empirical findings.
@@ -95,17 +95,17 @@ premise to dependent.
 
 | Quantity | Frozen result |
 |---|---:|
-| Nodes | 2549 |
-| Edges | 3699 |
-| Negative-curvature edges | 836 |
+| Nodes | 2558 |
+| Edges | 3708 |
+| Negative-curvature edges | 837 |
 | Zero-curvature edges | 897 |
-| Positive-curvature edges | 1966 |
+| Positive-curvature edges | 1974 |
 | Minimum | -17 |
 | Maximum | 2 |
-| Exact mean | 926 / 3699 |
+| Exact mean | 932 / 3708 |
 
 The [technical artifact](causal-emergence/technical-artifact.json) has hash
-`sha256:b4cc922621a439593e97704dcefcd0d4155cd1b35875b952971519446be849da`.
+`sha256:aedbcb7ce04d1732d59c24a117f2f0169029b4e81f4f215738d5b7bab83fdd2e`.
 It includes:
 
 - every edge and node value;
@@ -120,9 +120,9 @@ edge ID and the projection's source record hash to the exact Model Pack.
 | Relation role | Edges | Curvature sum | Minimum | Maximum |
 |---|---:|---:|---:|---:|
 | `interpretation-dependency` | 1439 | -136 | -9 | 2 |
-| `definition-dependency` | 1290 | 809 | -17 | 2 |
-| `measurement-context` | 606 | 227 | -6 | 2 |
-| `scoped-operating-support` (functional) | 305 | 32 | -4 | 1 |
+| `definition-dependency` | 1295 | 813 | -17 | 2 |
+| `measurement-context` | 610 | 230 | -6 | 2 |
+| `scoped-operating-support` (functional) | 305 | 31 | -4 | 1 |
 | `computation-context` | 33 | 21 | -1 | 2 |
 | `rule-premise` | 20 | -10 | -3 | 1 |
 | `rule-conclusion` | 6 | -17 | -7 | -1 |

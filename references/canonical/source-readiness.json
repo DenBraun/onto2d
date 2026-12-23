@@ -24258,6 +24258,96 @@
       ]
     },
     {
+      "nodeId": "soc:wood2017-holiday-searches-context",
+      "role": "experimental-context",
+      "denotes": "Take the weekly share of searches for the word 'sex' in each country, normalized by all searches. Group countries by majority religion and hemisphere. Average the years centered on Christmas week, on the week of Eid al-Fitr, which moves through the solar year, and on each solstice; compare the deviation of each of these weeks from the yearly mean. Compare with births shifted by nine months where monthly records exist.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-soc-wood2017-holiday-searches"
+      ]
+    },
+    {
+      "nodeId": "soc:wood2017-holiday-tweets-context",
+      "role": "experimental-context",
+      "denotes": "Score tweets with a word list rated for valence, arousal and dominance, leaving out the words of holiday greetings. Describe each week by the two components of the sentiment distribution that best characterize the holiday in that country, chosen without the search data, and compare every week of the year with the holiday week.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-soc-wood2017-holiday-tweets"
+      ]
+    },
+    {
+      "nodeId": "soc:holiday-interest-follows-calendar",
+      "role": "scoped-phenomenon",
+      "denotes": "The yearly peak in the searches studied falls in Christmas week in most majority-Christian countries north and south of the equator, and in the week of Eid al-Fitr in most majority-Muslim countries, although that week moves through the seasons. Countries that keep Christmas in January show no peak in late December. The peak follows the date that a population keeps, not the season.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-soc-holiday-interest-follows-calendar",
+        "M-soc-wood2017-holiday-searches"
+      ]
+    },
+    {
+      "nodeId": "soc:holiday-mood-shift",
+      "role": "scoped-phenomenon",
+      "denotes": "In the week of Christmas in the United States and Brazil, and of Eid al-Fitr in Indonesia, public posts shift toward happier words, and the same shift returns with the holiday from year to year. The measurement is of words in public posts, not of the feelings of individuals.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-soc-holiday-mood-shift",
+        "M-soc-wood2017-holiday-tweets"
+      ]
+    },
+    {
+      "nodeId": "soc:caplow1984-middletown-christmas-context",
+      "role": "experimental-context",
+      "denotes": "Ask each respondent how the household kept the previous Christmas and list every gift given and received. Infer from the uniformities which rules are followed, and look for any statement, authority or sanction that would enforce them.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-soc-caplow1984-middletown-christmas"
+      ]
+    },
+    {
+      "nodeId": "soc:christmas-unwritten-rules",
+      "role": "scoped-phenomenon",
+      "denotes": "In one American town almost everyone kept the same unwritten rules of Christmas, such as who puts up a tree and who must receive a gift, although nobody enforced them and few knew that they were following rules. The author compares them with the rules of a language.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-soc-christmas-unwritten-rules",
+        "M-soc-caplow1984-middletown-christmas"
+      ]
+    },
+    {
+      "nodeId": "soc:tewari2012-magh-mela-context",
+      "role": "experimental-context",
+      "denotes": "Interview both groups orally at home one month before the yearly festival and one month after it, with the same five-point questions on well-being and symptoms of ill-health. Compare the change between the groups, with age, gender, caste, marital status and education as covariates.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "M-soc-tewari2012-magh-mela"
+      ]
+    },
+    {
+      "nodeId": "soc:festival-wellbeing-rise",
+      "role": "scoped-phenomenon",
+      "denotes": "People who spent the month of a yearly Hindu festival together reported higher well-being a month after it than a month before it, while comparable villagers who stayed at home reported no change. The comparison is not a randomized one.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "C-soc-festival-wellbeing-rise",
+        "M-soc-tewari2012-magh-mela"
+      ]
+    },
+    {
+      "nodeId": "soc:holidays-scope",
+      "role": "definition",
+      "denotes": "A holiday is an observance that a group keeps together on a date its members expect one another to keep. Christmas and New Year are instances of it, not separate arisings. The scope is represented here by the unwritten rules of one town's Christmas, the public mood and searches of holiday weeks in many countries, and well-being before and after one yearly festival. A replaceable naming convention from a laboratory stands beside them as the simplest form of a shared agreement. These sources describe how holidays are kept and what goes with them; none of them observes a holiday arising.",
+      "instanceAdmission": "none",
+      "claimIds": [
+        "D-soc-holidays-scope-scope",
+        "C-soc-christmas-unwritten-rules",
+        "C-soc-holiday-interest-follows-calendar",
+        "C-soc-holiday-mood-shift",
+        "C-soc-festival-wellbeing-rise",
+        "C-soc-naming-convention-transition"
+      ]
+    },
+    {
       "nodeId": "R-mode",
       "role": "rule-specification",
       "denotes": "A specification with jointly required premises and gates; no executed transition or output instance.",

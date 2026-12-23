@@ -198,6 +198,7 @@ export async function buildCanonicalRelease() {
     "models/causal-emergence/canonical/social-animals.mjs",
     "models/causal-emergence/canonical/social-institutions.mjs",
     "models/causal-emergence/canonical/social-information.mjs",
+    "models/causal-emergence/canonical/social-holidays.mjs",
     "references/canonical/social-systems-review.json",
     "references/canonical/cause-evidence-review.json",
     "models/causal-emergence/canonical/physics.mjs",

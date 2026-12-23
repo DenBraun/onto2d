@@ -3,7 +3,7 @@
     "id": "structural-flow",
     "version": "1"
   },
-  "artifactHash": "sha256:83ead3a7b810762e229d660a76f9ff360105dd3a326c7aa1ae17676c34cdd89f",
+  "artifactHash": "sha256:17302da98981d7f59013891bd3402890070ee7a392d26031f8ee6335d0fa29e5",
   "cuts": {
     "connectivity": {
       "cyclicNodeCount": 0,
@@ -160,10 +160,10 @@
     ]
   },
   "model": {
-    "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
+    "manifestHash": "sha256:4ef5d8b13ff457968a6e4736e0d01a7610d7021cf0f209e600d587947a09192b",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
-    "modelVersion": "2026.12.13.0"
+    "modelRootHash": "sha256:0fc15d429e8c4e58905212ae1649ec461652d24ef645f2f840159fbf2b8fd53a",
+    "modelVersion": "2026.12.23.0"
   },
   "request": {
     "analysis": {
@@ -431,10 +431,10 @@
       ]
     },
     "model": {
-      "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
+      "manifestHash": "sha256:4ef5d8b13ff457968a6e4736e0d01a7610d7021cf0f209e600d587947a09192b",
       "modelId": "causal-emergence",
-      "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
-      "modelVersion": "2026.12.13.0"
+      "modelRootHash": "sha256:0fc15d429e8c4e58905212ae1649ec461652d24ef645f2f840159fbf2b8fd53a",
+      "modelVersion": "2026.12.23.0"
     },
     "parameters": {
       "cut": {
@@ -693,13 +693,13 @@
       "version": "1"
     },
     "policyHash": "sha256:cb60665be0085bbb9d85a2089c9bd54a7070bb58c409e7f5b2a2761f99defe35",
-    "projectionHash": "sha256:abcff8ab17b46d5bd965945dd89dcc412492a5cc36316942d413ec6395aa1a16",
-    "requestHash": "sha256:c2fe0a37ad5b5c7307e2b763fbd5eb25d0ffd66da11f21aa445746300e179b0d",
+    "projectionHash": "sha256:ebecbb27f41f49312ecc54b411b2388df9011be0bb4e8217c05a35cfd53087cc",
+    "requestHash": "sha256:2f45b626ce6243c0ad1e62e99e6e3382a9e0126714b3a93d88678108bbdf0ce4",
     "schemaVersion": "1",
     "scope": {
       "boundaryEdgeCount": 41,
-      "excludedEdgeCount": 3676,
-      "excludedNodeCount": 2520,
+      "excludedEdgeCount": 3685,
+      "excludedNodeCount": 2529,
       "kind": "induced",
       "nodeIds": [
         "l0:anisotropy",
@@ -733,7 +733,7 @@
         "l0:trial-field"
       ]
     },
-    "sourceProjectionHash": "sha256:a4805be2917e310a6ddc9a8f806892e8d8100a0d89f8bd1f66869b6f92374073"
+    "sourceProjectionHash": "sha256:d554ae3ddf928f9e7923ad2b8cdf55fe853ceb212d06ed88214c556173fd07af"
   },
   "schemaVersion": "1",
   "states": [
@@ -1086,7 +1086,7 @@
         }
       ],
       "iteration": 0,
-      "metricHash": "sha256:35c5b65cb8e0b27fdf3393a927c7224d32f63521adfe3d324f73898453342fde",
+      "metricHash": "sha256:eafcf05f1e65ca0f6e1969a1fb5e8b87dcc3845bce0b8cc4ea5cc26deb4abe17",
       "normalization": {
         "closureSum": {
           "denominator": "1",
@@ -1103,7 +1103,7 @@
         "shortenedEdgeIds": []
       },
       "previousStateHash": null,
-      "stateHash": "sha256:0e85f09867da5fd2890dd95ec0ea7ff9c0f65a8001e6af284e1aefffab6e1bca",
+      "stateHash": "sha256:a0df3d43fc93f05df7393c993f19a5a853b80f75a4ecb853cd011aa7a18fcf7a",
       "summary": {
         "curvatureSum": {
           "denominator": "4",
@@ -1164,7 +1164,7 @@
         "stableStepCount": 0
       },
       "transportResponse": {
-        "requestHash": "sha256:b6baae570af4b7715204ca6db716b9d33563a6f12ba3be50be6f3d759292839a",
+        "requestHash": "sha256:a07e8545f22bde9170bac16e3699394903bf49e6ffa61389f0ee0fadc37dae39",
         "schemaVersion": "1",
         "solutions": [
           {
@@ -2358,7 +2358,7 @@
         }
       ],
       "iteration": 1,
-      "metricHash": "sha256:b61883adb2b65ca57077f671d8a8f345958db32cb30df2e6fd367281fde7f6ca",
+      "metricHash": "sha256:02662d2de38e2010bb704b0ccafa9a9fd155466a209e9e3dc2788ee0bd8083a8",
       "normalization": {
         "closureSum": {
           "denominator": "8",
@@ -2374,8 +2374,8 @@
         },
         "shortenedEdgeIds": []
       },
-      "previousStateHash": "sha256:0e85f09867da5fd2890dd95ec0ea7ff9c0f65a8001e6af284e1aefffab6e1bca",
-      "stateHash": "sha256:fe456cb762e89ae8b5dbafa6ae4f1cba8efc994832c18a30f11ccad3b97c69e7",
+      "previousStateHash": "sha256:a0df3d43fc93f05df7393c993f19a5a853b80f75a4ecb853cd011aa7a18fcf7a",
+      "stateHash": "sha256:d0a3005735484e7de4ba11ee2affb661171b42869837673aeda097e76b24ae54",
       "summary": {
         "curvatureSum": {
           "denominator": "3960",
@@ -2427,7 +2427,7 @@
         "stableStepCount": 0
       },
       "transportResponse": {
-        "requestHash": "sha256:74b4e7ca931269ca6d0704127539c22ca57dcc247e58ca07e9e540b2488fe5ab",
+        "requestHash": "sha256:8d12d9e5741f1429d97a5a140bc01ca7699a2c8f141d7a14bee308a847cc86ae",
         "schemaVersion": "1",
         "solutions": [
           {
@@ -3621,7 +3621,7 @@
         }
       ],
       "iteration": 2,
-      "metricHash": "sha256:52a540761b534189663ea2b86137768d75fdcb45aed7e72843f099be85cdf5ac",
+      "metricHash": "sha256:8a148f486aec2834599e5100a6c0c06d8c8aa4b2907ee165714bb4fc8343932f",
       "normalization": {
         "closureSum": {
           "denominator": "5784",
@@ -3637,8 +3637,8 @@
         },
         "shortenedEdgeIds": []
       },
-      "previousStateHash": "sha256:fe456cb762e89ae8b5dbafa6ae4f1cba8efc994832c18a30f11ccad3b97c69e7",
-      "stateHash": "sha256:4afc806bdb84e85d1c4ba137e91f6bc3c41f3aea03dd38cd42c3210c092c8ddd",
+      "previousStateHash": "sha256:d0a3005735484e7de4ba11ee2affb661171b42869837673aeda097e76b24ae54",
+      "stateHash": "sha256:208e34486f03f06950238468d17f9cecb54aa85a15f79200088c903b4d2edc67",
       "summary": {
         "curvatureSum": {
           "denominator": "414242400",
@@ -3684,7 +3684,7 @@
         "stableStepCount": 0
       },
       "transportResponse": {
-        "requestHash": "sha256:d3a8e8df7cc625db922a10517dc17adecf0a5ba230cf3da819f28c87630041ba",
+        "requestHash": "sha256:99ae2de13f2caebe84f941c65edb32e8cd88e20b8b4e13a0b4cf5b3f4ee09fcd",
         "schemaVersion": "1",
         "solutions": [
           {
@@ -4878,7 +4878,7 @@
         }
       ],
       "iteration": 3,
-      "metricHash": "sha256:46a901193090bac568bd600c6ee5c49aff67db566a0441c806fb42c73e25fbdd",
+      "metricHash": "sha256:8cf5cf8353fa9f1b263e150849d7e1373da72c1bf9c6e2e667826af7e220eba6",
       "normalization": {
         "closureSum": {
           "denominator": "61352",
@@ -4894,8 +4894,8 @@
         },
         "shortenedEdgeIds": []
       },
-      "previousStateHash": "sha256:4afc806bdb84e85d1c4ba137e91f6bc3c41f3aea03dd38cd42c3210c092c8ddd",
-      "stateHash": "sha256:5cc858de250a1ff67b199f613579c71d83ebbb3649e4b88c129f5112a91acd6a",
+      "previousStateHash": "sha256:208e34486f03f06950238468d17f9cecb54aa85a15f79200088c903b4d2edc67",
+      "stateHash": "sha256:5c10e0b29cb476944b7f20614091f2ba871310815915d01025b4402a0114f293",
       "summary": {
         "curvatureSum": {
           "denominator": "8409096927190142191152144000",
@@ -4941,7 +4941,7 @@
         "stableStepCount": 0
       },
       "transportResponse": {
-        "requestHash": "sha256:ad23a380f95095fc8ea87b0fc06cf0bc5f14ed9c0f68dac8649e30323244b921",
+        "requestHash": "sha256:79da7b2e9c6e0bbc2e46c4cb03278ddaf2b329d91d167581485529c448ead992",
         "schemaVersion": "1",
         "solutions": [
           {
@@ -6135,7 +6135,7 @@
         }
       ],
       "iteration": 4,
-      "metricHash": "sha256:549ff7151f9b7f10eea7b3e074b5b32d7fc0a1b8d72b6c29278e1d0996e67f63",
+      "metricHash": "sha256:1fe6738ae49fd9639531d62fe86cdbf24cf1b1c350d5627a3675c08dc58a21a6",
       "normalization": {
         "closureSum": {
           "denominator": "218984",
@@ -6151,8 +6151,8 @@
         },
         "shortenedEdgeIds": []
       },
-      "previousStateHash": "sha256:5cc858de250a1ff67b199f613579c71d83ebbb3649e4b88c129f5112a91acd6a",
-      "stateHash": "sha256:53743d33d709337126e517c917bdbafb8a68676e2b4767ebb2134784e7a537b6",
+      "previousStateHash": "sha256:5c10e0b29cb476944b7f20614091f2ba871310815915d01025b4402a0114f293",
+      "stateHash": "sha256:f777bb47c2cfc48be9e916692131df6b29880bc98f350d70cd3efda1451bc02d",
       "summary": {
         "curvatureSum": {
           "denominator": "433092451726886234208063863887156995",
@@ -6198,7 +6198,7 @@
         "stableStepCount": 0
       },
       "transportResponse": {
-        "requestHash": "sha256:7edb57dd43e594c0dc39d8556497d11f6c634db941f828542ff1f481c50a34ff",
+        "requestHash": "sha256:4f0ad6bfba4a4842187e0424eac7f0cd28f01984f7c0067b3fc100a09d5746ad",
         "schemaVersion": "1",
         "solutions": [
           {
@@ -7392,7 +7392,7 @@
         }
       ],
       "iteration": 5,
-      "metricHash": "sha256:6cbf3062a6d7b30a5593aadaac75419c89dc53ebda8e7ec8c59d1c5b444c781f",
+      "metricHash": "sha256:93a6972b98b2cb5803b942bb7b9ad56d6e01c6d777b52f52240d58259cfb90b7",
       "normalization": {
         "closureSum": {
           "denominator": "2362120",
@@ -7408,8 +7408,8 @@
         },
         "shortenedEdgeIds": []
       },
-      "previousStateHash": "sha256:53743d33d709337126e517c917bdbafb8a68676e2b4767ebb2134784e7a537b6",
-      "stateHash": "sha256:63b8276dcd706e57920c75dd0af657af93ba13d78baceff0228981189d0bf539",
+      "previousStateHash": "sha256:f777bb47c2cfc48be9e916692131df6b29880bc98f350d70cd3efda1451bc02d",
+      "stateHash": "sha256:d0ce716a95fd8f72597bd2e68d246c00338ea61cb4a3abaf44f382dd41e0d670",
       "summary": {
         "curvatureSum": {
           "denominator": "435081376512994294685023824539123107580758135086863937673743253860",
@@ -7455,7 +7455,7 @@
         "stableStepCount": 0
       },
       "transportResponse": {
-        "requestHash": "sha256:bcf422b246da1e775442286aea39a35a306ee51e0581118d77c33f795d5fe0dd",
+        "requestHash": "sha256:363675b23f9c0de49ea53e4185096594dd1cc47de17a375ec127616159ac1eca",
         "schemaVersion": "1",
         "solutions": [
           {
@@ -8649,7 +8649,7 @@
         }
       ],
       "iteration": 6,
-      "metricHash": "sha256:2dae1aae20fee07c4294ee90ab4b6fd2528eab15fa455433ab11dd4695433f67",
+      "metricHash": "sha256:34d4377189873bdb8b7ced29d93be07f901370380fe0c24e7148a9cf4fa6a246",
       "normalization": {
         "closureSum": {
           "denominator": "230636232",
@@ -8665,8 +8665,8 @@
         },
         "shortenedEdgeIds": []
       },
-      "previousStateHash": "sha256:63b8276dcd706e57920c75dd0af657af93ba13d78baceff0228981189d0bf539",
-      "stateHash": "sha256:026915d38e5f00122c67bf2e72dc812cf44bf3b5b002d1b8001da1a7491da9fc",
+      "previousStateHash": "sha256:d0ce716a95fd8f72597bd2e68d246c00338ea61cb4a3abaf44f382dd41e0d670",
+      "stateHash": "sha256:dd4efde9c84293e93b71a6d89b60df6847a8ca416ad1024b00d1a7d6f725a77c",
       "summary": {
         "curvatureSum": {
           "denominator": "101430463268299725086178057480613575101807522705585119871092409363418860160",
@@ -8712,7 +8712,7 @@
         "stableStepCount": 0
       },
       "transportResponse": {
-        "requestHash": "sha256:7ab23a52258a7d6a9c17eab173aa6b5e70a209893b4145cc3e52f408c0825b99",
+        "requestHash": "sha256:c4c4e463970810a6d9bf78069ba16f946d742acf0f73f9b9f4d103722b0304ac",
         "schemaVersion": "1",
         "solutions": [
           {

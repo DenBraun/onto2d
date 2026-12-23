@@ -7,7 +7,7 @@
     "id": "structural-geometry",
     "version": "1"
   },
-  "artifactHash": "sha256:6aa76fb507f5e2c0d16271b8370e2e33a8e99416ef267b508fb82114eae7838c",
+  "artifactHash": "sha256:e4d0e53000f8910cf4326ee3b565b42298fe46466380e345ee1e5b460f3304b6",
   "metricPolicy": {
     "edgeLength": 1,
     "edgeWeight": 1,
@@ -18,14 +18,14 @@
   },
   "metricPolicyHash": "sha256:ff891b410d4e80342d686d1a3dede1d9fd640f3bab18010a37c6821a91f27dc7",
   "model": {
-    "manifestHash": "sha256:d9ad74e1e60d86439fb3ceb5c1f5e8994c983c5f6063d9052e4c967d32a461ca",
+    "manifestHash": "sha256:4ef5d8b13ff457968a6e4736e0d01a7610d7021cf0f209e600d587947a09192b",
     "modelId": "causal-emergence",
-    "modelRootHash": "sha256:7de3cd072a099187d647d35f54ca2f55128a01678308b9bfe343343f4b4e3a73",
-    "modelVersion": "2026.12.13.0"
+    "modelRootHash": "sha256:0fc15d429e8c4e58905212ae1649ec461652d24ef645f2f840159fbf2b8fd53a",
+    "modelVersion": "2026.12.23.0"
   },
   "parameters": {},
   "parametersHash": "sha256:04fd5e28c5296db6088e98cfb9ef7a39f9f001bf25e42157a926258124574085",
-  "projectionHash": "sha256:32423ad70e61c8161ca2b4acd67eb6917ef4c925e794a43baaa53a7097c79bfa",
+  "projectionHash": "sha256:b91bbd4adf6ff980a00f62b0663d7ddd9dcd629de1cb7e21a24278af6389b4c5",
   "projectionPolicy": {
     "direction": "native",
     "edgeAttributes": [
@@ -7368,10 +7368,10 @@
         "target": "arising:7.20"
       },
       {
-        "curvature": -6,
+        "curvature": -7,
         "id": "cause:6.12>7.10",
         "inDegreeAtSource": 3,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:6.12",
         "target": "arising:7.10"
       },
@@ -7400,10 +7400,10 @@
         "target": "arising:7.16"
       },
       {
-        "curvature": -10,
+        "curvature": -11,
         "id": "cause:6.12>7.2",
         "inDegreeAtSource": 3,
-        "outDegreeAtTarget": 9,
+        "outDegreeAtTarget": 10,
         "source": "arising:6.12",
         "target": "arising:7.2"
       },
@@ -7432,10 +7432,10 @@
         "target": "arising:7.6"
       },
       {
-        "curvature": -14,
+        "curvature": -15,
         "id": "cause:6.12>7.8",
         "inDegreeAtSource": 3,
-        "outDegreeAtTarget": 13,
+        "outDegreeAtTarget": 14,
         "source": "arising:6.12",
         "target": "arising:7.8"
       },
@@ -7520,10 +7520,10 @@
         "target": "arising:6.24"
       },
       {
-        "curvature": -5,
+        "curvature": -6,
         "id": "cause:6.19>7.12",
         "inDegreeAtSource": 3,
-        "outDegreeAtTarget": 4,
+        "outDegreeAtTarget": 5,
         "source": "arising:6.19",
         "target": "arising:7.12"
       },
@@ -7536,10 +7536,10 @@
         "target": "arising:7.18"
       },
       {
-        "curvature": -6,
+        "curvature": -7,
         "id": "cause:6.19>7.19",
         "inDegreeAtSource": 3,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:6.19",
         "target": "arising:7.19"
       },
@@ -7632,10 +7632,10 @@
         "target": "arising:6.7"
       },
       {
-        "curvature": -15,
+        "curvature": -16,
         "id": "cause:6.1>7.2",
         "inDegreeAtSource": 8,
-        "outDegreeAtTarget": 9,
+        "outDegreeAtTarget": 10,
         "source": "arising:6.1",
         "target": "arising:7.2"
       },
@@ -7848,25 +7848,25 @@
         "target": "arising:7.7"
       },
       {
-        "curvature": -7,
+        "curvature": -8,
         "id": "cause:6.6>6.20",
-        "inDegreeAtSource": 7,
+        "inDegreeAtSource": 8,
         "outDegreeAtTarget": 2,
         "source": "arising:6.6",
         "target": "arising:6.20"
       },
       {
-        "curvature": -5,
+        "curvature": -6,
         "id": "cause:6.6>6.21",
-        "inDegreeAtSource": 7,
+        "inDegreeAtSource": 8,
         "outDegreeAtTarget": 0,
         "source": "arising:6.6",
         "target": "arising:6.21"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:6.6>7.20",
-        "inDegreeAtSource": 7,
+        "inDegreeAtSource": 8,
         "outDegreeAtTarget": 3,
         "source": "arising:6.6",
         "target": "arising:7.20"
@@ -7952,10 +7952,10 @@
         "target": "arising:7.1"
       },
       {
-        "curvature": -9,
+        "curvature": -10,
         "id": "cause:7.0>7.2",
         "inDegreeAtSource": 2,
-        "outDegreeAtTarget": 9,
+        "outDegreeAtTarget": 10,
         "source": "arising:7.0",
         "target": "arising:7.2"
       },
@@ -8024,10 +8024,18 @@
         "target": "arising:7.24"
       },
       {
-        "curvature": -8,
+        "curvature": -6,
+        "id": "cause:7.10>7.26",
+        "inDegreeAtSource": 6,
+        "outDegreeAtTarget": 2,
+        "source": "arising:7.10",
+        "target": "arising:7.26"
+      },
+      {
+        "curvature": -9,
         "id": "cause:7.11>7.12",
         "inDegreeAtSource": 6,
-        "outDegreeAtTarget": 4,
+        "outDegreeAtTarget": 5,
         "source": "arising:7.11",
         "target": "arising:7.12"
       },
@@ -8072,10 +8080,10 @@
         "target": "arising:7.18"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:7.12>7.19",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.12",
         "target": "arising:7.19"
       },
@@ -8086,6 +8094,14 @@
         "outDegreeAtTarget": 0,
         "source": "arising:7.12",
         "target": "arising:7.22"
+      },
+      {
+        "curvature": -5,
+        "id": "cause:7.12>7.26",
+        "inDegreeAtSource": 5,
+        "outDegreeAtTarget": 2,
+        "source": "arising:7.12",
+        "target": "arising:7.26"
       },
       {
         "curvature": -7,
@@ -8216,50 +8232,58 @@
         "target": "arising:7.23"
       },
       {
-        "curvature": -4,
+        "curvature": -5,
         "id": "cause:7.19>7.17",
-        "inDegreeAtSource": 5,
+        "inDegreeAtSource": 6,
         "outDegreeAtTarget": 1,
         "source": "arising:7.19",
         "target": "arising:7.17"
       },
       {
-        "curvature": -6,
+        "curvature": -7,
         "id": "cause:7.19>7.20",
-        "inDegreeAtSource": 5,
+        "inDegreeAtSource": 6,
         "outDegreeAtTarget": 3,
         "source": "arising:7.19",
         "target": "arising:7.20"
       },
       {
-        "curvature": -3,
+        "curvature": -4,
         "id": "cause:7.19>7.22",
-        "inDegreeAtSource": 5,
+        "inDegreeAtSource": 6,
         "outDegreeAtTarget": 0,
         "source": "arising:7.19",
         "target": "arising:7.22"
       },
       {
-        "curvature": -3,
+        "curvature": -4,
         "id": "cause:7.19>7.23",
-        "inDegreeAtSource": 5,
+        "inDegreeAtSource": 6,
         "outDegreeAtTarget": 0,
         "source": "arising:7.19",
         "target": "arising:7.23"
       },
       {
-        "curvature": -5,
+        "curvature": -6,
         "id": "cause:7.19>7.25",
-        "inDegreeAtSource": 5,
+        "inDegreeAtSource": 6,
         "outDegreeAtTarget": 2,
         "source": "arising:7.19",
         "target": "arising:7.25"
       },
       {
-        "curvature": -10,
+        "curvature": -6,
+        "id": "cause:7.19>7.26",
+        "inDegreeAtSource": 6,
+        "outDegreeAtTarget": 2,
+        "source": "arising:7.19",
+        "target": "arising:7.26"
+      },
+      {
+        "curvature": -11,
         "id": "cause:7.1>7.2",
         "inDegreeAtSource": 3,
-        "outDegreeAtTarget": 9,
+        "outDegreeAtTarget": 10,
         "source": "arising:7.1",
         "target": "arising:7.2"
       },
@@ -8296,10 +8320,10 @@
         "target": "arising:7.7"
       },
       {
-        "curvature": -14,
+        "curvature": -15,
         "id": "cause:7.1>7.8",
         "inDegreeAtSource": 3,
-        "outDegreeAtTarget": 13,
+        "outDegreeAtTarget": 14,
         "source": "arising:7.1",
         "target": "arising:7.8"
       },
@@ -8377,6 +8401,22 @@
       },
       {
         "curvature": -6,
+        "id": "cause:7.26>6.6",
+        "inDegreeAtSource": 5,
+        "outDegreeAtTarget": 3,
+        "source": "arising:7.26",
+        "target": "arising:6.6"
+      },
+      {
+        "curvature": -9,
+        "id": "cause:7.26>7.19",
+        "inDegreeAtSource": 5,
+        "outDegreeAtTarget": 6,
+        "source": "arising:7.26",
+        "target": "arising:7.19"
+      },
+      {
+        "curvature": -6,
         "id": "cause:7.2>7.11",
         "inDegreeAtSource": 4,
         "outDegreeAtTarget": 4,
@@ -8384,10 +8424,10 @@
         "target": "arising:7.11"
       },
       {
-        "curvature": -6,
+        "curvature": -7,
         "id": "cause:7.2>7.12",
         "inDegreeAtSource": 4,
-        "outDegreeAtTarget": 4,
+        "outDegreeAtTarget": 5,
         "source": "arising:7.2",
         "target": "arising:7.12"
       },
@@ -8398,6 +8438,14 @@
         "outDegreeAtTarget": 0,
         "source": "arising:7.2",
         "target": "arising:7.13"
+      },
+      {
+        "curvature": -4,
+        "id": "cause:7.2>7.26",
+        "inDegreeAtSource": 4,
+        "outDegreeAtTarget": 2,
+        "source": "arising:7.2",
+        "target": "arising:7.26"
       },
       {
         "curvature": -9,
@@ -8440,18 +8488,18 @@
         "target": "arising:7.7"
       },
       {
-        "curvature": -15,
+        "curvature": -16,
         "id": "cause:7.2>7.8",
         "inDegreeAtSource": 4,
-        "outDegreeAtTarget": 13,
+        "outDegreeAtTarget": 14,
         "source": "arising:7.2",
         "target": "arising:7.8"
       },
       {
-        "curvature": -6,
+        "curvature": -7,
         "id": "cause:7.3>7.10",
         "inDegreeAtSource": 3,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.3",
         "target": "arising:7.10"
       },
@@ -8504,10 +8552,10 @@
         "target": "arising:7.9"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:7.4>7.10",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.4",
         "target": "arising:7.10"
       },
@@ -8544,10 +8592,10 @@
         "target": "arising:7.6"
       },
       {
-        "curvature": -16,
+        "curvature": -17,
         "id": "cause:7.4>7.8",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 13,
+        "outDegreeAtTarget": 14,
         "source": "arising:7.4",
         "target": "arising:7.8"
       },
@@ -8560,10 +8608,10 @@
         "target": "arising:7.9"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:7.5>7.10",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.5",
         "target": "arising:7.10"
       },
@@ -8600,10 +8648,10 @@
         "target": "arising:7.15"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:7.5>7.19",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.5",
         "target": "arising:7.19"
       },
@@ -8616,10 +8664,10 @@
         "target": "arising:7.20"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:7.6>7.10",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.6",
         "target": "arising:7.10"
       },
@@ -8632,10 +8680,10 @@
         "target": "arising:7.11"
       },
       {
-        "curvature": -7,
+        "curvature": -8,
         "id": "cause:7.6>7.12",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 4,
+        "outDegreeAtTarget": 5,
         "source": "arising:7.6",
         "target": "arising:7.12"
       },
@@ -8680,10 +8728,10 @@
         "target": "arising:7.18"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:7.6>7.19",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.6",
         "target": "arising:7.19"
       },
@@ -8696,10 +8744,10 @@
         "target": "arising:7.20"
       },
       {
-        "curvature": -16,
+        "curvature": -17,
         "id": "cause:7.6>7.8",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 13,
+        "outDegreeAtTarget": 14,
         "source": "arising:7.6",
         "target": "arising:7.8"
       },
@@ -8712,10 +8760,10 @@
         "target": "arising:7.9"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:7.8>7.10",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.8",
         "target": "arising:7.10"
       },
@@ -8728,10 +8776,10 @@
         "target": "arising:7.11"
       },
       {
-        "curvature": -7,
+        "curvature": -8,
         "id": "cause:7.8>7.12",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 4,
+        "outDegreeAtTarget": 5,
         "source": "arising:7.8",
         "target": "arising:7.12"
       },
@@ -8784,10 +8832,10 @@
         "target": "arising:7.18"
       },
       {
-        "curvature": -8,
+        "curvature": -9,
         "id": "cause:7.8>7.19",
         "inDegreeAtSource": 5,
-        "outDegreeAtTarget": 5,
+        "outDegreeAtTarget": 6,
         "source": "arising:7.8",
         "target": "arising:7.19"
       },
@@ -8806,6 +8854,14 @@
         "outDegreeAtTarget": 4,
         "source": "arising:7.8",
         "target": "arising:7.21"
+      },
+      {
+        "curvature": -5,
+        "id": "cause:7.8>7.26",
+        "inDegreeAtSource": 5,
+        "outDegreeAtTarget": 2,
+        "source": "arising:7.8",
+        "target": "arising:7.26"
       },
       {
         "curvature": -7,
@@ -8867,7 +8923,7 @@
             "value": 0
           },
           "summary": {
-            "count": 107,
+            "count": 108,
             "histogram": [
               {
                 "count": 2,
@@ -8910,11 +8966,11 @@
                 "curvature": -11
               },
               {
-                "count": 4,
+                "count": 5,
                 "curvature": -10
               },
               {
-                "count": 6,
+                "count": 5,
                 "curvature": -9
               },
               {
@@ -8934,7 +8990,7 @@
                 "curvature": -5
               },
               {
-                "count": 10,
+                "count": 11,
                 "curvature": -4
               },
               {
@@ -8956,11 +9012,11 @@
             ],
             "maximum": 0,
             "mean": {
-              "denominator": 107,
-              "numerator": -772
+              "denominator": 108,
+              "numerator": -777
             },
             "minimum": -22,
-            "sum": -772
+            "sum": -777
           }
         },
         {
@@ -8969,7 +9025,7 @@
             "value": 10
           },
           "summary": {
-            "count": 350,
+            "count": 351,
             "histogram": [
               {
                 "count": 1,
@@ -8996,7 +9052,7 @@
                 "curvature": -18
               },
               {
-                "count": 7,
+                "count": 8,
                 "curvature": -17
               },
               {
@@ -9004,7 +9060,7 @@
                 "curvature": -16
               },
               {
-                "count": 2,
+                "count": 1,
                 "curvature": -15
               },
               {
@@ -9020,23 +9076,23 @@
                 "curvature": -12
               },
               {
-                "count": 4,
+                "count": 5,
                 "curvature": -11
               },
               {
-                "count": 13,
+                "count": 12,
                 "curvature": -10
               },
               {
-                "count": 14,
+                "count": 16,
                 "curvature": -9
               },
               {
-                "count": 20,
+                "count": 18,
                 "curvature": -8
               },
               {
-                "count": 29,
+                "count": 30,
                 "curvature": -7
               },
               {
@@ -9074,11 +9130,11 @@
             ],
             "maximum": 1,
             "mean": {
-              "denominator": 350,
-              "numerator": -2046
+              "denominator": 351,
+              "numerator": -2058
             },
             "minimum": -31,
-            "sum": -2046
+            "sum": -2058
           }
         },
         {
@@ -9397,7 +9453,7 @@
             "value": 4
           },
           "summary": {
-            "count": 353,
+            "count": 356,
             "histogram": [
               {
                 "count": 1,
@@ -9436,7 +9492,7 @@
                 "curvature": -18
               },
               {
-                "count": 7,
+                "count": 8,
                 "curvature": -16
               },
               {
@@ -9444,7 +9500,7 @@
                 "curvature": -15
               },
               {
-                "count": 11,
+                "count": 10,
                 "curvature": -14
               },
               {
@@ -9464,19 +9520,19 @@
                 "curvature": -10
               },
               {
-                "count": 19,
+                "count": 25,
                 "curvature": -9
               },
               {
-                "count": 38,
+                "count": 35,
                 "curvature": -8
               },
               {
-                "count": 36,
+                "count": 35,
                 "curvature": -7
               },
               {
-                "count": 31,
+                "count": 32,
                 "curvature": -6
               },
               {
@@ -9506,11 +9562,11 @@
             ],
             "maximum": 0,
             "mean": {
-              "denominator": 353,
-              "numerator": -2842
+              "denominator": 356,
+              "numerator": -2873
             },
             "minimum": -31,
-            "sum": -2842
+            "sum": -2873
           }
         },
         {
@@ -9624,11 +9680,11 @@
                 "curvature": -10
               },
               {
-                "count": 1,
+                "count": 2,
                 "curvature": -9
               },
               {
-                "count": 2,
+                "count": 1,
                 "curvature": -8
               },
               {
@@ -9659,10 +9715,10 @@
             "maximum": -2,
             "mean": {
               "denominator": 28,
-              "numerator": -235
+              "numerator": -236
             },
             "minimum": -32,
-            "sum": -235
+            "sum": -236
           }
         },
         {
@@ -9671,7 +9727,7 @@
             "value": 7
           },
           "summary": {
-            "count": 80,
+            "count": 82,
             "histogram": [
               {
                 "count": 2,
@@ -9683,10 +9739,14 @@
               },
               {
                 "count": 1,
-                "curvature": -16
+                "curvature": -17
               },
               {
-                "count": 2,
+                "count": 1,
+                "curvature": -15
+              },
+              {
+                "count": 1,
                 "curvature": -14
               },
               {
@@ -9698,27 +9758,27 @@
                 "curvature": -12
               },
               {
-                "count": 5,
+                "count": 6,
                 "curvature": -11
               },
               {
-                "count": 4,
+                "count": 3,
                 "curvature": -10
               },
               {
-                "count": 2,
+                "count": 4,
                 "curvature": -9
               },
               {
-                "count": 11,
+                "count": 10,
                 "curvature": -8
               },
               {
-                "count": 8,
+                "count": 9,
                 "curvature": -7
               },
               {
-                "count": 7,
+                "count": 8,
                 "curvature": -6
               },
               {
@@ -9726,11 +9786,11 @@
                 "curvature": -5
               },
               {
-                "count": 11,
+                "count": 12,
                 "curvature": -4
               },
               {
-                "count": 9,
+                "count": 7,
                 "curvature": -3
               },
               {
@@ -9744,11 +9804,11 @@
             ],
             "maximum": -1,
             "mean": {
-              "denominator": 80,
-              "numerator": -572
+              "denominator": 82,
+              "numerator": -596
             },
             "minimum": -19,
-            "sum": -572
+            "sum": -596
           }
         },
         {
@@ -9826,11 +9886,11 @@
                 "curvature": -8
               },
               {
-                "count": 4,
+                "count": 5,
                 "curvature": -7
               },
               {
-                "count": 3,
+                "count": 2,
                 "curvature": -6
               },
               {
@@ -9853,10 +9913,10 @@
             "maximum": 0,
             "mean": {
               "denominator": 17,
-              "numerator": -114
+              "numerator": -115
             },
             "minimum": -14,
-            "sum": -114
+            "sum": -115
           }
         }
       ],
@@ -9867,7 +9927,7 @@
             "value": "contextual"
           },
           "summary": {
-            "count": 153,
+            "count": 156,
             "histogram": [
               {
                 "count": 1,
@@ -9918,11 +9978,11 @@
                 "curvature": -10
               },
               {
-                "count": 4,
+                "count": 5,
                 "curvature": -9
               },
               {
-                "count": 18,
+                "count": 17,
                 "curvature": -8
               },
               {
@@ -9930,11 +9990,11 @@
                 "curvature": -7
               },
               {
-                "count": 17,
+                "count": 21,
                 "curvature": -6
               },
               {
-                "count": 13,
+                "count": 12,
                 "curvature": -5
               },
               {
@@ -9960,11 +10020,11 @@
             ],
             "maximum": 0,
             "mean": {
-              "denominator": 153,
-              "numerator": -1219
+              "denominator": 156,
+              "numerator": -1239
             },
             "minimum": -26,
-            "sum": -1219
+            "sum": -1239
           }
         },
         {
@@ -9973,7 +10033,7 @@
             "value": "enabling"
           },
           "summary": {
-            "count": 320,
+            "count": 321,
             "histogram": [
               {
                 "count": 1,
@@ -10008,7 +10068,7 @@
                 "curvature": -18
               },
               {
-                "count": 3,
+                "count": 4,
                 "curvature": -17
               },
               {
@@ -10020,7 +10080,7 @@
                 "curvature": -15
               },
               {
-                "count": 8,
+                "count": 7,
                 "curvature": -14
               },
               {
@@ -10040,19 +10100,19 @@
                 "curvature": -10
               },
               {
-                "count": 10,
+                "count": 16,
                 "curvature": -9
               },
               {
-                "count": 36,
+                "count": 32,
                 "curvature": -8
               },
               {
-                "count": 28,
+                "count": 30,
                 "curvature": -7
               },
               {
-                "count": 32,
+                "count": 29,
                 "curvature": -6
               },
               {
@@ -10060,11 +10120,11 @@
                 "curvature": -5
               },
               {
-                "count": 33,
+                "count": 35,
                 "curvature": -4
               },
               {
-                "count": 28,
+                "count": 26,
                 "curvature": -3
               },
               {
@@ -10082,11 +10142,11 @@
             ],
             "maximum": 0,
             "mean": {
-              "denominator": 320,
-              "numerator": -2377
+              "denominator": 321,
+              "numerator": -2400
             },
             "minimum": -34,
-            "sum": -2377
+            "sum": -2400
           }
         },
         {
@@ -10095,7 +10155,7 @@
             "value": "necessary"
           },
           "summary": {
-            "count": 611,
+            "count": 614,
             "histogram": [
               {
                 "count": 1,
@@ -10138,7 +10198,7 @@
                 "curvature": -18
               },
               {
-                "count": 8,
+                "count": 9,
                 "curvature": -17
               },
               {
@@ -10150,7 +10210,7 @@
                 "curvature": -15
               },
               {
-                "count": 9,
+                "count": 8,
                 "curvature": -14
               },
               {
@@ -10162,19 +10222,19 @@
                 "curvature": -12
               },
               {
-                "count": 25,
+                "count": 27,
                 "curvature": -11
               },
               {
-                "count": 31,
+                "count": 30,
                 "curvature": -10
               },
               {
-                "count": 35,
+                "count": 38,
                 "curvature": -9
               },
               {
-                "count": 36,
+                "count": 34,
                 "curvature": -8
               },
               {
@@ -10186,7 +10246,7 @@
                 "curvature": -6
               },
               {
-                "count": 53,
+                "count": 54,
                 "curvature": -5
               },
               {
@@ -10216,11 +10276,11 @@
             ],
             "maximum": 1,
             "mean": {
-              "denominator": 611,
-              "numerator": -4195
+              "denominator": 614,
+              "numerator": -4226
             },
             "minimum": -38,
-            "sum": -4195
+            "sum": -4226
           }
         },
         {
@@ -10289,7 +10349,7 @@
             "value": "arising"
           },
           "summary": {
-            "count": 675,
+            "count": 677,
             "histogram": [
               {
                 "count": 2,
@@ -10328,7 +10388,7 @@
                 "curvature": -18
               },
               {
-                "count": 9,
+                "count": 10,
                 "curvature": -17
               },
               {
@@ -10340,7 +10400,7 @@
                 "curvature": -15
               },
               {
-                "count": 12,
+                "count": 11,
                 "curvature": -14
               },
               {
@@ -10356,23 +10416,23 @@
                 "curvature": -11
               },
               {
-                "count": 31,
+                "count": 32,
                 "curvature": -10
               },
               {
-                "count": 37,
+                "count": 38,
                 "curvature": -9
               },
               {
-                "count": 46,
+                "count": 44,
                 "curvature": -8
               },
               {
-                "count": 61,
+                "count": 64,
                 "curvature": -7
               },
               {
-                "count": 55,
+                "count": 53,
                 "curvature": -6
               },
               {
@@ -10380,7 +10440,7 @@
                 "curvature": -5
               },
               {
-                "count": 80,
+                "count": 81,
                 "curvature": -4
               },
               {
@@ -10406,11 +10466,11 @@
             ],
             "maximum": 1,
             "mean": {
-              "denominator": 675,
-              "numerator": -4628
+              "denominator": 677,
+              "numerator": -4647
             },
             "minimum": -31,
-            "sum": -4628
+            "sum": -4647
           }
         },
         {
@@ -10419,7 +10479,7 @@
             "value": "maintenance"
           },
           "summary": {
-            "count": 110,
+            "count": 111,
             "histogram": [
               {
                 "count": 1,
@@ -10474,19 +10534,19 @@
                 "curvature": -12
               },
               {
-                "count": 5,
+                "count": 6,
                 "curvature": -11
               },
               {
-                "count": 5,
+                "count": 4,
                 "curvature": -10
               },
               {
-                "count": 2,
+                "count": 4,
                 "curvature": -9
               },
               {
-                "count": 7,
+                "count": 6,
                 "curvature": -8
               },
               {
@@ -10494,11 +10554,11 @@
                 "curvature": -7
               },
               {
-                "count": 10,
+                "count": 9,
                 "curvature": -6
               },
               {
-                "count": 9,
+                "count": 10,
                 "curvature": -5
               },
               {
@@ -10524,11 +10584,11 @@
             ],
             "maximum": 0,
             "mean": {
-              "denominator": 110,
-              "numerator": -932
+              "denominator": 111,
+              "numerator": -942
             },
             "minimum": -38,
-            "sum": -932
+            "sum": -942
           }
         },
         {
@@ -10537,7 +10597,7 @@
             "value": "modulation"
           },
           "summary": {
-            "count": 313,
+            "count": 317,
             "histogram": [
               {
                 "count": 1,
@@ -10560,7 +10620,7 @@
                 "curvature": -18
               },
               {
-                "count": 2,
+                "count": 3,
                 "curvature": -17
               },
               {
@@ -10572,7 +10632,7 @@
                 "curvature": -15
               },
               {
-                "count": 8,
+                "count": 7,
                 "curvature": -14
               },
               {
@@ -10584,39 +10644,39 @@
                 "curvature": -12
               },
               {
-                "count": 22,
+                "count": 23,
                 "curvature": -11
               },
               {
-                "count": 15,
+                "count": 14,
                 "curvature": -10
               },
               {
-                "count": 11,
+                "count": 18,
                 "curvature": -9
               },
               {
-                "count": 38,
+                "count": 34,
                 "curvature": -8
               },
               {
-                "count": 34,
+                "count": 33,
                 "curvature": -7
               },
               {
-                "count": 30,
+                "count": 34,
                 "curvature": -6
               },
               {
-                "count": 26,
+                "count": 25,
                 "curvature": -5
               },
               {
-                "count": 27,
+                "count": 28,
                 "curvature": -4
               },
               {
-                "count": 35,
+                "count": 33,
                 "curvature": -3
               },
               {
@@ -10634,11 +10694,11 @@
             ],
             "maximum": 0,
             "mean": {
-              "denominator": 313,
-              "numerator": -2326
+              "denominator": 317,
+              "numerator": -2371
             },
             "minimum": -26,
-            "sum": -2326
+            "sum": -2371
           }
         }
       ],
@@ -11244,7 +11304,7 @@
                 "curvature": -21
               },
               {
-                "count": 1,
+                "count": 2,
                 "curvature": -16
               },
               {
@@ -11252,7 +11312,7 @@
                 "curvature": -15
               },
               {
-                "count": 4,
+                "count": 3,
                 "curvature": -14
               },
               {
@@ -11264,15 +11324,15 @@
                 "curvature": -12
               },
               {
-                "count": 6,
+                "count": 7,
                 "curvature": -11
               },
               {
-                "count": 3,
+                "count": 2,
                 "curvature": -10
               },
               {
-                "count": 3,
+                "count": 4,
                 "curvature": -9
               },
               {
@@ -11280,7 +11340,7 @@
                 "curvature": -8
               },
               {
-                "count": 10,
+                "count": 11,
                 "curvature": -7
               },
               {
@@ -11288,7 +11348,7 @@
                 "curvature": -6
               },
               {
-                "count": 10,
+                "count": 8,
                 "curvature": -5
               },
               {
@@ -11311,10 +11371,10 @@
             "maximum": -1,
             "mean": {
               "denominator": 100,
-              "numerator": -650
+              "numerator": -659
             },
             "minimum": -21,
-            "sum": -650
+            "sum": -659
           }
         },
         {
@@ -11323,10 +11383,14 @@
             "value": 7
           },
           "summary": {
-            "count": 113,
+            "count": 120,
             "histogram": [
               {
                 "count": 2,
+                "curvature": -17
+              },
+              {
+                "count": 1,
                 "curvature": -16
               },
               {
@@ -11334,7 +11398,7 @@
                 "curvature": -15
               },
               {
-                "count": 2,
+                "count": 1,
                 "curvature": -14
               },
               {
@@ -11342,35 +11406,39 @@
                 "curvature": -13
               },
               {
+                "count": 1,
+                "curvature": -11
+              },
+              {
                 "count": 7,
                 "curvature": -10
               },
               {
-                "count": 5,
+                "count": 14,
                 "curvature": -9
               },
               {
-                "count": 20,
+                "count": 13,
                 "curvature": -8
               },
               {
-                "count": 17,
+                "count": 18,
                 "curvature": -7
               },
               {
-                "count": 17,
+                "count": 18,
                 "curvature": -6
               },
               {
-                "count": 9,
+                "count": 11,
                 "curvature": -5
               },
               {
-                "count": 11,
+                "count": 13,
                 "curvature": -4
               },
               {
-                "count": 13,
+                "count": 11,
                 "curvature": -3
               },
               {
@@ -11388,11 +11456,11 @@
             ],
             "maximum": 0,
             "mean": {
-              "denominator": 113,
-              "numerator": -737
+              "denominator": 120,
+              "numerator": -802
             },
-            "minimum": -16,
-            "sum": -737
+            "minimum": -17,
+            "sum": -802
           }
         }
       ],
@@ -11955,7 +12023,7 @@
             "value": 6
           },
           "summary": {
-            "count": 115,
+            "count": 116,
             "histogram": [
               {
                 "count": 1,
@@ -12010,19 +12078,19 @@
                 "curvature": -9
               },
               {
-                "count": 5,
+                "count": 6,
                 "curvature": -8
               },
               {
-                "count": 13,
+                "count": 12,
                 "curvature": -7
               },
               {
-                "count": 5,
+                "count": 7,
                 "curvature": -6
               },
               {
-                "count": 12,
+                "count": 11,
                 "curvature": -5
               },
               {
@@ -12044,11 +12112,11 @@
             ],
             "maximum": -1,
             "mean": {
-              "denominator": 115,
-              "numerator": -790
+              "denominator": 116,
+              "numerator": -798
             },
             "minimum": -31,
-            "sum": -790
+            "sum": -798
           }
         },
         {
@@ -12057,8 +12125,12 @@
             "value": 7
           },
           "summary": {
-            "count": 133,
+            "count": 139,
             "histogram": [
+              {
+                "count": 2,
+                "curvature": -17
+              },
               {
                 "count": 2,
                 "curvature": -16
@@ -12068,7 +12140,7 @@
                 "curvature": -15
               },
               {
-                "count": 3,
+                "count": 1,
                 "curvature": -14
               },
               {
@@ -12076,35 +12148,39 @@
                 "curvature": -13
               },
               {
-                "count": 8,
+                "count": 2,
+                "curvature": -11
+              },
+              {
+                "count": 7,
                 "curvature": -10
               },
               {
-                "count": 5,
+                "count": 15,
                 "curvature": -9
               },
               {
-                "count": 23,
+                "count": 15,
                 "curvature": -8
               },
               {
-                "count": 19,
+                "count": 22,
                 "curvature": -7
               },
               {
-                "count": 20,
+                "count": 19,
                 "curvature": -6
               },
               {
-                "count": 10,
+                "count": 11,
                 "curvature": -5
               },
               {
-                "count": 14,
+                "count": 16,
                 "curvature": -4
               },
               {
-                "count": 14,
+                "count": 12,
                 "curvature": -3
               },
               {
@@ -12122,11 +12198,11 @@
             ],
             "maximum": 0,
             "mean": {
-              "denominator": 133,
-              "numerator": -881
+              "denominator": 139,
+              "numerator": -947
             },
-            "minimum": -16,
-            "sum": -881
+            "minimum": -17,
+            "sum": -947
           }
         }
       ]
@@ -13813,12 +13889,12 @@
         "outgoingCurvature": -114
       },
       {
-        "balance": 4,
+        "balance": 5,
         "id": "arising:6.1",
         "inDegree": 8,
         "incomingCurvature": -109,
         "outDegree": 12,
-        "outgoingCurvature": -113
+        "outgoingCurvature": -114
       },
       {
         "balance": 3,
@@ -13837,12 +13913,12 @@
         "outgoingCurvature": -31
       },
       {
-        "balance": 43,
+        "balance": 46,
         "id": "arising:6.12",
         "inDegree": 3,
         "incomingCurvature": -32,
         "outDegree": 9,
-        "outgoingCurvature": -75
+        "outgoingCurvature": -78
       },
       {
         "balance": 13,
@@ -13893,12 +13969,12 @@
         "outgoingCurvature": -8
       },
       {
-        "balance": 1,
+        "balance": 3,
         "id": "arising:6.19",
         "inDegree": 3,
         "incomingCurvature": -13,
         "outDegree": 3,
-        "outgoingCurvature": -14
+        "outgoingCurvature": -16
       },
       {
         "balance": 0,
@@ -13909,18 +13985,18 @@
         "outgoingCurvature": -29
       },
       {
-        "balance": 7,
+        "balance": 6,
         "id": "arising:6.20",
         "inDegree": 3,
-        "incomingCurvature": -13,
+        "incomingCurvature": -14,
         "outDegree": 2,
         "outgoingCurvature": -20
       },
       {
-        "balance": -24,
+        "balance": -25,
         "id": "arising:6.21",
         "inDegree": 4,
-        "incomingCurvature": -24,
+        "incomingCurvature": -25,
         "outDegree": 0,
         "outgoingCurvature": 0
       },
@@ -13997,12 +14073,12 @@
         "outgoingCurvature": 0
       },
       {
-        "balance": -42,
+        "balance": -45,
         "id": "arising:6.6",
-        "inDegree": 7,
-        "incomingCurvature": -62,
+        "inDegree": 8,
+        "incomingCurvature": -68,
         "outDegree": 3,
-        "outgoingCurvature": -20
+        "outgoingCurvature": -23
       },
       {
         "balance": -10,
@@ -14029,44 +14105,44 @@
         "outgoingCurvature": 0
       },
       {
-        "balance": 12,
+        "balance": 13,
         "id": "arising:7.0",
         "inDegree": 2,
         "incomingCurvature": -13,
         "outDegree": 5,
-        "outgoingCurvature": -25
+        "outgoingCurvature": -26
       },
       {
-        "balance": 29,
+        "balance": 31,
         "id": "arising:7.1",
         "inDegree": 3,
         "incomingCurvature": -20,
         "outDegree": 6,
-        "outgoingCurvature": -49
+        "outgoingCurvature": -51
       },
       {
         "balance": -16,
         "id": "arising:7.10",
         "inDegree": 6,
-        "incomingCurvature": -44,
-        "outDegree": 5,
-        "outgoingCurvature": -28
+        "incomingCurvature": -50,
+        "outDegree": 6,
+        "outgoingCurvature": -34
       },
       {
-        "balance": -18,
+        "balance": -17,
         "id": "arising:7.11",
         "inDegree": 6,
         "incomingCurvature": -42,
         "outDegree": 4,
-        "outgoingCurvature": -24
+        "outgoingCurvature": -25
       },
       {
-        "balance": -7,
+        "balance": -6,
         "id": "arising:7.12",
         "inDegree": 5,
-        "incomingCurvature": -33,
-        "outDegree": 4,
-        "outgoingCurvature": -26
+        "incomingCurvature": -38,
+        "outDegree": 5,
+        "outgoingCurvature": -32
       },
       {
         "balance": -15,
@@ -14101,10 +14177,10 @@
         "outgoingCurvature": -15
       },
       {
-        "balance": -21,
+        "balance": -22,
         "id": "arising:7.17",
         "inDegree": 7,
-        "incomingCurvature": -26,
+        "incomingCurvature": -27,
         "outDegree": 1,
         "outgoingCurvature": -5
       },
@@ -14117,26 +14193,26 @@
         "outgoingCurvature": -12
       },
       {
-        "balance": -17,
+        "balance": -20,
         "id": "arising:7.19",
-        "inDegree": 5,
-        "incomingCurvature": -38,
-        "outDegree": 5,
-        "outgoingCurvature": -21
+        "inDegree": 6,
+        "incomingCurvature": -52,
+        "outDegree": 6,
+        "outgoingCurvature": -32
       },
       {
-        "balance": 28,
+        "balance": 30,
         "id": "arising:7.2",
         "inDegree": 4,
-        "incomingCurvature": -44,
-        "outDegree": 9,
-        "outgoingCurvature": -72
+        "incomingCurvature": -48,
+        "outDegree": 10,
+        "outgoingCurvature": -78
       },
       {
-        "balance": -22,
+        "balance": -24,
         "id": "arising:7.20",
         "inDegree": 8,
-        "incomingCurvature": -46,
+        "incomingCurvature": -48,
         "outDegree": 3,
         "outgoingCurvature": -24
       },
@@ -14149,18 +14225,18 @@
         "outgoingCurvature": -14
       },
       {
-        "balance": -20,
+        "balance": -21,
         "id": "arising:7.22",
         "inDegree": 6,
-        "incomingCurvature": -20,
+        "incomingCurvature": -21,
         "outDegree": 0,
         "outgoingCurvature": 0
       },
       {
-        "balance": -18,
+        "balance": -19,
         "id": "arising:7.23",
         "inDegree": 6,
-        "incomingCurvature": -18,
+        "incomingCurvature": -19,
         "outDegree": 0,
         "outgoingCurvature": 0
       },
@@ -14173,44 +14249,52 @@
         "outgoingCurvature": 0
       },
       {
-        "balance": -17,
+        "balance": -18,
         "id": "arising:7.25",
         "inDegree": 4,
-        "incomingCurvature": -22,
+        "incomingCurvature": -23,
         "outDegree": 2,
         "outgoingCurvature": -5
       },
       {
-        "balance": 18,
+        "balance": -11,
+        "id": "arising:7.26",
+        "inDegree": 5,
+        "incomingCurvature": -26,
+        "outDegree": 2,
+        "outgoingCurvature": -15
+      },
+      {
+        "balance": 19,
         "id": "arising:7.3",
         "inDegree": 3,
         "incomingCurvature": -25,
         "outDegree": 7,
-        "outgoingCurvature": -43
+        "outgoingCurvature": -44
       },
       {
-        "balance": 31,
+        "balance": 33,
         "id": "arising:7.4",
         "inDegree": 5,
         "incomingCurvature": -41,
         "outDegree": 7,
-        "outgoingCurvature": -72
+        "outgoingCurvature": -74
       },
       {
-        "balance": 5,
+        "balance": 7,
         "id": "arising:7.5",
         "inDegree": 5,
         "incomingCurvature": -43,
         "outDegree": 7,
-        "outgoingCurvature": -48
+        "outgoingCurvature": -50
       },
       {
-        "balance": 22,
+        "balance": 26,
         "id": "arising:7.6",
         "inDegree": 5,
         "incomingCurvature": -68,
         "outDegree": 12,
-        "outgoingCurvature": -90
+        "outgoingCurvature": -94
       },
       {
         "balance": -5,
@@ -14221,12 +14305,12 @@
         "outgoingCurvature": 0
       },
       {
-        "balance": 9,
+        "balance": 12,
         "id": "arising:7.8",
         "inDegree": 5,
-        "incomingCurvature": -75,
-        "outDegree": 13,
-        "outgoingCurvature": -84
+        "incomingCurvature": -80,
+        "outDegree": 14,
+        "outgoingCurvature": -92
       },
       {
         "balance": -17,
@@ -14238,7 +14322,7 @@
       }
     ],
     "summary": {
-      "count": 1098,
+      "count": 1105,
       "histogram": [
         {
           "count": 1,
@@ -14297,7 +14381,7 @@
           "curvature": -18
         },
         {
-          "count": 14,
+          "count": 16,
           "curvature": -17
         },
         {
@@ -14309,7 +14393,7 @@
           "curvature": -15
         },
         {
-          "count": 22,
+          "count": 20,
           "curvature": -14
         },
         {
@@ -14321,27 +14405,27 @@
           "curvature": -12
         },
         {
-          "count": 54,
+          "count": 56,
           "curvature": -11
         },
         {
-          "count": 51,
+          "count": 50,
           "curvature": -10
         },
         {
-          "count": 50,
+          "count": 60,
           "curvature": -9
         },
         {
-          "count": 91,
+          "count": 84,
           "curvature": -8
         },
         {
-          "count": 106,
+          "count": 108,
           "curvature": -7
         },
         {
-          "count": 95,
+          "count": 96,
           "curvature": -6
         },
         {
@@ -14349,11 +14433,11 @@
           "curvature": -5
         },
         {
-          "count": 118,
+          "count": 120,
           "curvature": -4
         },
         {
-          "count": 109,
+          "count": 107,
           "curvature": -3
         },
         {
@@ -14375,11 +14459,11 @@
       ],
       "maximum": 1,
       "mean": {
-        "denominator": 1098,
-        "numerator": -7886
+        "denominator": 1105,
+        "numerator": -7960
       },
       "minimum": -38,
-      "sum": -7886
+      "sum": -7960
     }
   },
   "schemaVersion": "1"

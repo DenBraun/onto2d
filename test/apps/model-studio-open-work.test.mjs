@@ -90,9 +90,9 @@ test("the sections of the real release match its records", () => {
   assert.equal(result.counts.causes, all.filter((item) => !citesEvidence(item)).length);
   assert.equal(result.evidence.total, all.length);
   assert.equal(result.evidence.supported + result.counts.causes, result.evidence.total);
-  assert.equal(result.evidence.total, 1098);
-  assert.equal(result.evidence.supported, 461);
-  assert.equal(result.counts.causes, 637);
+  assert.equal(result.evidence.total, 1105);
+  assert.equal(result.evidence.supported, 462);
+  assert.equal(result.counts.causes, 643);
   assert.equal(result.counts.obligations, 45);
   assert.equal(result.counts.obligationArisings, 38, "Arisings that owe something, not the texts they owe");
   assert.equal(result.sections.unsupported.reduce((sum, group) => sum + group.items.length, 0), result.counts.unsupported);
@@ -144,7 +144,7 @@ test("Open work is the fifth view of an ontology, with its labels and no hard-co
   assert.match(studio, /workSelect\("Domain"/);
   assert.match(studio, /guideSection\("Five views"/);
   const view = declaration("renderOpenWork") + declaration("workControls") + declaration("workSummary");
-  assert.doesNotMatch(view, /\b(637|461|1098|103|72|45)\b/);
+  assert.doesNotMatch(view, /\b(643|462|1105|104|73|45)\b/);
   // Inspecting a line stays in the view; only a double-click opens Causes.
   assert.match(declaration("workRow"), /addEventListener\("dblclick", \(\) => focusNode\(arising\.id, \{ mode: "causes" \}\)\)/);
   assert.match(declaration("workRow"), /addEventListener\("click", \(\) => inspectNode\(arising\.id\)\)/);

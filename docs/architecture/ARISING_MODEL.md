@@ -2,10 +2,10 @@
 
 Status:
 
-- **Structure: implemented.** The canonical release `2026.12.13.0` carries the
+- **Structure: implemented.** The canonical release `2026.12.23.0` carries the
   arising layer, its organization into clusters and domains, and the technical
   subgraphs.
-- **Evidence review of the causes: in progress.** 446 of 1098 causes are
+- **Evidence review of the causes: in progress.** 447 of 1105 causes are
   supported by primary studies, and 15 Level-0 causes by a declared model. The
   other Level-0 causes await formal review.
 
@@ -131,14 +131,14 @@ joins the one that holds most of its arising causes.
 | Molecular organization and cell machinery | 2-4 | 14 | 75 |
 | Signalling, development and organismal coordination | 4-5 | 5 | 27 |
 | Homeostasis, defence and repair | 4-6 | 7 | 34 |
-| Behaviour, cognition and society | 6-7 | 11 | 51 |
+| Behaviour, cognition and society | 6-7 | 11 | 52 |
 
 The organization follows the causes:
 
-- **Clusters.** They keep 253 of the 458 same-level arising causes together.
+- **Clusters.** They keep 254 of the 460 same-level arising causes together.
   Clusters of the same sizes drawn at random keep about 75.
-- **Domains.** They keep 601 of the 675 arising causes inside one lineage,
-  whereas levels alone keep 458.
+- **Domains.** They keep 603 of the 677 arising causes inside one lineage,
+  whereas levels alone keep 460.
 
 ## Arising record
 
@@ -273,49 +273,49 @@ also rejected, so the list cannot go stale.
 
 ## Current contents
 
-- **Arisings.** 263 arisings on levels 0-7:
+- **Arisings.** 264 arisings on levels 0-7:
 
   | Level | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
   |---|---:|---:|---:|---:|---:|---:|---:|---:|
-  | Arisings | 26 | 40 | 26 | 48 | 35 | 34 | 28 | 26 |
+  | Arisings | 26 | 40 | 26 | 48 | 35 | 34 | 28 | 27 |
 
-- **Author statuses.** 175 established, 50 well-supported, 20 hypothesized,
+- **Author statuses.** 175 established, 50 well-supported, 21 hypothesized,
   3 speculative and 15 methodological placeholders. All placeholders are
   Level-0 cells. The other eleven Level-0 cells are hypothesized or
   speculative: published work covers their pieces in neighbouring model
   classes, and no physical instance is admitted.
 - **Evidence coverage.** In the subgraphs:
-  - 215 hold published findings;
+  - 216 hold published findings;
   - 40 hold formal or computational records;
   - 3 hold author definitions only;
   - 5 have no records yet: 0.24, 2.23, 2.24, 2.25 and 3.51.
-- **Causes.** 1098 causes: 675 arising, 110 maintenance and 313
+- **Causes.** 1105 causes: 677 arising, 111 maintenance and 317
   modulation causes.
-- **Evidence.** 446 causes are supported, each through a cause-evidence claim
+- **Evidence.** 447 causes are supported, each through a cause-evidence claim
   resting on a primary study. The cause evidence ledger holds 246 studies of its
   own, and further claims cite reviewed studies of the domain ledgers. 153 of the
-  263 arisings have at least one supported arising cause.
+  264 arisings have at least one supported arising cause.
 
   | Level of the child | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
   |---|---:|---:|---:|---:|---:|---:|---:|
-  | Supported causes | 25 | 29 | 78 | 119 | 88 | 67 | 40 |
+  | Supported causes | 25 | 29 | 78 | 119 | 88 | 68 | 40 |
 
   Fifteen Level-0 causes are model-supported. Each cites a published derivation
   read as a method contract, or a derivation checked by bound code, and states
-  the model class in which it holds. The other 637 causes remain author
+  the model class in which it holds. The other 643 causes remain author
   hypotheses with their obligations.
-- **Technical layer.** 2549 records, with their claims, sources and relations.
+- **Technical layer.** 2558 records, with their claims, sources and relations.
 
 ### Gaps
 
 | Gap | Extent | Treatment |
 |---|---|---|
-| Mandatory dependency type without a covering cause | 103 slots in 88 arisings | Open cause slot |
+| Mandatory dependency type without a covering cause | 104 slots in 89 arisings | Open cause slot |
 | Established or well-supported arising whose subgraph holds no published findings | 18 arisings | Obligation on the arising |
 | Arising without records | 5 arisings | Obligation on the arising |
-| Cause without evidence for its role | 637 causes | Author hypothesis with obligation |
+| Cause without evidence for its role | 643 causes | Author hypothesis with obligation |
 | Cause derived only inside a declared model | 15 causes | Model-supported; the claim states the limits of the model |
-| Weights and carrier counts without quantitative support | 1098 causes | Null with obligation |
+| Weights and carrier counts without quantitative support | 1105 causes | Null with obligation |
 
 The 18 arisings are:
 

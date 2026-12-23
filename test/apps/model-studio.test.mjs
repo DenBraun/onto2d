@@ -33,8 +33,8 @@ test("the Studio projection accepts the exact bundled release and draws a stable
   ]);
   const view = createModelView({ nodes, edges });
   assert.deepEqual(view.statistics, manifest.statistics);
-  assert.equal(view.statistics.nodeCount, 2812);
-  assert.equal(view.statistics.edgeCount, 4797);
+  assert.equal(view.statistics.nodeCount, 2822);
+  assert.equal(view.statistics.edgeCount, 4813);
   assert.deepEqual(view.facets.levels, levels.map(({ value, nodes: ids }) => ({ value, count: ids.length })));
   assert.equal(view.facets.levels.length, 8);
 

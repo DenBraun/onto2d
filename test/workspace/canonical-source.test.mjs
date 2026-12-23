@@ -44,10 +44,10 @@ test("joint rules require distinct multiplicities and cannot assert successful p
 
 test("the current output contains evidence and no graph migration history", async () => {
   const pack = await buildCanonicalRelease();
-  assert.deepEqual(pack.manifest.statistics, { nodeCount: 2812, edgeCount: 4797 });
+  assert.deepEqual(pack.manifest.statistics, { nodeCount: 2822, edgeCount: 4813 });
   const dictionaries = pack.files["model/dictionaries.json"];
-  assert.equal(dictionaries.claims.length, 3408);
-  assert.equal(dictionaries.sources.length, 891);
+  assert.equal(dictionaries.claims.length, 3418);
+  assert.equal(dictionaries.sources.length, 894);
   const census = dictionaries.evidence.neurogenesisData;
   assert.equal(census.sampleCount, 39);
   assert.equal(census.retainedNuclei, 153530);
